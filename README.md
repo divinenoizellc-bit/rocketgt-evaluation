@@ -14,6 +14,14 @@ evidence — not a trading system, and not a profitability claim.
   **no proven ROI edge**, negative results published as-is
 - Prospective 300-pick pre-registration plan (`audit/PROSPECTIVE-PLAN.md`)
 
+## Charts — the evidence at a glance
+
+![Walk-forward CLV by sport](charts/chart-clv-by-sport.png)
+
+![The artifact catch](charts/chart-artifact-catch.png)
+
+![Placebo controls](charts/chart-placebos.png)
+
 ## Development modality (honest disclosure)
 
 Built through an **AI-directed workflow**: the author defined the evaluation protocol, acceptance
