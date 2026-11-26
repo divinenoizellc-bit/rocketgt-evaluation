@@ -22,6 +22,16 @@ evidence — not a trading system, and not a profitability claim.
 
 ![Placebo controls](charts/chart-placebos.png)
 
+## The desk — live app screenshots
+
+The evaluation estate ships a local research application ("Totals Desk"): a Python (stdlib) server bound to loopback, reading a read-only immutable database. You enter a matchup and a market quote; it returns the model-implied total, calibrated two-way probabilities, the no-vig comparison, and the full list of gates that block a play.
+
+![Totals Desk — matchup workspace](screenshots/01-totals-desk-landing.png)
+
+![Totals Desk — governed decision receipt](screenshots/02-totals-desk-receipt.png)
+
+Every receipt is **NO PLAY** by design — execution risk is fixed at 0%, wagering is disabled, and the "why it stopped" panel lists the blocking gates (point-in-time history missing, provenance failure, stale snapshot, prior-season-only). That fail-closed behavior is the same principle as the audit: the system is built to say no until the evidence says otherwise.
+
 ## Development modality (honest disclosure)
 
 Built through an **AI-directed workflow**: the author defined the evaluation protocol, acceptance
