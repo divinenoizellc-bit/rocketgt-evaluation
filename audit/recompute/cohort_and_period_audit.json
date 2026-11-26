@@ -1,0 +1,3136 @@
+{
+ "game_results": {
+  "ncaab": {
+   "rows": 188382,
+   "games": 46392,
+   "seasons": 9,
+   "season_ids": [
+    "3636",
+    "4662",
+    "5892",
+    "25541",
+    "35279",
+    "38103",
+    "38305",
+    "44306",
+    "64621"
+   ],
+   "date_min": "2018-01-01",
+   "date_max": "2026-04-06",
+   "periods": {
+    "1st_half": {
+     "rows": 46392,
+     "open_present": 45724,
+     "close_present": 45728,
+     "open_min": 6.5,
+     "open_med": 67.0,
+     "open_max": 589.0,
+     "close_min": 45.0,
+     "close_med": 67.0,
+     "close_max": 173.0,
+     "open_out_of_bounds": 67,
+     "close_out_of_bounds": 39,
+     "bounds": [
+      40,
+      115
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2019-03-28 00:00:00",
+       "event_id": 3756655,
+       "book": "BetOnline",
+       "open_total": 589.0,
+       "close_total": 57.5,
+       "total_score": 40.0
+      },
+      {
+       "date_et": "2020-01-22 00:00:00",
+       "event_id": 3943804,
+       "book": "Bovada",
+       "open_total": 6.5,
+       "close_total": 63.5,
+       "total_score": 79.0
+      },
+      {
+       "date_et": "2020-01-27 00:00:00",
+       "event_id": 3933862,
+       "book": "BetOnline",
+       "open_total": 142.0,
+       "close_total": 69.5,
+       "total_score": 74.0
+      },
+      {
+       "date_et": "2020-01-27 00:00:00",
+       "event_id": 3933872,
+       "book": "BetOnline",
+       "open_total": 124.0,
+       "close_total": 57.5,
+       "total_score": 66.0
+      }
+     ]
+    },
+    "2nd_half": {
+     "rows": 46392,
+     "open_present": 44464,
+     "close_present": 44469,
+     "open_min": 6.0,
+     "open_med": 75.5,
+     "open_max": 170.5,
+     "close_min": 53.0,
+     "close_med": 75.5,
+     "close_max": 170.5,
+     "open_out_of_bounds": 38,
+     "close_out_of_bounds": 34,
+     "bounds": [
+      40,
+      115
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2019-02-02 00:00:00",
+       "event_id": 3649681,
+       "book": "paid_84",
+       "open_total": 9.0,
+       "close_total": 68.5,
+       "total_score": 55.0
+      },
+      {
+       "date_et": "2021-01-05 00:00:00",
+       "event_id": 4284888,
+       "book": "Bovada",
+       "open_total": 7.5,
+       "close_total": 71.5,
+       "total_score": 70.0
+      },
+      {
+       "date_et": "2023-12-20 00:00:00",
+       "event_id": 4715476,
+       "book": "BetOnline",
+       "open_total": 6.0,
+       "close_total": 77.0,
+       "total_score": 97.0
+      },
+      {
+       "date_et": "2024-12-21 00:00:00",
+       "event_id": 4751953,
+       "book": "BetOnline",
+       "open_total": 170.5,
+       "close_total": 170.5,
+       "total_score": 73.0
+      }
+     ]
+    },
+    "full_game": {
+     "rows": 46392,
+     "open_present": 46000,
+     "close_present": 45999,
+     "open_min": 4.0,
+     "open_med": 142.5,
+     "open_max": 224.0,
+     "close_min": 100.0,
+     "close_med": 142.5,
+     "close_max": 219.5,
+     "open_out_of_bounds": 3,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      70,
+      250
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2018-12-20 00:00:00",
+       "event_id": 3641980,
+       "book": "BetOnline",
+       "open_total": 16.5,
+       "close_total": 129.0,
+       "total_score": 123.0
+      },
+      {
+       "date_et": "2019-12-03 00:00:00",
+       "event_id": 3935513,
+       "book": "BetOnline",
+       "open_total": 4.0,
+       "close_total": 153.5,
+       "total_score": 138.0
+      },
+      {
+       "date_et": "2023-12-09 00:00:00",
+       "event_id": 4715919,
+       "book": "BetOnline",
+       "open_total": 15.5,
+       "close_total": 154.0,
+       "total_score": 145.0
+      }
+     ]
+    },
+    "overtime": {
+     "rows": 2820,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "regulation": {
+     "rows": 46386,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    }
+   },
+   "flags": {
+    "dup_event_period_book": 0,
+    "dup_event_period_label_book": 0,
+    "bad_open_over_price": 0,
+    "bad_open_under_price": 0,
+    "bad_close_over_price": 0,
+    "bad_close_under_price": 0,
+    "missing_scores": 36,
+    "missing_total_score": 19,
+    "result_vs_close": {
+     "Under": 68559,
+     "Over": 65432,
+     "nan": 52205,
+     "Push": 2186
+    },
+    "result_vs_open": {
+     "Under": 68686,
+     "Over": 65147,
+     "nan": 52213,
+     "Push": 2336
+    },
+    "period_open_within_1_of_fg_open": 49,
+    "period_close_within_10pct_of_fg_close": 73,
+    "period_open_eq_fg_open_examples": [
+     {
+      "event_id": 3933872,
+      "period": "1st_half",
+      "book": "BetOnline",
+      "open_total": 124.0,
+      "fg_open": 123.5
+     },
+     {
+      "event_id": 3933897,
+      "period": "1st_half",
+      "book": "BetOnline",
+      "open_total": 131.0,
+      "fg_open": 131.5
+     },
+     {
+      "event_id": 3933910,
+      "period": "1st_half",
+      "book": "BetOnline",
+      "open_total": 144.0,
+      "fg_open": 144.0
+     },
+     {
+      "event_id": 3934255,
+      "period": "1st_half",
+      "book": "BetOnline",
+      "open_total": 132.0,
+      "fg_open": 132.5
+     },
+     {
+      "event_id": 3943696,
+      "period": "1st_half",
+      "book": "BetOnline",
+      "open_total": 144.0,
+      "fg_open": 145.0
+     }
+    ]
+   }
+  },
+  "nba": {
+   "rows": 87887,
+   "games": 10920,
+   "seasons": 9,
+   "season_ids": [
+    "3803",
+    "4758",
+    "6170",
+    "25612",
+    "35878",
+    "36546",
+    "38404",
+    "47062",
+    "71300"
+   ],
+   "date_min": "2018-01-01",
+   "date_max": "2026-06-13",
+   "periods": {
+    "1st_half": {
+     "rows": 10920,
+     "open_present": 10907,
+     "close_present": 10907,
+     "open_min": 69.5,
+     "open_med": 113.0,
+     "open_max": 231.0,
+     "close_min": 58.5,
+     "close_med": 113.0,
+     "close_max": 187.5,
+     "open_out_of_bounds": 14,
+     "close_out_of_bounds": 99,
+     "bounds": [
+      80,
+      150
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2018-02-18 00:00:00",
+       "event_id": 3404080,
+       "book": "BetOnline",
+       "open_total": 171.5,
+       "close_total": 166.5,
+       "total_score": 154.0
+      },
+      {
+       "date_et": "2018-03-13 00:00:00",
+       "event_id": 3263790,
+       "book": "BetOnline",
+       "open_total": 231.0,
+       "close_total": 119.5,
+       "total_score": 95.0
+      },
+      {
+       "date_et": "2019-02-17 00:00:00",
+       "event_id": 3722750,
+       "book": "BetOnline",
+       "open_total": 158.5,
+       "close_total": 161.0,
+       "total_score": 177.0
+      },
+      {
+       "date_et": "2019-12-31 00:00:00",
+       "event_id": 3872542,
+       "book": "BetOnline",
+       "open_total": 209.0,
+       "close_total": 102.5,
+       "total_score": 93.0
+      }
+     ]
+    },
+    "2nd_half": {
+     "rows": 10906,
+     "open_present": 10904,
+     "close_present": 10905,
+     "open_min": 0.5,
+     "open_med": 111.0,
+     "open_max": 216.5,
+     "close_min": 13.0,
+     "close_med": 111.0,
+     "close_max": 181.0,
+     "open_out_of_bounds": 21,
+     "close_out_of_bounds": 74,
+     "bounds": [
+      80,
+      150
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2018-01-07 00:00:00",
+       "event_id": 3263981,
+       "book": "BetOnline",
+       "open_total": 200.0,
+       "close_total": 101.0,
+       "total_score": 109.0
+      },
+      {
+       "date_et": "2018-01-07 00:00:00",
+       "event_id": 3263983,
+       "book": "BetOnline",
+       "open_total": 208.0,
+       "close_total": 100.0,
+       "total_score": 88.0
+      },
+      {
+       "date_et": "2018-01-07 00:00:00",
+       "event_id": 3263988,
+       "book": "BetOnline",
+       "open_total": 199.5,
+       "close_total": 102.0,
+       "total_score": 120.0
+      },
+      {
+       "date_et": "2018-01-07 00:00:00",
+       "event_id": 3263991,
+       "book": "BetOnline",
+       "open_total": 216.5,
+       "close_total": 110.5,
+       "total_score": 131.0
+      }
+     ]
+    },
+    "full_game": {
+     "rows": 10920,
+     "open_present": 10917,
+     "close_present": 10917,
+     "open_min": 22.5,
+     "open_med": 225.0,
+     "open_max": 2210.0,
+     "close_min": 73.5,
+     "close_med": 224.0,
+     "close_max": 353.5,
+     "open_out_of_bounds": 21,
+     "close_out_of_bounds": 87,
+     "bounds": [
+      150,
+      300
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2018-02-18 00:00:00",
+       "event_id": 3404080,
+       "book": "BetOnline",
+       "open_total": 359.0,
+       "close_total": 330.0,
+       "total_score": 293.0
+      },
+      {
+       "date_et": "2019-02-17 00:00:00",
+       "event_id": 3722750,
+       "book": "BetOnline",
+       "open_total": 323.5,
+       "close_total": 315.5,
+       "total_score": 342.0
+      },
+      {
+       "date_et": "2020-01-08 00:00:00",
+       "event_id": 3871590,
+       "book": "BetOnline",
+       "open_total": 2210.0,
+       "close_total": 218.0,
+       "total_score": 212.0
+      },
+      {
+       "date_et": "2020-02-16 00:00:00",
+       "event_id": 4062035,
+       "book": "BetOnline",
+       "open_total": 305.5,
+       "close_total": 305.5,
+       "total_score": 312.0
+      }
+     ]
+    },
+    "overtime": {
+     "rows": 582,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "q1": {
+     "rows": 10920,
+     "open_present": 10904,
+     "close_present": 10818,
+     "open_min": 37.5,
+     "open_med": 56.5,
+     "open_max": 549.5,
+     "close_min": 37.5,
+     "close_med": 56.5,
+     "close_max": 92.5,
+     "open_out_of_bounds": 6,
+     "close_out_of_bounds": 7,
+     "bounds": [
+      30,
+      80
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2018-02-18 00:00:00",
+       "event_id": 3404080,
+       "book": "BookMaker",
+       "open_total": 86.0,
+       "close_total": 83.5,
+       "total_score": 73.0
+      },
+      {
+       "date_et": "2018-11-12 00:00:00",
+       "event_id": 3569917,
+       "book": "BetOnline",
+       "open_total": 549.5,
+       "close_total": 58.0,
+       "total_score": 64.0
+      },
+      {
+       "date_et": "2020-02-16 00:00:00",
+       "event_id": 4062035,
+       "book": "Bovada",
+       "open_total": 86.5,
+       "close_total": 86.0,
+       "total_score": 94.0
+      },
+      {
+       "date_et": "2022-02-20 00:00:00",
+       "event_id": 4626757,
+       "book": "BetOnline",
+       "open_total": 90.5,
+       "close_total": 91.0,
+       "total_score": 92.0
+      }
+     ]
+    },
+    "q2": {
+     "rows": 10907,
+     "open_present": 10886,
+     "close_present": 10800,
+     "open_min": 5.5,
+     "open_med": 56.0,
+     "open_max": 90.5,
+     "close_min": 44.5,
+     "close_med": 56.0,
+     "close_max": 91.5,
+     "open_out_of_bounds": 3,
+     "close_out_of_bounds": 3,
+     "bounds": [
+      30,
+      80
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2019-03-28 00:00:00",
+       "event_id": 3569090,
+       "book": "BookMaker",
+       "open_total": 5.5,
+       "close_total": 54.0,
+       "total_score": 53.0
+      },
+      {
+       "date_et": "2022-02-20 00:00:00",
+       "event_id": 4626757,
+       "book": "BetOnline",
+       "open_total": 90.5,
+       "close_total": 91.5,
+       "total_score": 95.0
+      },
+      {
+       "date_et": "2024-02-18 00:00:00",
+       "event_id": 4727060,
+       "book": "paid_36",
+       "open_total": 90.5,
+       "close_total": 90.5,
+       "total_score": 93.0
+      }
+     ]
+    },
+    "q3": {
+     "rows": 10906,
+     "open_present": 10886,
+     "close_present": 10800,
+     "open_min": 45.0,
+     "open_med": 55.5,
+     "open_max": 72.0,
+     "close_min": 47.5,
+     "close_med": 55.5,
+     "close_max": 72.0,
+     "open_out_of_bounds": 0,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      30,
+      80
+     ],
+     "bad_open_examples": []
+    },
+    "q4": {
+     "rows": 10906,
+     "open_present": 10881,
+     "close_present": 10795,
+     "open_min": 44.5,
+     "open_med": 54.5,
+     "open_max": 71.0,
+     "close_min": 46.0,
+     "close_med": 54.5,
+     "close_max": 71.0,
+     "open_out_of_bounds": 0,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      30,
+      80
+     ],
+     "bad_open_examples": []
+    },
+    "regulation": {
+     "rows": 10920,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    }
+   },
+   "flags": {
+    "dup_event_period_book": 0,
+    "dup_event_period_label_book": 0,
+    "bad_open_over_price": 0,
+    "bad_open_under_price": 0,
+    "bad_close_over_price": 0,
+    "bad_close_under_price": 0,
+    "missing_scores": 19,
+    "missing_total_score": 3,
+    "result_vs_close": {
+     "Under": 37582,
+     "Over": 36876,
+     "nan": 11946,
+     "Push": 1483
+    },
+    "result_vs_open": {
+     "Under": 37947,
+     "Over": 36868,
+     "nan": 11605,
+     "Push": 1467
+    },
+    "period_open_within_1_of_fg_open": 9,
+    "period_close_within_10pct_of_fg_close": 0,
+    "period_open_eq_fg_open_examples": [
+     {
+      "event_id": 3263981,
+      "period": "2nd_half",
+      "book": "BetOnline",
+      "open_total": 200.0,
+      "fg_open": 200.0
+     },
+     {
+      "event_id": 3263983,
+      "period": "2nd_half",
+      "book": "BetOnline",
+      "open_total": 208.0,
+      "fg_open": 208.0
+     },
+     {
+      "event_id": 3263988,
+      "period": "2nd_half",
+      "book": "BetOnline",
+      "open_total": 199.5,
+      "fg_open": 199.5
+     },
+     {
+      "event_id": 3263991,
+      "period": "2nd_half",
+      "book": "BetOnline",
+      "open_total": 216.5,
+      "fg_open": 216.5
+     },
+     {
+      "event_id": 3263790,
+      "period": "1st_half",
+      "book": "BetOnline",
+      "open_total": 231.0,
+      "fg_open": 232.0
+     }
+    ]
+   }
+  },
+  "nfl": {
+   "rows": 18047,
+   "games": 2240,
+   "seasons": 9,
+   "season_ids": [
+    "3524",
+    "4494",
+    "5703",
+    "8582",
+    "29178",
+    "38109",
+    "38292",
+    "42499",
+    "59654"
+   ],
+   "date_min": "2018-01-06",
+   "date_max": "2026-02-08",
+   "periods": {
+    "1st_half": {
+     "rows": 2240,
+     "open_present": 2240,
+     "close_present": 2240,
+     "open_min": 4.0,
+     "open_med": 22.5,
+     "open_max": 31.5,
+     "close_min": 14.0,
+     "close_med": 22.5,
+     "close_max": 31.5,
+     "open_out_of_bounds": 1,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      14,
+      45
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2018-11-18 00:00:00",
+       "event_id": 3452814,
+       "book": "BetOnline",
+       "open_total": 4.0,
+       "close_total": 24.5,
+       "total_score": 27
+      }
+     ]
+    },
+    "2nd_half": {
+     "rows": 2240,
+     "open_present": 2240,
+     "close_present": 2240,
+     "open_min": 13.0,
+     "open_med": 21.5,
+     "open_max": 43.0,
+     "close_min": 13.5,
+     "close_med": 21.5,
+     "close_max": 34.5,
+     "open_out_of_bounds": 1,
+     "close_out_of_bounds": 1,
+     "bounds": [
+      14,
+      45
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2024-01-07 00:00:00",
+       "event_id": 4700906,
+       "book": "BetOnline",
+       "open_total": 13.0,
+       "close_total": 13.5,
+       "total_score": 11
+      }
+     ]
+    },
+    "full_game": {
+     "rows": 2240,
+     "open_present": 2240,
+     "close_present": 2240,
+     "open_min": 34.5,
+     "open_med": 45.5,
+     "open_max": 64.5,
+     "close_min": 28.5,
+     "close_med": 45.0,
+     "close_max": 63.5,
+     "open_out_of_bounds": 0,
+     "close_out_of_bounds": 1,
+     "bounds": [
+      30,
+      80
+     ],
+     "bad_open_examples": []
+    },
+    "overtime": {
+     "rows": 127,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "q1": {
+     "rows": 2240,
+     "open_present": 2240,
+     "close_present": 2239,
+     "open_min": 6.5,
+     "open_med": 7.5,
+     "open_max": 13.5,
+     "close_min": 6.5,
+     "close_med": 7.5,
+     "close_max": 12.5,
+     "open_out_of_bounds": 0,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      3,
+      25
+     ],
+     "bad_open_examples": []
+    },
+    "q2": {
+     "rows": 2240,
+     "open_present": 2234,
+     "close_present": 2233,
+     "open_min": 7.5,
+     "open_med": 13.5,
+     "open_max": 17.5,
+     "close_min": 7.5,
+     "close_med": 13.5,
+     "close_max": 17.5,
+     "open_out_of_bounds": 0,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      3,
+      25
+     ],
+     "bad_open_examples": []
+    },
+    "q3": {
+     "rows": 2240,
+     "open_present": 2238,
+     "close_present": 2238,
+     "open_min": 6.5,
+     "open_med": 9.5,
+     "open_max": 13.5,
+     "close_min": 6.5,
+     "close_med": 9.5,
+     "close_max": 13.5,
+     "open_out_of_bounds": 0,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      3,
+      25
+     ],
+     "bad_open_examples": []
+    },
+    "q4": {
+     "rows": 2240,
+     "open_present": 2234,
+     "close_present": 2234,
+     "open_min": 6.5,
+     "open_med": 13.0,
+     "open_max": 16.5,
+     "close_min": 7.5,
+     "close_med": 13.0,
+     "close_max": 16.5,
+     "open_out_of_bounds": 0,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      3,
+      25
+     ],
+     "bad_open_examples": []
+    },
+    "regulation": {
+     "rows": 2240,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    }
+   },
+   "flags": {
+    "dup_event_period_book": 0,
+    "dup_event_period_label_book": 0,
+    "bad_open_over_price": 0,
+    "bad_open_under_price": 0,
+    "bad_close_over_price": 0,
+    "bad_close_under_price": 0,
+    "missing_scores": 0,
+    "missing_total_score": 0,
+    "result_vs_close": {
+     "Under": 7645,
+     "Over": 7543,
+     "nan": 2383,
+     "Push": 476
+    },
+    "result_vs_open": {
+     "Under": 7673,
+     "Over": 7516,
+     "nan": 2381,
+     "Push": 477
+    },
+    "period_open_within_1_of_fg_open": 1,
+    "period_close_within_10pct_of_fg_close": 0,
+    "period_open_eq_fg_open_examples": [
+     {
+      "event_id": 4642798,
+      "period": "2nd_half",
+      "book": "BetOnline",
+      "open_total": 43.0,
+      "fg_open": 43.5
+     }
+    ]
+   }
+  },
+  "nhl": {
+   "rows": 59502,
+   "games": 11250,
+   "seasons": 9,
+   "season_ids": [
+    "3804",
+    "4760",
+    "6171",
+    "25613",
+    "26084",
+    "38171",
+    "38413",
+    "47393",
+    "70851"
+   ],
+   "date_min": "2018-01-01",
+   "date_max": "2026-06-14",
+   "periods": {
+    "full_game": {
+     "rows": 11250,
+     "open_present": 11249,
+     "close_present": 11249,
+     "open_min": 1.5,
+     "open_med": 6.0,
+     "open_max": 13.5,
+     "close_min": 4.5,
+     "close_med": 6.0,
+     "close_max": 13.5,
+     "open_out_of_bounds": 9,
+     "close_out_of_bounds": 3,
+     "bounds": [
+      3.5,
+      12
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2018-01-28 00:00:00",
+       "event_id": 3393225,
+       "book": "BetOnline",
+       "open_total": 12.5,
+       "close_total": 12.5,
+       "total_score": 11
+      },
+      {
+       "date_et": "2018-02-15 00:00:00",
+       "event_id": 3217377,
+       "book": "BetOnline",
+       "open_total": 1.5,
+       "close_total": 5.5,
+       "total_score": 7
+      },
+      {
+       "date_et": "2018-11-10 00:00:00",
+       "event_id": 3494040,
+       "book": "BetOnline",
+       "open_total": 1.5,
+       "close_total": 6.0,
+       "total_score": 6
+      },
+      {
+       "date_et": "2019-01-19 00:00:00",
+       "event_id": 3494015,
+       "book": "BetOnline",
+       "open_total": 1.5,
+       "close_total": 6.5,
+       "total_score": 10
+      }
+     ]
+    },
+    "overtime": {
+     "rows": 2497,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "p1": {
+     "rows": 11250,
+     "open_present": 11234,
+     "close_present": 11233,
+     "open_min": 0.5,
+     "open_med": 1.5,
+     "open_max": 58.5,
+     "close_min": 1.5,
+     "close_med": 1.5,
+     "close_max": 2.5,
+     "open_out_of_bounds": 15,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      0.5,
+      4.5
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2018-03-31 00:00:00",
+       "event_id": 3217019,
+       "book": "BetOnline",
+       "open_total": 5.5,
+       "close_total": 1.5,
+       "total_score": 4
+      },
+      {
+       "date_et": "2019-11-28 00:00:00",
+       "event_id": 3834462,
+       "book": "BetOnline",
+       "open_total": 6.0,
+       "close_total": 1.5,
+       "total_score": 3
+      },
+      {
+       "date_et": "2019-12-17 00:00:00",
+       "event_id": 3833970,
+       "book": "BetOnline",
+       "open_total": 6.5,
+       "close_total": 1.5,
+       "total_score": 1
+      },
+      {
+       "date_et": "2019-12-17 00:00:00",
+       "event_id": 3833975,
+       "book": "BetOnline",
+       "open_total": 5.5,
+       "close_total": 1.5,
+       "total_score": 2
+      }
+     ]
+    },
+    "p2": {
+     "rows": 11250,
+     "open_present": 11220,
+     "close_present": 11220,
+     "open_min": 1.5,
+     "open_med": 1.5,
+     "open_max": 58.5,
+     "close_min": 1.5,
+     "close_med": 1.5,
+     "close_max": 2.5,
+     "open_out_of_bounds": 5,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      0.5,
+      4.5
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2024-12-06 00:00:00",
+       "event_id": 4699463,
+       "book": "Bovada",
+       "open_total": 57.5,
+       "close_total": 1.5,
+       "total_score": 3
+      },
+      {
+       "date_et": "2024-12-06 00:00:00",
+       "event_id": 4699464,
+       "book": "Bovada",
+       "open_total": 55.5,
+       "close_total": 2.0,
+       "total_score": 2
+      },
+      {
+       "date_et": "2024-12-06 00:00:00",
+       "event_id": 4699465,
+       "book": "Bovada",
+       "open_total": 55.5,
+       "close_total": 2.0,
+       "total_score": 3
+      },
+      {
+       "date_et": "2024-12-07 00:00:00",
+       "event_id": 4699466,
+       "book": "Bovada",
+       "open_total": 58.5,
+       "close_total": 1.5,
+       "total_score": 2
+      }
+     ]
+    },
+    "p3": {
+     "rows": 11241,
+     "open_present": 11220,
+     "close_present": 11220,
+     "open_min": 1.25,
+     "open_med": 1.5,
+     "open_max": 58.0,
+     "close_min": 1.5,
+     "close_med": 1.5,
+     "close_max": 2.5,
+     "open_out_of_bounds": 5,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      0.5,
+      4.5
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2024-12-06 00:00:00",
+       "event_id": 4699463,
+       "book": "Bovada",
+       "open_total": 56.5,
+       "close_total": 2.0,
+       "total_score": 3
+      },
+      {
+       "date_et": "2024-12-06 00:00:00",
+       "event_id": 4699464,
+       "book": "Bovada",
+       "open_total": 57.5,
+       "close_total": 2.0,
+       "total_score": 3
+      },
+      {
+       "date_et": "2024-12-06 00:00:00",
+       "event_id": 4699465,
+       "book": "Bovada",
+       "open_total": 58.0,
+       "close_total": 2.0,
+       "total_score": 1
+      },
+      {
+       "date_et": "2024-12-07 00:00:00",
+       "event_id": 4699466,
+       "book": "Bovada",
+       "open_total": 55.5,
+       "close_total": 2.0,
+       "total_score": 2
+      }
+     ]
+    },
+    "regulation": {
+     "rows": 11250,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "shootout": {
+     "rows": 764,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    }
+   },
+   "flags": {
+    "dup_event_period_book": 0,
+    "dup_event_period_label_book": 0,
+    "bad_open_over_price": 0,
+    "bad_open_under_price": 0,
+    "bad_close_over_price": 0,
+    "bad_close_under_price": 0,
+    "missing_scores": 3,
+    "missing_total_score": 0,
+    "result_vs_close": {
+     "Over": 23590,
+     "Under": 18772,
+     "nan": 14580,
+     "Push": 2560
+    },
+    "result_vs_open": {
+     "Over": 23566,
+     "Under": 18780,
+     "nan": 14579,
+     "Push": 2577
+    },
+    "period_open_within_1_of_fg_open": 13,
+    "period_close_within_10pct_of_fg_close": 0,
+    "period_open_eq_fg_open_examples": [
+     {
+      "event_id": 3217377,
+      "period": "p1",
+      "book": "BetOnline",
+      "open_total": 1.5,
+      "fg_open": 1.5
+     },
+     {
+      "event_id": 3217019,
+      "period": "p1",
+      "book": "BetOnline",
+      "open_total": 5.5,
+      "fg_open": 5.5
+     },
+     {
+      "event_id": 3494040,
+      "period": "p1",
+      "book": "BetOnline",
+      "open_total": 1.5,
+      "fg_open": 1.5
+     },
+     {
+      "event_id": 3494015,
+      "period": "p1",
+      "book": "BetOnline",
+      "open_total": 1.5,
+      "fg_open": 1.5
+     },
+     {
+      "event_id": 3834462,
+      "period": "p1",
+      "book": "BetOnline",
+      "open_total": 6.0,
+      "fg_open": 6.0
+     }
+    ]
+   }
+  },
+  "ncaaf": {
+   "rows": 90570,
+   "games": 11264,
+   "seasons": 10,
+   "season_ids": [
+    "3499",
+    "4416",
+    "5627",
+    "8583",
+    "26559",
+    "38104",
+    "38261",
+    "41456",
+    "58017",
+    "86270"
+   ],
+   "date_min": "2018-01-01",
+   "date_max": "2026-08-29",
+   "periods": {
+    "1st_half": {
+     "rows": 11264,
+     "open_present": 8543,
+     "close_present": 8543,
+     "open_min": 13.5,
+     "open_med": 27.5,
+     "open_max": 50.5,
+     "close_min": 13.0,
+     "close_med": 27.5,
+     "close_max": 49.5,
+     "open_out_of_bounds": 0,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      10,
+      60
+     ],
+     "bad_open_examples": []
+    },
+    "2nd_half": {
+     "rows": 11264,
+     "open_present": 8647,
+     "close_present": 8647,
+     "open_min": 1.0,
+     "open_med": 24.5,
+     "open_max": 44.5,
+     "close_min": 13.0,
+     "close_med": 24.5,
+     "close_max": 44.5,
+     "open_out_of_bounds": 1,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      10,
+      60
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2018-10-20 00:00:00",
+       "event_id": 3448656,
+       "book": "BetOnline",
+       "open_total": 1.0,
+       "close_total": 21.5,
+       "total_score": 14.0
+      }
+     ]
+    },
+    "full_game": {
+     "rows": 11264,
+     "open_present": 11125,
+     "close_present": 11125,
+     "open_min": 27.5,
+     "open_med": 54.0,
+     "open_max": 153.0,
+     "close_min": 24.5,
+     "close_med": 53.5,
+     "close_max": 91.5,
+     "open_out_of_bounds": 2,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      24,
+      110
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2019-09-14 00:00:00",
+       "event_id": 3771843,
+       "book": "BetOnline",
+       "open_total": 115.0,
+       "close_total": 64.0,
+       "total_score": 47.0
+      },
+      {
+       "date_et": "2020-10-17 00:00:00",
+       "event_id": 4089529,
+       "book": "Bovada",
+       "open_total": 153.0,
+       "close_total": 48.0,
+       "total_score": 52.0
+      }
+     ]
+    },
+    "overtime": {
+     "rows": 460,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "q1": {
+     "rows": 11264,
+     "open_present": 6386,
+     "close_present": 6385,
+     "open_min": 6.5,
+     "open_med": 12.5,
+     "open_max": 19.5,
+     "close_min": 6.5,
+     "close_med": 12.5,
+     "close_max": 19.5,
+     "open_out_of_bounds": 0,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      3,
+      35
+     ],
+     "bad_open_examples": []
+    },
+    "q2": {
+     "rows": 11264,
+     "open_present": 3743,
+     "close_present": 3743,
+     "open_min": 7.5,
+     "open_med": 14.0,
+     "open_max": 23.5,
+     "close_min": 6.5,
+     "close_med": 14.0,
+     "close_max": 23.5,
+     "open_out_of_bounds": 0,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      3,
+      35
+     ],
+     "bad_open_examples": []
+    },
+    "q3": {
+     "rows": 11264,
+     "open_present": 4332,
+     "close_present": 4332,
+     "open_min": 6.5,
+     "open_med": 10.5,
+     "open_max": 28.5,
+     "close_min": 6.5,
+     "close_med": 10.5,
+     "close_max": 28.5,
+     "open_out_of_bounds": 0,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      3,
+      35
+     ],
+     "bad_open_examples": []
+    },
+    "q4": {
+     "rows": 11262,
+     "open_present": 3709,
+     "close_present": 3709,
+     "open_min": 7.0,
+     "open_med": 13.5,
+     "open_max": 23.5,
+     "close_min": 7.0,
+     "close_med": 13.5,
+     "close_max": 23.5,
+     "open_out_of_bounds": 0,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      3,
+      35
+     ],
+     "bad_open_examples": []
+    },
+    "regulation": {
+     "rows": 11264,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    }
+   },
+   "flags": {
+    "dup_event_period_book": 0,
+    "dup_event_period_label_book": 0,
+    "bad_open_over_price": 0,
+    "bad_open_under_price": 0,
+    "bad_close_over_price": 0,
+    "bad_close_under_price": 0,
+    "missing_scores": 3,
+    "missing_total_score": 1,
+    "result_vs_close": {
+     "nan": 44087,
+     "Over": 22642,
+     "Under": 22570,
+     "Push": 1271
+    },
+    "result_vs_open": {
+     "nan": 44086,
+     "Under": 22629,
+     "Over": 22619,
+     "Push": 1236
+    },
+    "period_open_within_1_of_fg_open": 1,
+    "period_close_within_10pct_of_fg_close": 0,
+    "period_open_eq_fg_open_examples": [
+     {
+      "event_id": 4731955,
+      "period": "1st_half",
+      "book": "BetOnline",
+      "open_total": 50.5,
+      "fg_open": 50.5
+     }
+    ]
+   }
+  },
+  "mlb": {
+   "rows": 265060,
+   "games": 20281,
+   "seasons": 9,
+   "season_ids": [
+    "4321",
+    "5398",
+    "6823",
+    "26162",
+    "35209",
+    "38236",
+    "40216",
+    "52967",
+    "80686"
+   ],
+   "date_min": "2018-03-29",
+   "date_max": "2026-08-31",
+   "periods": {
+    "1st_half": {
+     "rows": 20280,
+     "open_present": 20242,
+     "close_present": 20236,
+     "open_min": 0.5,
+     "open_med": 4.5,
+     "open_max": 44.0,
+     "close_min": 2.5,
+     "close_med": 4.5,
+     "close_max": 10.5,
+     "open_out_of_bounds": 2,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      1,
+      12
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2018-10-06 00:00:00",
+       "event_id": 3637369,
+       "book": "BetOnline",
+       "open_total": 0.5,
+       "close_total": 4.0,
+       "total_score": 1.0
+      },
+      {
+       "date_et": "2019-04-25 00:00:00",
+       "event_id": 3728497,
+       "book": "BetOnline",
+       "open_total": 44.0,
+       "close_total": 3.5,
+       "total_score": 2.0
+      }
+     ]
+    },
+    "2nd_half": {
+     "rows": 20271,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "extra_innings": {
+     "rows": 1966,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "full_game": {
+     "rows": 20281,
+     "open_present": 20272,
+     "close_present": 20250,
+     "open_min": 3.0,
+     "open_med": 8.5,
+     "open_max": 16.5,
+     "close_min": 4.5,
+     "close_med": 8.5,
+     "close_max": 26.5,
+     "open_out_of_bounds": 3,
+     "close_out_of_bounds": 3,
+     "bounds": [
+      5,
+      17
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2019-06-14 00:00:00",
+       "event_id": 3728163,
+       "book": "BetOnline",
+       "open_total": 3.0,
+       "close_total": 8.0,
+       "total_score": 8.0
+      },
+      {
+       "date_et": "2021-06-21 00:00:00",
+       "event_id": 4315548,
+       "book": "BetOnline",
+       "open_total": 4.0,
+       "close_total": 5.0,
+       "total_score": 6.0
+      },
+      {
+       "date_et": "2021-07-07 00:00:00",
+       "event_id": 4462991,
+       "book": "BetOnline",
+       "open_total": 4.5,
+       "close_total": 4.5,
+       "total_score": 7.0
+      }
+     ]
+    },
+    "inning_1": {
+     "rows": 20277,
+     "open_present": 4540,
+     "close_present": 4540,
+     "open_min": 0.5,
+     "open_med": 1.5,
+     "open_max": 15.0,
+     "close_min": 1.5,
+     "close_med": 1.5,
+     "close_max": 1.5,
+     "open_out_of_bounds": 4,
+     "close_out_of_bounds": 0,
+     "bounds": [
+      0.5,
+      3.5
+     ],
+     "bad_open_examples": [
+      {
+       "date_et": "2018-07-23 00:00:00",
+       "event_id": 3386532,
+       "book": "Bovada",
+       "open_total": 15.0,
+       "close_total": 1.5,
+       "total_score": 0.0
+      },
+      {
+       "date_et": "2019-09-06 00:00:00",
+       "event_id": 3728444,
+       "book": "Bovada",
+       "open_total": 10.0,
+       "close_total": 1.5,
+       "total_score": 1.0
+      },
+      {
+       "date_et": "2019-09-14 00:00:00",
+       "event_id": 3729216,
+       "book": "Bovada",
+       "open_total": 10.5,
+       "close_total": 1.5,
+       "total_score": 0.0
+      },
+      {
+       "date_et": "2019-10-09 00:00:00",
+       "event_id": 3931213,
+       "book": "Bovada",
+       "open_total": 9.0,
+       "close_total": 1.5,
+       "total_score": 2.0
+      }
+     ]
+    },
+    "inning_2": {
+     "rows": 20277,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "inning_3": {
+     "rows": 20279,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "inning_4": {
+     "rows": 20278,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "inning_5": {
+     "rows": 20279,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "inning_6": {
+     "rows": 20269,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "inning_7": {
+     "rows": 20258,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "inning_8": {
+     "rows": 20050,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "inning_9": {
+     "rows": 20016,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    },
+    "regulation": {
+     "rows": 20279,
+     "open_present": 0,
+     "close_present": 0,
+     "open_min": null,
+     "open_med": null,
+     "open_max": null,
+     "close_min": null,
+     "close_med": null,
+     "close_max": null
+    }
+   },
+   "flags": {
+    "dup_event_period_book": 0,
+    "dup_event_period_label_book": 0,
+    "bad_open_over_price": 0,
+    "bad_open_under_price": 0,
+    "bad_close_over_price": 0,
+    "bad_close_under_price": 0,
+    "missing_scores": 38,
+    "missing_total_score": 6,
+    "result_vs_close": {
+     "nan": 220040,
+     "Under": 22419,
+     "Over": 20508,
+     "Push": 2093
+    },
+    "result_vs_open": {
+     "nan": 220012,
+     "Under": 22729,
+     "Over": 20330,
+     "Push": 1989
+    },
+    "period_open_within_1_of_fg_open": 1,
+    "period_close_within_10pct_of_fg_close": 0,
+    "period_open_eq_fg_open_examples": [
+     {
+      "event_id": 4748314,
+      "period": "1st_half",
+      "book": "BetOnline",
+      "open_total": 8.5,
+      "fg_open": 8.5
+     }
+    ]
+   }
+  }
+ },
+ "cohorts": {
+  "staging/cbb_pipeline/runs/CBB-v1-20261012T070004Z": {
+   "dir": "staging/cbb_pipeline/runs/CBB-v1-20261012T070004Z",
+   "files": {
+    "games.csv": {
+     "rows": 46371,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "season",
+      "season_type",
+      "home",
+      "away",
+      "home_abbr",
+      "away_abbr",
+      "home_team",
+      "away_team",
+      "h_fg",
+      "a_fg",
+      "final_row_valid",
+      "h_h1",
+      "a_h1",
+      "h1_row_valid",
+      "h_h2",
+      "a_h2",
+      "h2_row_valid",
+      "h_regulation",
+      "a_regulation",
+      "regulation_row_valid",
+      "h_overtime",
+      "a_overtime",
+      "overtime_row_valid",
+      "playoff",
+      "population",
+      "venue_status",
+      "fg_total",
+      "h1_total",
+      "h2_total",
+      "fg_outcome_valid",
+      "h1_outcome_valid",
+      "h2_outcome_valid",
+      "h2_arithmetic_scope",
+      "h_derived_regulation_h2",
+      "a_derived_regulation_h2",
+      "observed_end_component",
+      "season_window_eligible",
+      "exclusion_reason"
+     ],
+     "games": 46371,
+     "date_min": "2018-01-01",
+     "date_max": "2026-04-06",
+     "seasons": 9,
+     "season_list": [
+      "25541",
+      "35279",
+      "3636",
+      "38103",
+      "38305",
+      "44306",
+      "4662",
+      "5892",
+      "64621"
+     ],
+     "population": {}
+    },
+    "quotes.csv": {
+     "rows": 278226,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "period",
+      "book",
+      "source_row",
+      "quote_kind",
+      "decision_utc",
+      "line",
+      "over_american",
+      "under_american",
+      "over_decimal",
+      "under_decimal",
+      "quote_eligible",
+      "exclusion_reason",
+      "model_quote_selected"
+     ],
+     "events": 46371,
+     "periods": {
+      "fg": 92742,
+      "h1": 92742,
+      "h2": 92742
+     },
+     "quote_kind": {
+      "open": 139113,
+      "close": 139113
+     },
+     "books": {
+      "BetOnline": 221792,
+      "Bovada": 30238,
+      "paid_44": 13624,
+      "paid_84": 4576,
+      "paid_82": 970,
+      "BookMaker": 560,
+      "paid_36": 454,
+      "paid_29": 40,
+      "paid_28": 12,
+      "paid_16": 6
+     },
+     "eligible": {
+      "true": 180169,
+      "false": 98057
+     },
+     "selected": {
+      "true": 180169,
+      "false": 98057
+     },
+     "line_min": 4.0,
+     "line_max": 589.0,
+     "period_x_kind": {
+      "fg|close": 46371,
+      "fg|open": 46371,
+      "h1|close": 46371,
+      "h1|open": 46371,
+      "h2|close": 46371,
+      "h2|open": 46371
+     },
+     "events_with_both_open_close": 46371
+    },
+    "features.csv": {
+     "rows": 67545,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "period",
+      "book",
+      "source_row",
+      "quote_kind",
+      "decision_utc",
+      "line",
+      "over_american",
+      "under_american",
+      "over_decimal",
+      "under_decimal",
+      "quote_eligible",
+      "exclusion_reason",
+      "model_quote_selected",
+      "snapshot_date",
+      "log_expected_total",
+      "point_strength_imbalance",
+      "rest_short",
+      "rest_long",
+      "postseason",
+      "cold_less_seen",
+      "cold_more_seen",
+      "feature_result_date",
+      "feature_available_assumed_utc",
+      "season",
+      "home",
+      "away",
+      "fg_total",
+      "fg_outcome_valid",
+      "h1_total",
+      "h1_outcome_valid",
+      "h2_total",
+      "h2_outcome_valid",
+      "actual_total",
+      "outcome_valid"
+     ],
+     "events": 17288,
+     "periods": {
+      "h1": 33853,
+      "fg": 33687,
+      "h2": 5
+     },
+     "seasons": [
+      "25541",
+      "3636",
+      "4662",
+      "5892"
+     ],
+     "actual_total_nonnull": 67545,
+     "outcome_valid_true": 67426
+    }
+   }
+  },
+  "staging/cbb_pipeline/runs/CBB-v1-20261012T070233Z": {
+   "dir": "staging/cbb_pipeline/runs/CBB-v1-20261012T070233Z",
+   "files": {
+    "games.csv": {
+     "rows": 46371,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "season",
+      "season_type",
+      "home",
+      "away",
+      "home_abbr",
+      "away_abbr",
+      "home_team",
+      "away_team",
+      "h_fg",
+      "a_fg",
+      "final_row_valid",
+      "h_h1",
+      "a_h1",
+      "h1_row_valid",
+      "h_h2",
+      "a_h2",
+      "h2_row_valid",
+      "h_regulation",
+      "a_regulation",
+      "regulation_row_valid",
+      "h_overtime",
+      "a_overtime",
+      "overtime_row_valid",
+      "playoff",
+      "population",
+      "venue_status",
+      "fg_total",
+      "h1_total",
+      "h2_total",
+      "fg_outcome_valid",
+      "h1_outcome_valid",
+      "h2_outcome_valid",
+      "h2_arithmetic_scope",
+      "h_derived_regulation_h2",
+      "a_derived_regulation_h2",
+      "observed_end_component",
+      "season_window_eligible",
+      "exclusion_reason"
+     ],
+     "games": 46371,
+     "date_min": "2018-01-01",
+     "date_max": "2026-04-06",
+     "seasons": 9,
+     "season_list": [
+      "25541",
+      "35279",
+      "3636",
+      "38103",
+      "38305",
+      "44306",
+      "4662",
+      "5892",
+      "64621"
+     ],
+     "population": {}
+    },
+    "quotes.csv": {
+     "rows": 278226,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "period",
+      "book",
+      "source_row",
+      "quote_kind",
+      "decision_utc",
+      "line",
+      "over_american",
+      "under_american",
+      "over_decimal",
+      "under_decimal",
+      "quote_eligible",
+      "exclusion_reason",
+      "model_quote_selected"
+     ],
+     "events": 46371,
+     "periods": {
+      "fg": 92742,
+      "h1": 92742,
+      "h2": 92742
+     },
+     "quote_kind": {
+      "open": 139113,
+      "close": 139113
+     },
+     "books": {
+      "BetOnline": 221792,
+      "Bovada": 30238,
+      "paid_44": 13624,
+      "paid_84": 4576,
+      "paid_82": 970,
+      "BookMaker": 560,
+      "paid_36": 454,
+      "paid_29": 40,
+      "paid_28": 12,
+      "paid_16": 6
+     },
+     "eligible": {
+      "true": 180169,
+      "false": 98057
+     },
+     "selected": {
+      "true": 180169,
+      "false": 98057
+     },
+     "line_min": 4.0,
+     "line_max": 589.0,
+     "period_x_kind": {
+      "fg|close": 46371,
+      "fg|open": 46371,
+      "h1|close": 46371,
+      "h1|open": 46371,
+      "h2|close": 46371,
+      "h2|open": 46371
+     },
+     "events_with_both_open_close": 46371
+    },
+    "features.csv": {
+     "rows": 180150,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "period",
+      "book",
+      "source_row",
+      "quote_kind",
+      "decision_utc",
+      "line",
+      "over_american",
+      "under_american",
+      "over_decimal",
+      "under_decimal",
+      "quote_eligible",
+      "exclusion_reason",
+      "model_quote_selected",
+      "snapshot_date",
+      "log_expected_total",
+      "point_strength_imbalance",
+      "rest_short",
+      "rest_long",
+      "postseason",
+      "cold_less_seen",
+      "cold_more_seen",
+      "feature_result_date",
+      "feature_available_assumed_utc",
+      "season",
+      "home",
+      "away",
+      "fg_total",
+      "fg_outcome_valid",
+      "h1_total",
+      "h1_outcome_valid",
+      "h2_total",
+      "h2_outcome_valid",
+      "actual_total",
+      "outcome_valid"
+     ],
+     "events": 45973,
+     "periods": {
+      "fg": 89755,
+      "h1": 89430,
+      "h2": 965
+     },
+     "seasons": [
+      "25541",
+      "35279",
+      "3636",
+      "38103",
+      "38305",
+      "44306",
+      "4662",
+      "5892",
+      "64621"
+     ],
+     "actual_total_nonnull": 180150,
+     "outcome_valid_true": 180021
+    },
+    "backtest_predictions.csv": {
+     "rows": 89392,
+     "cols": [
+      "event_id",
+      "date",
+      "season",
+      "home",
+      "away",
+      "period",
+      "quote_kind",
+      "book",
+      "decision_utc",
+      "start_utc",
+      "line",
+      "actual_total",
+      "mean_count_model",
+      "q_over_conditional",
+      "p_push",
+      "p_over",
+      "p_under",
+      "over_decimal",
+      "under_decimal",
+      "point_ev_over",
+      "point_ev_under",
+      "conservative_ev_over",
+      "conservative_ev_under",
+      "qualified",
+      "side",
+      "decimal",
+      "point_ev",
+      "conservative_ev",
+      "p_win_conditional",
+      "p_win",
+      "profit",
+      "family"
+     ]
+    }
+   }
+  },
+  "staging/cfb_pipeline/runs/CFB-v1-20261012T071909Z": {
+   "dir": "staging/cfb_pipeline/runs/CFB-v1-20261012T071909Z",
+   "files": {
+    "games.csv": {
+     "rows": 11264,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "season",
+      "season_type",
+      "season_week",
+      "home",
+      "away",
+      "home_abbr",
+      "away_abbr",
+      "home_team",
+      "away_team",
+      "h_fg",
+      "a_fg",
+      "final_row_valid",
+      "h_h1",
+      "a_h1",
+      "h1_row_valid",
+      "h_h2",
+      "a_h2",
+      "h2_row_valid",
+      "h_q1",
+      "a_q1",
+      "q1_row_valid",
+      "h_q2",
+      "a_q2",
+      "q2_row_valid",
+      "h_q3",
+      "a_q3",
+      "q3_row_valid",
+      "h_q4",
+      "a_q4",
+      "q4_row_valid",
+      "h_regulation",
+      "a_regulation",
+      "regulation_row_valid",
+      "h_overtime",
+      "a_overtime",
+      "overtime_row_valid",
+      "playoff",
+      "population",
+      "venue_status",
+      "fg_total",
+      "h1_total",
+      "h2_total",
+      "q1_total",
+      "q2_total",
+      "q3_total",
+      "q4_total",
+      "fg_outcome_valid",
+      "observed_end_component",
+      "h1_outcome_valid",
+      "h2_outcome_valid",
+      "q1_outcome_valid",
+      "q2_outcome_valid",
+      "q3_outcome_valid",
+      "q4_outcome_valid",
+      "h2_arithmetic_scope",
+      "q4_arithmetic_scope",
+      "season_window_eligible"
+     ],
+     "games": 11264,
+     "date_min": "2018-01-01",
+     "date_max": "2026-08-29",
+     "seasons": 10,
+     "season_list": [
+      "26559",
+      "3499",
+      "38104",
+      "38261",
+      "41456",
+      "4416",
+      "5627",
+      "58017",
+      "8583",
+      "86270"
+     ],
+     "population": {}
+    },
+    "quotes.csv": {
+     "rows": 157692,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "period",
+      "book",
+      "source_row",
+      "quote_kind",
+      "decision_utc",
+      "line",
+      "over_american",
+      "under_american",
+      "over_decimal",
+      "under_decimal",
+      "quote_eligible",
+      "exclusion_reason",
+      "model_quote_selected"
+     ],
+     "events": 11264,
+     "periods": {
+      "fg": 22528,
+      "h1": 22528,
+      "q1": 22528,
+      "q2": 22528,
+      "q3": 22528,
+      "h2": 22528,
+      "q4": 22524
+     },
+     "quote_kind": {
+      "open": 78846,
+      "close": 78846
+     },
+     "books": {
+      "BetOnline": 54044,
+      "paid_44": 13904,
+      "paid_82": 10812,
+      "BookMaker": 6172,
+      "Bovada": 5696,
+      "paid_84": 2258,
+      "paid_36": 26,
+      "paid_28": 26,
+      "paid_16": 20,
+      "paid_123": 8
+     },
+     "eligible": {
+      "false": 85422,
+      "true": 72270
+     },
+     "selected": {
+      "false": 85422,
+      "true": 72270
+     },
+     "line_min": 1.0,
+     "line_max": 153.0,
+     "period_x_kind": {
+      "fg|close": 11264,
+      "fg|open": 11264,
+      "h1|close": 11264,
+      "h1|open": 11264,
+      "h2|close": 11264,
+      "h2|open": 11264,
+      "q1|close": 11264,
+      "q1|open": 11264,
+      "q2|close": 11264,
+      "q2|open": 11264,
+      "q3|close": 11264,
+      "q3|open": 11264,
+      "q4|close": 11262,
+      "q4|open": 11262
+     },
+     "events_with_both_open_close": 11264
+    },
+    "features.csv": {
+     "rows": 72059,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "period",
+      "book",
+      "source_row",
+      "quote_kind",
+      "decision_utc",
+      "line",
+      "over_american",
+      "under_american",
+      "over_decimal",
+      "under_decimal",
+      "quote_eligible",
+      "exclusion_reason",
+      "model_quote_selected",
+      "snapshot_date",
+      "log_expected_total",
+      "point_strength_imbalance",
+      "rest_short",
+      "rest_long",
+      "postseason",
+      "cold_less_seen",
+      "cold_more_seen",
+      "feature_result_date",
+      "feature_available_assumed_utc",
+      "season",
+      "home",
+      "away",
+      "fg_total",
+      "fg_outcome_valid",
+      "h1_total",
+      "h1_outcome_valid",
+      "h2_total",
+      "h2_outcome_valid",
+      "q1_total",
+      "q1_outcome_valid",
+      "q2_total",
+      "q2_outcome_valid",
+      "q3_total",
+      "q3_outcome_valid",
+      "q4_total",
+      "q4_outcome_valid",
+      "actual_total",
+      "outcome_valid"
+     ],
+     "events": 11079,
+     "periods": {
+      "fg": 21346,
+      "h1": 16600,
+      "q1": 12589,
+      "q2": 7338,
+      "q4": 7334,
+      "q3": 6779,
+      "h2": 73
+     },
+     "seasons": [
+      "26559",
+      "3499",
+      "38104",
+      "38261",
+      "41456",
+      "4416",
+      "5627",
+      "58017",
+      "8583"
+     ],
+     "actual_total_nonnull": 72057,
+     "outcome_valid_true": 72033
+    },
+    "backtest_predictions.csv": {
+     "rows": 39721,
+     "cols": [
+      "event_id",
+      "date",
+      "season",
+      "home",
+      "away",
+      "period",
+      "quote_kind",
+      "book",
+      "decision_utc",
+      "start_utc",
+      "line",
+      "actual_total",
+      "mean_count_model",
+      "q_over_conditional",
+      "p_push",
+      "p_over",
+      "p_under",
+      "over_decimal",
+      "under_decimal",
+      "point_ev_over",
+      "point_ev_under",
+      "conservative_ev_over",
+      "conservative_ev_under",
+      "qualified",
+      "side",
+      "decimal",
+      "point_ev",
+      "conservative_ev",
+      "p_win_conditional",
+      "p_win",
+      "profit",
+      "family"
+     ]
+    }
+   }
+  },
+  "staging/nfl_pipeline/runs/NFL-v1-20261012T064120Z": {
+   "dir": "staging/nfl_pipeline/runs/NFL-v1-20261012T064120Z",
+   "files": {
+    "games.csv": {
+     "rows": 2240,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "season",
+      "season_type",
+      "home",
+      "away",
+      "h_fg",
+      "a_fg",
+      "final_row_valid",
+      "h_h1",
+      "a_h1",
+      "h1_row_valid",
+      "h_h2",
+      "a_h2",
+      "h2_row_valid",
+      "h_q1",
+      "a_q1",
+      "q1_row_valid",
+      "h_q2",
+      "a_q2",
+      "q2_row_valid",
+      "h_q3",
+      "a_q3",
+      "q3_row_valid",
+      "h_q4",
+      "a_q4",
+      "q4_row_valid",
+      "h_regulation",
+      "a_regulation",
+      "regulation_row_valid",
+      "h_overtime",
+      "a_overtime",
+      "overtime_row_valid",
+      "playoff",
+      "fg_total",
+      "h1_total",
+      "h2_total",
+      "q1_total",
+      "q2_total",
+      "q3_total",
+      "q4_total",
+      "fg_outcome_valid",
+      "observed_end_component",
+      "h1_outcome_valid",
+      "h2_outcome_valid",
+      "q1_outcome_valid",
+      "q2_outcome_valid",
+      "q3_outcome_valid",
+      "q4_outcome_valid",
+      "exclusion_reason"
+     ],
+     "games": 2240,
+     "date_min": "2018-01-06",
+     "date_max": "2026-02-08",
+     "seasons": 9,
+     "season_list": [
+      "29178",
+      "3524",
+      "38109",
+      "38292",
+      "42499",
+      "4494",
+      "5703",
+      "59654",
+      "8582"
+     ]
+    },
+    "quotes.csv": {
+     "rows": 31360,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "period",
+      "book",
+      "source_row",
+      "quote_kind",
+      "decision_utc",
+      "line",
+      "over_american",
+      "under_american",
+      "over_decimal",
+      "under_decimal",
+      "quote_eligible",
+      "exclusion_reason",
+      "model_quote_selected"
+     ],
+     "events": 2240,
+     "periods": {
+      "fg": 4480,
+      "h1": 4480,
+      "q1": 4480,
+      "q2": 4480,
+      "q3": 4480,
+      "q4": 4480,
+      "h2": 4480
+     },
+     "quote_kind": {
+      "open": 15680,
+      "close": 15680
+     },
+     "books": {
+      "BetOnline": 27432,
+      "Bovada": 2668,
+      "BookMaker": 674,
+      "paid_16": 314,
+      "paid_84": 200,
+      "paid_36": 22,
+      "paid_44": 22
+     },
+     "eligible": {
+      "true": 26499,
+      "false": 4861
+     },
+     "selected": {
+      "true": 26499,
+      "false": 4861
+     },
+     "line_min": 4.0,
+     "line_max": 64.5,
+     "period_x_kind": {
+      "fg|close": 2240,
+      "fg|open": 2240,
+      "h1|close": 2240,
+      "h1|open": 2240,
+      "h2|close": 2240,
+      "h2|open": 2240,
+      "q1|close": 2240,
+      "q1|open": 2240,
+      "q2|close": 2240,
+      "q2|open": 2240,
+      "q3|close": 2240,
+      "q3|open": 2240,
+      "q4|close": 2240,
+      "q4|open": 2240
+     },
+     "events_with_both_open_close": 2240
+    },
+    "features.csv": {
+     "rows": 31360,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "period",
+      "book",
+      "source_row",
+      "quote_kind",
+      "decision_utc",
+      "line",
+      "over_american",
+      "under_american",
+      "over_decimal",
+      "under_decimal",
+      "quote_eligible",
+      "exclusion_reason",
+      "model_quote_selected",
+      "snapshot_date",
+      "log_expected_total",
+      "point_strength_imbalance",
+      "rest_home",
+      "rest_away",
+      "playoff",
+      "cold_home",
+      "cold_away",
+      "feature_result_date",
+      "feature_available_assumed_utc",
+      "season",
+      "home",
+      "away",
+      "fg_total",
+      "fg_outcome_valid",
+      "h1_total",
+      "h1_outcome_valid",
+      "h2_total",
+      "h2_outcome_valid",
+      "q1_total",
+      "q1_outcome_valid",
+      "q2_total",
+      "q2_outcome_valid",
+      "q3_total",
+      "q3_outcome_valid",
+      "q4_total",
+      "q4_outcome_valid",
+      "actual_total",
+      "outcome_valid"
+     ],
+     "events": 2240,
+     "periods": {
+      "fg": 4480,
+      "h1": 4480,
+      "q1": 4480,
+      "q2": 4480,
+      "q3": 4480,
+      "q4": 4480,
+      "h2": 4480
+     },
+     "seasons": [
+      "29178",
+      "3524",
+      "38109",
+      "38292",
+      "42499",
+      "4494",
+      "5703",
+      "59654",
+      "8582"
+     ],
+     "actual_total_nonnull": 31360,
+     "outcome_valid_true": 31360
+    },
+    "backtest_predictions.csv": {
+     "rows": 13500,
+     "cols": [
+      "event_id",
+      "date",
+      "season",
+      "home",
+      "away",
+      "period",
+      "quote_kind",
+      "book",
+      "decision_utc",
+      "start_utc",
+      "line",
+      "actual_total",
+      "mean_count_model",
+      "q_over_conditional",
+      "p_push",
+      "p_over",
+      "p_under",
+      "over_decimal",
+      "under_decimal",
+      "point_ev_over",
+      "point_ev_under",
+      "conservative_ev_over",
+      "conservative_ev_under",
+      "qualified",
+      "side",
+      "decimal",
+      "point_ev",
+      "conservative_ev",
+      "p_win_conditional",
+      "p_win",
+      "profit",
+      "family"
+     ]
+    }
+   }
+  },
+  "staging/nfl_pipeline/runs/NFL-v1-20261012T064343Z": {
+   "dir": "staging/nfl_pipeline/runs/NFL-v1-20261012T064343Z",
+   "files": {
+    "games.csv": {
+     "rows": 2240,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "season",
+      "season_type",
+      "home",
+      "away",
+      "h_fg",
+      "a_fg",
+      "final_row_valid",
+      "h_h1",
+      "a_h1",
+      "h1_row_valid",
+      "h_h2",
+      "a_h2",
+      "h2_row_valid",
+      "h_q1",
+      "a_q1",
+      "q1_row_valid",
+      "h_q2",
+      "a_q2",
+      "q2_row_valid",
+      "h_q3",
+      "a_q3",
+      "q3_row_valid",
+      "h_q4",
+      "a_q4",
+      "q4_row_valid",
+      "h_regulation",
+      "a_regulation",
+      "regulation_row_valid",
+      "h_overtime",
+      "a_overtime",
+      "overtime_row_valid",
+      "playoff",
+      "fg_total",
+      "h1_total",
+      "h2_total",
+      "q1_total",
+      "q2_total",
+      "q3_total",
+      "q4_total",
+      "fg_outcome_valid",
+      "observed_end_component",
+      "h1_outcome_valid",
+      "h2_outcome_valid",
+      "q1_outcome_valid",
+      "q2_outcome_valid",
+      "q3_outcome_valid",
+      "q4_outcome_valid",
+      "exclusion_reason"
+     ],
+     "games": 2240,
+     "date_min": "2018-01-06",
+     "date_max": "2026-02-08",
+     "seasons": 9,
+     "season_list": [
+      "29178",
+      "3524",
+      "38109",
+      "38292",
+      "42499",
+      "4494",
+      "5703",
+      "59654",
+      "8582"
+     ]
+    },
+    "quotes.csv": {
+     "rows": 31360,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "period",
+      "book",
+      "source_row",
+      "quote_kind",
+      "decision_utc",
+      "line",
+      "over_american",
+      "under_american",
+      "over_decimal",
+      "under_decimal",
+      "quote_eligible",
+      "exclusion_reason",
+      "model_quote_selected"
+     ],
+     "events": 2240,
+     "periods": {
+      "fg": 4480,
+      "h1": 4480,
+      "q1": 4480,
+      "q2": 4480,
+      "q3": 4480,
+      "q4": 4480,
+      "h2": 4480
+     },
+     "quote_kind": {
+      "open": 15680,
+      "close": 15680
+     },
+     "books": {
+      "BetOnline": 27432,
+      "Bovada": 2668,
+      "BookMaker": 674,
+      "paid_16": 314,
+      "paid_84": 200,
+      "paid_36": 22,
+      "paid_44": 22
+     },
+     "eligible": {
+      "true": 26499,
+      "false": 4861
+     },
+     "selected": {
+      "true": 26499,
+      "false": 4861
+     },
+     "line_min": 4.0,
+     "line_max": 64.5,
+     "period_x_kind": {
+      "fg|close": 2240,
+      "fg|open": 2240,
+      "h1|close": 2240,
+      "h1|open": 2240,
+      "h2|close": 2240,
+      "h2|open": 2240,
+      "q1|close": 2240,
+      "q1|open": 2240,
+      "q2|close": 2240,
+      "q2|open": 2240,
+      "q3|close": 2240,
+      "q3|open": 2240,
+      "q4|close": 2240,
+      "q4|open": 2240
+     },
+     "events_with_both_open_close": 2240
+    },
+    "features.csv": {
+     "rows": 31360,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "period",
+      "book",
+      "source_row",
+      "quote_kind",
+      "decision_utc",
+      "line",
+      "over_american",
+      "under_american",
+      "over_decimal",
+      "under_decimal",
+      "quote_eligible",
+      "exclusion_reason",
+      "model_quote_selected",
+      "snapshot_date",
+      "log_expected_total",
+      "point_strength_imbalance",
+      "rest_home",
+      "rest_away",
+      "playoff",
+      "cold_home",
+      "cold_away",
+      "feature_result_date",
+      "feature_available_assumed_utc",
+      "season",
+      "home",
+      "away",
+      "fg_total",
+      "fg_outcome_valid",
+      "h1_total",
+      "h1_outcome_valid",
+      "h2_total",
+      "h2_outcome_valid",
+      "q1_total",
+      "q1_outcome_valid",
+      "q2_total",
+      "q2_outcome_valid",
+      "q3_total",
+      "q3_outcome_valid",
+      "q4_total",
+      "q4_outcome_valid",
+      "actual_total",
+      "outcome_valid"
+     ],
+     "events": 2240,
+     "periods": {
+      "fg": 4480,
+      "h1": 4480,
+      "q1": 4480,
+      "q2": 4480,
+      "q3": 4480,
+      "q4": 4480,
+      "h2": 4480
+     },
+     "seasons": [
+      "29178",
+      "3524",
+      "38109",
+      "38292",
+      "42499",
+      "4494",
+      "5703",
+      "59654",
+      "8582"
+     ],
+     "actual_total_nonnull": 31360,
+     "outcome_valid_true": 31360
+    },
+    "backtest_predictions.csv": {
+     "rows": 13500,
+     "cols": [
+      "event_id",
+      "date",
+      "season",
+      "home",
+      "away",
+      "period",
+      "quote_kind",
+      "book",
+      "decision_utc",
+      "start_utc",
+      "line",
+      "actual_total",
+      "mean_count_model",
+      "q_over_conditional",
+      "p_push",
+      "p_over",
+      "p_under",
+      "over_decimal",
+      "under_decimal",
+      "point_ev_over",
+      "point_ev_under",
+      "conservative_ev_over",
+      "conservative_ev_under",
+      "qualified",
+      "side",
+      "decimal",
+      "point_ev",
+      "conservative_ev",
+      "p_win_conditional",
+      "p_win",
+      "profit",
+      "family"
+     ]
+    }
+   }
+  },
+  "staging/nhl_pipeline/runs/NHL-v1-20261012T061455Z": {
+   "dir": "staging/nhl_pipeline/runs/NHL-v1-20261012T061455Z",
+   "files": {}
+  },
+  "staging/nhl_pipeline/runs/NHL-v1-20261012T061607Z": {
+   "dir": "staging/nhl_pipeline/runs/NHL-v1-20261012T061607Z",
+   "files": {
+    "games.csv": {
+     "rows": 11238,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "season",
+      "season_type",
+      "home",
+      "away",
+      "h_fg",
+      "a_fg",
+      "final_row_valid",
+      "h_p1",
+      "a_p1",
+      "p1_row_valid",
+      "h_p2",
+      "a_p2",
+      "p2_row_valid",
+      "h_p3",
+      "a_p3",
+      "p3_row_valid",
+      "h_regulation",
+      "a_regulation",
+      "regulation_row_valid",
+      "h_overtime",
+      "a_overtime",
+      "overtime_row_valid",
+      "h_shootout",
+      "a_shootout",
+      "shootout_row_valid",
+      "playoff",
+      "fg_total",
+      "p1_total",
+      "p2_total",
+      "p3_total",
+      "fg_outcome_valid",
+      "observed_end_component",
+      "p1_outcome_valid",
+      "p2_outcome_valid",
+      "p3_outcome_valid",
+      "exclusion_reason"
+     ],
+     "games": 11238,
+     "date_min": "2018-01-01",
+     "date_max": "2026-06-14",
+     "seasons": 9,
+     "season_list": [
+      "25613",
+      "26084",
+      "3804",
+      "38171",
+      "38413",
+      "47393",
+      "4760",
+      "6171",
+      "70851"
+     ]
+    },
+    "quotes.csv": {
+     "rows": 89902,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "period",
+      "book",
+      "source_row",
+      "quote_kind",
+      "decision_utc",
+      "line",
+      "over_american",
+      "under_american",
+      "over_decimal",
+      "under_decimal",
+      "quote_eligible",
+      "exclusion_reason",
+      "model_quote_selected"
+     ],
+     "events": 11238,
+     "periods": {
+      "fg": 22476,
+      "p1": 22476,
+      "p2": 22476,
+      "p3": 22474
+     },
+     "quote_kind": {
+      "open": 44951,
+      "close": 44951
+     },
+     "books": {
+      "BetOnline": 44492,
+      "Bovada": 30512,
+      "BookMaker": 14782,
+      "paid_84": 26,
+      "paid_36": 6,
+      "paid_28": 2,
+      "paid_44": 2
+     },
+     "eligible": {
+      "true": 83245,
+      "false": 6657
+     },
+     "selected": {
+      "true": 83245,
+      "false": 6657
+     },
+     "line_min": 0.5,
+     "line_max": 58.5,
+     "period_x_kind": {
+      "fg|close": 11238,
+      "fg|open": 11238,
+      "p1|close": 11238,
+      "p1|open": 11238,
+      "p2|close": 11238,
+      "p2|open": 11238,
+      "p3|close": 11237,
+      "p3|open": 11237
+     },
+     "events_with_both_open_close": 11238
+    },
+    "features.csv": {
+     "rows": 89902,
+     "cols": [
+      "event_id",
+      "date",
+      "start_utc",
+      "period",
+      "book",
+      "source_row",
+      "quote_kind",
+      "decision_utc",
+      "line",
+      "over_american",
+      "under_american",
+      "over_decimal",
+      "under_decimal",
+      "quote_eligible",
+      "exclusion_reason",
+      "model_quote_selected",
+      "snapshot_date",
+      "log_expected_total",
+      "goal_strength_imbalance",
+      "rest_home",
+      "rest_away",
+      "playoff",
+      "cold_home",
+      "cold_away",
+      "feature_result_date",
+      "feature_available_assumed_utc",
+      "season",
+      "home",
+      "away",
+      "fg_total",
+      "fg_outcome_valid",
+      "p1_total",
+      "p1_outcome_valid",
+      "p2_total",
+      "p2_outcome_valid",
+      "p3_total",
+      "p3_outcome_valid",
+      "actual_total",
+      "outcome_valid"
+     ],
+     "events": 11238,
+     "periods": {
+      "fg": 22476,
+      "p1": 22476,
+      "p2": 22476,
+      "p3": 22474
+     },
+     "seasons": [
+      "25613",
+      "26084",
+      "3804",
+      "38171",
+      "38413",
+      "47393",
+      "4760",
+      "6171",
+      "70851"
+     ],
+     "actual_total_nonnull": 89896,
+     "outcome_valid_true": 86336
+    },
+    "backtest_predictions.csv": {
+     "rows": 39953,
+     "cols": [
+      "event_id",
+      "date",
+      "season",
+      "home",
+      "away",
+      "period",
+      "quote_kind",
+      "book",
+      "decision_utc",
+      "start_utc",
+      "line",
+      "actual_total",
+      "mean_count_model",
+      "q_over_conditional",
+      "p_push",
+      "p_over",
+      "p_under",
+      "over_decimal",
+      "under_decimal",
+      "point_ev_over",
+      "point_ev_under",
+      "conservative_ev_over",
+      "conservative_ev_under",
+      "qualified",
+      "side",
+      "decimal",
+      "point_ev",
+      "conservative_ev",
+      "p_win_conditional",
+      "p_win",
+      "profit",
+      "family"
+     ]
+    }
+   }
+  }
+ }
+}

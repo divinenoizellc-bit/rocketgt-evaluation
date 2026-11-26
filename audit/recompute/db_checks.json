@@ -1,0 +1,338 @@
+{
+ "nba": {
+  "sport": "nba",
+  "runs": [
+   {
+    "step": "grade",
+    "status": "ok",
+    "n": 28
+   },
+   {
+    "step": "health",
+    "status": "ok",
+    "n": 31
+   },
+   {
+    "step": "ingest",
+    "status": "fail",
+    "n": 1
+   },
+   {
+    "step": "ingest",
+    "status": "ok",
+    "n": 25
+   },
+   {
+    "step": "predict",
+    "status": "ok",
+    "n": 28
+   },
+   {
+    "step": "train",
+    "status": "ok",
+    "n": 2
+   }
+  ],
+  "n_picks": 131,
+  "n_grades": 121,
+  "n_graded_join": 121,
+  "graded": {
+   "n": 121,
+   "n_nonpush": 121,
+   "pushes": 0,
+   "push_rate": 0.0,
+   "integer_line_rows": 0,
+   "integer_line_pushes": 0,
+   "hit_nonpush": 0.5206611570247934,
+   "mean_cal_hit_prob": 0.5079314049586778,
+   "mean_cal_minus_hit_pp": -1.2729752066115596,
+   "brier": 0.2515802326446281,
+   "roi_all": -0.006623601061414585,
+   "profit_units": -0.8014557284311647,
+   "mean_dec": 1.9070199028031785,
+   "n_ev_pass": 21,
+   "ev_pass_roi": -0.09366388921254346,
+   "ev_pass_n": 21.0,
+   "ev_fail_roi": 0.011654859450322469,
+   "by_tier": {
+    "rest": {
+     "n": 61,
+     "hit": 0.5081967213114754,
+     "roi": -0.03161007972865108,
+     "mean_cal": 0.4959999999999999,
+     "mean_ev": -0.054381882032526564
+    },
+    "top10": {
+     "n": 9,
+     "hit": 0.6666666666666666,
+     "roi": 0.2706243479190339,
+     "mean_cal": 0.5781777777777778,
+     "mean_ev": 0.10360977255880642
+    },
+    "top25": {
+     "n": 21,
+     "hit": 0.47619047619047616,
+     "roi": -0.09255474990464638,
+     "mean_cal": 0.5295285714285715,
+     "mean_ev": 0.007888896315093591
+    },
+    "top50": {
+     "n": 30,
+     "hit": 0.5333333333333333,
+     "roi": 0.02115965839142732,
+     "mean_cal": 0.4960000000000001,
+     "mean_ev": -0.05259251762361392
+    }
+   },
+   "clv_mean_pts": 0.33884297520661155,
+   "clv_mean_prob": -0.0168099173553719,
+   "cal_by_tier": {
+    "rest": 0.4959999999999999,
+    "top10": 0.5781777777777778,
+    "top25": 0.5295285714285715,
+    "top50": 0.4960000000000001
+   },
+   "calibration_bins": [
+    {
+     "bin": "(0.495, 0.601]",
+     "n": 121,
+     "cal": 0.5079314049586778,
+     "hit": 0.5206611570247934,
+     "book": 0.5007140495867769
+    }
+   ],
+   "mean_ev_point": -0.03137946741360591
+  },
+  "picks_integer_lines": 0,
+  "picks_line_min": 207.5,
+  "picks_line_max": 242.5,
+  "picks_by_tier": {
+   "rest": 67,
+   "top50": 30,
+   "top25": 24,
+   "top10": 10
+  }
+ },
+ "nhl": {
+  "sport": "nhl",
+  "runs": [
+   {
+    "step": "grade",
+    "status": "fail",
+    "n": 8
+   },
+   {
+    "step": "grade",
+    "status": "ok",
+    "n": 35
+   },
+   {
+    "step": "health",
+    "status": "ok",
+    "n": 42
+   },
+   {
+    "step": "ingest",
+    "status": "ok",
+    "n": 34
+   },
+   {
+    "step": "predict",
+    "status": "fail",
+    "n": 3
+   },
+   {
+    "step": "predict",
+    "status": "ok",
+    "n": 37
+   },
+   {
+    "step": "train",
+    "status": "ok",
+    "n": 1
+   }
+  ],
+  "n_picks": 201,
+  "n_grades": 184,
+  "n_graded_join": 184,
+  "graded": {
+   "n": 184,
+   "n_nonpush": 184,
+   "pushes": 0,
+   "push_rate": 0.0,
+   "integer_line_rows": 0,
+   "integer_line_pushes": 0,
+   "hit_nonpush": 0.5815217391304348,
+   "mean_cal_hit_prob": 0.521116847826087,
+   "mean_cal_minus_hit_pp": -6.0404891304347785,
+   "brier": 0.24939402907608696,
+   "roi_all": 0.06781326928714775,
+   "profit_units": 12.477641548835186,
+   "mean_dec": 1.8428024458285575,
+   "n_ev_pass": 30,
+   "ev_pass_roi": 0.025997505974222554,
+   "ev_pass_n": 30.0,
+   "ev_fail_roi": 0.07595919720525007,
+   "by_tier": {
+    "rest": {
+     "n": 102,
+     "hit": 0.6274509803921569,
+     "roi": 0.16510261971377982,
+     "mean_cal": 0.5040441176470588,
+     "mean_ev": -0.05668384563356163
+    },
+    "top10": {
+     "n": 17,
+     "hit": 0.6470588235294118,
+     "roi": 0.1656096626684862,
+     "mean_cal": 0.5639,
+     "mean_ev": 0.012885198441323702
+    },
+    "top25": {
+     "n": 35,
+     "hit": 0.42857142857142855,
+     "roi": -0.22988807468086564,
+     "mean_cal": 0.552162857142857,
+     "mean_ev": -0.011673716703224637
+    },
+    "top50": {
+     "n": 30,
+     "hit": 0.5666666666666667,
+     "roi": 0.028929756216522672,
+     "mean_cal": 0.5187000000000003,
+     "mean_ev": -0.04939150435694544
+    }
+   },
+   "clv_mean_pts": 0.10054347826086957,
+   "clv_mean_prob": -0.011672282608695652,
+   "cal_by_tier": {
+    "rest": 0.5040441176470588,
+    "top10": 0.5639,
+    "top25": 0.552162857142857,
+    "top50": 0.5187000000000003
+   },
+   "calibration_bins": [
+    {
+     "bin": "(0.489, 0.507]",
+     "n": 98,
+     "cal": 0.5034459183673469,
+     "hit": 0.6326530612244898,
+     "book": 0.5116561224489796
+    },
+    {
+     "bin": "(0.507, 0.519]",
+     "n": 35,
+     "cal": 0.5186999999999999,
+     "hit": 0.5428571428571428,
+     "book": 0.5254
+    },
+    {
+     "bin": "(0.519, 0.552]",
+     "n": 21,
+     "cal": 0.5464904761904764,
+     "hit": 0.38095238095238093,
+     "book": 0.5344285714285715
+    },
+    {
+     "bin": "(0.552, 0.564]",
+     "n": 30,
+     "cal": 0.5639000000000001,
+     "hit": 0.6,
+     "book": 0.5361766666666665
+    }
+   ],
+   "mean_ev_point": -0.0405055929154457
+  },
+  "picks_integer_lines": 0,
+  "picks_line_min": 5.5,
+  "picks_line_max": 6.5,
+  "picks_by_tier": {
+   "rest": 112,
+   "top25": 37,
+   "top50": 34,
+   "top10": 18
+  }
+ },
+ "nhl_odds": {
+  "n": 11249,
+  "markets": {
+   "total": 11249
+  },
+  "open_close": {
+   "open": 11249
+  },
+  "dups": 0,
+  "dup_groups": 0,
+  "tz": {
+   "ET": 11249
+  },
+  "timestamp_sample": [
+   "2018-03-02 12:43",
+   "2018-03-02 12:46",
+   "2018-03-03 08:48"
+  ],
+  "line_integer": 4800,
+  "overround": 1.0291295035090013
+ },
+ "nhl_scores": {
+  "n_games": 11250,
+  "n_prod_scores": 310,
+  "period_counts": {
+   "14": 11250
+  },
+  "sample_periods": [
+   "{\"away_score_full_game\": 3.0, \"away_score_overtime\": 1.0, \"away_score_p1\": 2.0, \"away_score_p2\": 0.0, \"away_score_p3\": 0.0, \"away_score_regulation\": 2.0, \"away_score_shootout\": null, \"home_score_full_game\": 2.0, \"home_score_overtime\": 0.0, \"home_score_p1\": 0.0, \"home_score_p2\": 1.0, \"home_score_p3\":",
+   "{\"away_score_full_game\": 5.0, \"away_score_overtime\": null, \"away_score_p1\": 0.0, \"away_score_p2\": 4.0, \"away_score_p3\": 1.0, \"away_score_regulation\": 5.0, \"away_score_shootout\": null, \"home_score_full_game\": 1.0, \"home_score_overtime\": null, \"home_score_p1\": 0.0, \"home_score_p2\": 1.0, \"home_score_p3",
+   "{\"away_score_full_game\": 5.0, \"away_score_overtime\": null, \"away_score_p1\": 1.0, \"away_score_p2\": 1.0, \"away_score_p3\": 3.0, \"away_score_regulation\": 5.0, \"away_score_shootout\": null, \"home_score_full_game\": 1.0, \"home_score_overtime\": null, \"home_score_p1\": 1.0, \"home_score_p2\": 0.0, \"home_score_p3",
+   "{\"away_score_full_game\": 2.0, \"away_score_overtime\": null, \"away_score_p1\": 0.0, \"away_score_p2\": 2.0, \"away_score_p3\": 0.0, \"away_score_regulation\": 2.0, \"away_score_shootout\": null, \"home_score_full_game\": 0.0, \"home_score_overtime\": null, \"home_score_p1\": 0.0, \"home_score_p2\": 0.0, \"home_score_p3",
+   "{\"away_score_full_game\": 5.0, \"away_score_overtime\": 1.0, \"away_score_p1\": 2.0, \"away_score_p2\": 1.0, \"away_score_p3\": 1.0, \"away_score_regulation\": 4.0, \"away_score_shootout\": null, \"home_score_full_game\": 4.0, \"home_score_overtime\": 0.0, \"home_score_p1\": 1.0, \"home_score_p2\": 1.0, \"home_score_p3\":",
+   "{\"away_score_full_game\": 4.0, \"away_score_overtime\": null, \"away_score_p1\": 1.0, \"away_score_p2\": 2.0, \"away_score_p3\": 1.0, \"away_score_regulation\": 4.0, \"away_score_shootout\": null, \"home_score_full_game\": 1.0, \"home_score_overtime\": null, \"home_score_p1\": 0.0, \"home_score_p2\": 1.0, \"home_score_p3"
+  ],
+  "prod_scores_sample": [
+   {
+    "sport": "nhl",
+    "event_id": "401874176",
+    "game_date_et": "2026-06-14",
+    "commence_utc": "2026-06-15T00:00Z",
+    "home": "Vegas",
+    "away": "Carolina",
+    "home_score": 0.0,
+    "away_score": 3.0,
+    "state": "post",
+    "fetched_utc": "2026-10-13T01:16:29Z"
+   },
+   {
+    "sport": "nhl",
+    "event_id": "401891773",
+    "game_date_et": "2026-09-29",
+    "commence_utc": "2026-09-29T21:00Z",
+    "home": "Carolina",
+    "away": "Florida",
+    "home_score": 0.0,
+    "away_score": 1.0,
+    "state": "post",
+    "fetched_utc": "2026-10-13T01:16:29Z"
+   },
+   {
+    "sport": "nhl",
+    "event_id": "401891774",
+    "game_date_et": "2026-09-29",
+    "commence_utc": "2026-09-30T00:00Z",
+    "home": "Boston",
+    "away": "N.Y. Rangers",
+    "home_score": 3.0,
+    "away_score": 0.0,
+    "state": "post",
+    "fetched_utc": "2026-10-13T01:16:29Z"
+   }
+  ],
+  "overlap": {
+   "n": 1,
+   "d_total_counts": {
+    "0.0": 1
+   },
+   "n_diff": 0,
+   "diffs": []
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "bets": {
+  "n": 1910,
+  "quote_kind": "open only",
+  "mean_edge_at_open": 0.0762322689275178,
+  "mean_edge_at_close": -0.013562385843465917,
+  "share_edge_positive_at_open": 1.0,
+  "share_edge_positive_at_close": 0.2942408376963351,
+  "mean_decay_pp": 8.979465477098374,
+  "share_close_worse_price": 0.4408376963350785,
+  "mean_clv_price_pct": -0.004104298466391692,
+  "mean_abs_line_move": 0.3413612565445026,
+  "share_line_moved": 0.3612565445026178
+ },
+ "by_sport": {
+  "CBB": {
+   "n": 509,
+   "mean_edge_open": 0.08116018403493967,
+   "mean_edge_close": -0.019060402438667464,
+   "mean_clv_prob": -0.019060402438667464,
+   "share_close_worse_price": 0.24950884086444008
+  },
+  "NFL": {
+   "n": 302,
+   "mean_edge_open": 0.12226960996705274,
+   "mean_edge_close": -0.02183077147554903,
+   "mean_clv_prob": -0.02183077147554903,
+   "share_close_worse_price": 0.36423841059602646
+  },
+  "NHL": {
+   "n": 1099,
+   "mean_edge_open": 0.061299069852342854,
+   "mean_edge_close": -0.008743875463259651,
+   "mean_clv_prob": -0.008743875463259651,
+   "share_close_worse_price": 0.5505004549590536
+  }
+ }
+}

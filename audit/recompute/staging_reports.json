@@ -1,0 +1,167 @@
+{
+ "nhl": {
+  "fg_open": {
+   "bets": 1099,
+   "wins": 549,
+   "losses": 498,
+   "pushes": 52,
+   "roi": -0.00075,
+   "point_ev": 0.0613,
+   "cons_ev": 0.01688,
+   "day_ci": [
+    -0.0527,
+    0.0538
+   ],
+   "fam_ci": [
+    -0.0837,
+    0.0782
+   ],
+   "signoff": false,
+   "calib": {
+    "n_nonpush": 1047,
+    "overall_gap_pp": 3.5964769403261037,
+    "worst_supported_bin_gap_pp": 3.286790740876285,
+    "point_bar_pass": false,
+    "simultaneous_bar_pass": false
+   },
+   "dev_choice": "development_logistic_blend"
+  }
+ },
+ "nfl": {
+  "q1_open": {
+   "bets": 302,
+   "wins": 150,
+   "losses": 142,
+   "pushes": 10,
+   "roi": 0.00221,
+   "point_ev": 0.12227,
+   "cons_ev": 0.0263,
+   "day_ci": [
+    -0.1025,
+    0.1058
+   ],
+   "fam_ci": [
+    -0.1536,
+    0.1605
+   ],
+   "signoff": false,
+   "calib": {
+    "n_nonpush": 292,
+    "overall_gap_pp": 6.1207383996414375,
+    "worst_supported_bin_gap_pp": 6.415278583370353,
+    "point_bar_pass": false,
+    "simultaneous_bar_pass": false
+   },
+   "dev_choice": "development_logistic_blend"
+  },
+  "q1_close": {
+   "bets": 135,
+   "wins": 67,
+   "losses": 68,
+   "pushes": 0,
+   "roi": 0.02213,
+   "point_ev": 0.08813,
+   "cons_ev": 0.01862,
+   "day_ci": [
+    -0.1612,
+    0.2017
+   ],
+   "fam_ci": [
+    -0.2556,
+    0.3176
+   ],
+   "signoff": false,
+   "calib": {
+    "n_nonpush": 135,
+    "overall_gap_pp": 3.186637941368765,
+    "worst_supported_bin_gap_pp": 2.595255985879143,
+    "point_bar_pass": false,
+    "simultaneous_bar_pass": false
+   },
+   "dev_choice": "development_logistic_blend"
+  },
+  "q4_close": {
+   "bets": 10,
+   "wins": 6,
+   "losses": 4,
+   "pushes": 0,
+   "roi": 0.19024,
+   "point_ev": 0.20417,
+   "cons_ev": 0.01339,
+   "day_ci": [
+    -0.5722,
+    0.7857
+   ],
+   "fam_ci": [
+    -1.0,
+    1.0167
+   ],
+   "signoff": false,
+   "calib": {
+    "n_nonpush": 10,
+    "overall_gap_pp": 1.1205730684248205,
+    "worst_supported_bin_gap_pp": null,
+    "point_bar_pass": false,
+    "simultaneous_bar_pass": false
+   },
+   "dev_choice": "development_logistic_blend"
+  }
+ },
+ "cbb": {
+  "h1_open": {
+   "bets": 550,
+   "wins": 298,
+   "losses": 237,
+   "pushes": 15,
+   "roi": 0.06418,
+   "point_ev": 0.08616,
+   "cons_ev": 0.02058,
+   "day_ci": [
+    -0.0629,
+    0.2065
+   ],
+   "fam_ci": [
+    -0.1133,
+    0.2676
+   ],
+   "signoff": false,
+   "calib": {
+    "n_nonpush": 535,
+    "overall_gap_pp": 1.099522251967481,
+    "worst_supported_bin_gap_pp": 4.498445200498898,
+    "point_bar_pass": true,
+    "simultaneous_bar_pass": false
+   },
+   "dev_choice": "development_logistic_blend"
+  }
+ },
+ "cfb": {
+  "h1_close": {
+   "bets": 5,
+   "wins": 3,
+   "losses": 2,
+   "pushes": 0,
+   "roi": 0.24,
+   "point_ev": 0.07495,
+   "cons_ev": 0.0137,
+   "day_ci": [
+    -0.4875,
+    1.075
+   ],
+   "fam_ci": [
+    -1.0,
+    1.1
+   ],
+   "signoff": false,
+   "calib": {
+    "n_nonpush": 5,
+    "overall_gap_pp": 7.7971553902542095,
+    "worst_supported_bin_gap_pp": null,
+    "point_bar_pass": false,
+    "simultaneous_bar_pass": false
+   },
+   "dev_choice": "development_logistic_blend"
+  }
+ },
+ "mlb": {}
+}

@@ -1,0 +1,15 @@
+import sqlite3, os
+root = r'C:\Users\psand\Desktop\Sports RocketGT'
+p = os.path.join(root, 'calculator', 'data', 'history.sqlite3')
+con = sqlite3.connect('file:' + p.replace('\\', '/') + '?mode=ro', uri=True, timeout=30)
+q = lambda s: con.execute(s).fetchall()
+print('observations min/max id:', q('select min(observation_id), max(observation_id) from observations'))
+print('observations schema:', ' '.join(q("select sql from sqlite_master where name='observations'")[0][0].split()))
+print('raw_receipts:', q('select count(*) from raw_receipts'))
+print('history_events:', q('select count(*) from history_events'))
+print('append_decisions:', q('select count(*) from append_decisions'))
+print('observation_receipts:', q('select count(*) from observation_receipts'))
+print('history_schema:', q('select * from history_schema'))
+print('schema_version:', q('select contract_version, created_at from history_schema'))
+print('events by kind:', q("select kind, count(*) from history_events group by kind order by 2 desc limit 25"))
+con.close()

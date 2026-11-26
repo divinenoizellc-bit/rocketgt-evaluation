@@ -1,0 +1,1740 @@
+{
+ "audit": "task-3 backtest/leakage/overfitting",
+ "generated": "2026-11-11",
+ "recompute_scope": {
+  "prediction_files": {
+   "MLB": "staging\\mlb_pipeline\\out\\backtest_predictions.csv",
+   "NHL": "staging\\nhl_pipeline\\runs\\NHL-v1-20261012T061607Z\\backtest_predictions.csv",
+   "NFL": "staging\\nfl_pipeline\\runs\\NFL-v1-20261012T064343Z\\backtest_predictions.csv",
+   "CBB": "staging\\cbb_pipeline\\runs\\CBB-v1-20261012T070233Z\\backtest_predictions.csv",
+   "CFB": "staging\\cfb_pipeline\\runs\\CFB-v1-20261012T071909Z\\backtest_predictions.csv"
+  },
+  "bets_total": 2101,
+  "cohorts_with_bets": 6,
+  "families_examined": 39
+ },
+ "accounting": {
+  "MLB": {
+   "rows": 36897,
+   "events": 9486,
+   "families": {
+    "f5_open": 9484,
+    "fg_open": 9475,
+    "f5_close": 9118,
+    "fg_close": 8820
+   },
+   "qualified": 0,
+   "qualified_by_family": {},
+   "qualified_by_side": {},
+   "max_point_ev": null,
+   "max_conservative_ev": null,
+   "prob_sum_max_abs_err": 3.3306690738754696e-16,
+   "bets": 0
+  },
+  "NHL": {
+   "rows": 39953,
+   "events": 5412,
+   "families": {
+    "fg_open": 5411,
+    "p1_open": 5411,
+    "p2_open": 5403,
+    "p3_open": 5403,
+    "p2_close": 4937,
+    "p3_close": 4920,
+    "p1_close": 4564,
+    "fg_close": 3904
+   },
+   "qualified": 1099,
+   "qualified_by_family": {
+    "fg_open": 1099
+   },
+   "qualified_by_side": {
+    "over": 1099
+   },
+   "max_point_ev": 0.1158964332691567,
+   "max_conservative_ev": 0.037978880957518,
+   "prob_sum_max_abs_err": 3.3306690738754696e-16,
+   "bets": 1099,
+   "profit_recompute_max_abs_diff": 6.661338147750939e-16,
+   "profit_sign_mismatch": 0,
+   "pushes": 52,
+   "decimals_below_1_80": 0,
+   "mean_decimal": 1.905285428363483,
+   "mean_point_ev": 0.061299069852342854,
+   "mean_conservative_ev": 0.01688018638796958,
+   "roi": -0.0007510421494792264,
+   "roi_minus_point_ev_pp": -6.205011200182208,
+   "roi_minus_cons_ev_pp": -1.7631228537448806
+  },
+  "NFL": {
+   "rows": 13500,
+   "events": 1139,
+   "families": {
+    "fg_open": 1139,
+    "h1_open": 1139,
+    "q1_open": 1139,
+    "q2_open": 1139,
+    "q3_open": 1139,
+    "q4_open": 1139,
+    "q3_close": 1138,
+    "q1_close": 1137,
+    "q2_close": 1133,
+    "q4_close": 1124,
+    "h1_close": 1079,
+    "fg_close": 1055
+   },
+   "qualified": 447,
+   "qualified_by_family": {
+    "q1_open": 302,
+    "q1_close": 135,
+    "q4_close": 10
+   },
+   "qualified_by_side": {
+    "under": 437,
+    "over": 10
+   },
+   "max_point_ev": 0.3284254893922884,
+   "max_conservative_ev": 0.0613262702740955,
+   "prob_sum_max_abs_err": 3.3306690738754696e-16,
+   "bets": 447,
+   "profit_recompute_max_abs_diff": 4.440892098500626e-16,
+   "profit_sign_mismatch": 0,
+   "pushes": 10,
+   "decimals_below_1_80": 0,
+   "mean_decimal": 1.9886846758729126,
+   "mean_point_ev": 0.11379214321724158,
+   "mean_conservative_ev": 0.02368777753561394,
+   "roi": 0.012436858293922718,
+   "roi_minus_point_ev_pp": -10.135528492331886,
+   "roi_minus_cons_ev_pp": -1.125091924169122
+  },
+  "CBB": {
+   "rows": 89392,
+   "events": 23058,
+   "families": {
+    "fg_open": 23055,
+    "h1_open": 22901,
+    "fg_close": 21912,
+    "h1_close": 21524
+   },
+   "qualified": 550,
+   "qualified_by_family": {
+    "h1_open": 550
+   },
+   "qualified_by_side": {
+    "under": 550
+   },
+   "max_point_ev": 0.148254146543162,
+   "max_conservative_ev": 0.0510683438039346,
+   "prob_sum_max_abs_err": 3.3306690738754696e-16,
+   "bets": 550,
+   "profit_recompute_max_abs_diff": 4.440892098500626e-16,
+   "profit_sign_mismatch": 0,
+   "pushes": 15,
+   "decimals_below_1_80": 0,
+   "mean_decimal": 1.914574114949609,
+   "mean_point_ev": 0.08616173389605081,
+   "mean_conservative_ev": 0.02058067597691044,
+   "roi": 0.06417945690672967,
+   "roi_minus_point_ev_pp": -2.1982276989321132,
+   "roi_minus_cons_ev_pp": 4.359878092981924
+  },
+  "CFB": {
+   "rows": 39721,
+   "events": 6299,
+   "families": {
+    "fg_open": 6299,
+    "fg_close": 5856,
+    "h1_open": 4306,
+    "h1_close": 4117,
+    "q1_open": 3479,
+    "q1_close": 3409,
+    "q2_open": 2466,
+    "q3_open": 2463,
+    "q2_close": 2457,
+    "q4_open": 2436,
+    "q4_close": 2433
+   },
+   "qualified": 5,
+   "qualified_by_family": {
+    "h1_close": 5
+   },
+   "qualified_by_side": {
+    "under": 5
+   },
+   "max_point_ev": 0.0816262446774461,
+   "max_conservative_ev": 0.0150755687856532,
+   "prob_sum_max_abs_err": 3.3306690738754696e-16,
+   "bets": 5,
+   "profit_recompute_max_abs_diff": 0.0,
+   "profit_sign_mismatch": 0,
+   "pushes": 0,
+   "decimals_below_1_80": 0,
+   "mean_decimal": 2.0599999999999996,
+   "mean_point_ev": 0.07494801165171963,
+   "mean_conservative_ev": 0.013697701543610719,
+   "roi": 0.23999999999999994,
+   "roi_minus_point_ev_pp": 16.50519883482803,
+   "roi_minus_cons_ev_pp": 22.630229845638922
+  }
+ },
+ "skill_all_quotes": {
+  "MLB": {
+   "sport": "MLB",
+   "families": {
+    "f5_open": 9484,
+    "fg_open": 9475,
+    "f5_close": 9118,
+    "fg_close": 8820
+   },
+   "qualified_by_family": {},
+   "qualified_by_side": {},
+   "frozen_weights": {},
+   "all_quote_skill": {
+    "f5_close": {
+     "n": 8573,
+     "mean_p_model": 0.5091220691637143,
+     "mean_p_book": 0.5005334036215389,
+     "hit_over": 0.5040242622185933,
+     "gap_pp": 0.5097806945120964,
+     "brier_model": 0.2497186951384796,
+     "brier_book": 0.24972170516734254,
+     "brier_delta": -3.0100288629375527e-06,
+     "dm_t": -0.031990472858766175,
+     "dm_p": 0.9744879279468404,
+     "clusters": 772
+    },
+    "f5_open": {
+     "n": 8979,
+     "mean_p_model": 0.5073641525779976,
+     "mean_p_book": 0.49976987772589065,
+     "hit_over": 0.4967145561866578,
+     "gap_pp": 1.0649596391339833,
+     "brier_model": 0.24955001776887353,
+     "brier_book": 0.24943368842835675,
+     "brier_delta": 0.00011632934051677979,
+     "dm_t": 1.4886856053415356,
+     "dm_p": 0.13697696613180263,
+     "clusters": 776
+    },
+    "fg_close": {
+     "n": 8450,
+     "mean_p_model": 0.48830008011889,
+     "mean_p_book": 0.5011433464762438,
+     "hit_over": 0.4944378698224852,
+     "gap_pp": -0.6137789703595242,
+     "brier_model": 0.24960023210747648,
+     "brier_book": 0.24960408079970497,
+     "brier_delta": -3.848692228497486e-06,
+     "dm_t": -0.02785906560091923,
+     "dm_p": 0.9777817940852397,
+     "clusters": 769
+    },
+    "fg_open": {
+     "n": 9088,
+     "mean_p_model": 0.48235645993224646,
+     "mean_p_book": 0.4996498726984761,
+     "hit_over": 0.488556338028169,
+     "gap_pp": -0.619987809592254,
+     "brier_model": 0.24986106567131242,
+     "brier_book": 0.2499145971758791,
+     "brier_delta": -5.3531504566689536e-05,
+     "dm_t": -0.2949709950993655,
+     "dm_p": 0.7680948327073814,
+     "clusters": 778
+    }
+   }
+  },
+  "NHL": {
+   "sport": "NHL",
+   "families": {
+    "fg_open": 5411,
+    "p1_open": 5411,
+    "p2_open": 5403,
+    "p3_open": 5403,
+    "p2_close": 4937,
+    "p3_close": 4920,
+    "p1_close": 4564,
+    "fg_close": 3904
+   },
+   "qualified_by_family": {
+    "fg_open": 1099
+   },
+   "qualified_by_side": {
+    "over": 1099
+   },
+   "frozen_weights": {},
+   "all_quote_skill": {
+    "fg_close": {
+     "n": 3705,
+     "mean_p_model": 0.5251499093146028,
+     "mean_p_book": 0.5044020044358444,
+     "hit_over": 0.4950067476383266,
+     "gap_pp": 3.014316167627623,
+     "brier_model": 0.24998800483654054,
+     "brier_book": 0.24914112166237884,
+     "brier_delta": 0.0008468831741617056,
+     "dm_t": 2.5401000089808474,
+     "dm_p": 0.011276482847809969,
+     "clusters": 775
+    },
+    "fg_open": {
+     "n": 5115,
+     "mean_p_model": 0.5406411245393608,
+     "mean_p_book": 0.5038421827733413,
+     "hit_over": 0.4989247311827957,
+     "gap_pp": 4.171639335656508,
+     "brier_model": 0.25075705507258483,
+     "brier_book": 0.24910183612371053,
+     "brier_delta": 0.0016552189488742985,
+     "dm_t": 3.229729937648169,
+     "dm_p": 0.001284906934467083,
+     "clusters": 883
+    },
+    "p1_close": {
+     "n": 4439,
+     "mean_p_model": 0.5423707221674171,
+     "mean_p_book": 0.5350253068050094,
+     "hit_over": 0.5280468574003154,
+     "gap_pp": 1.432386476710168,
+     "brier_model": 0.2478761132540577,
+     "brier_book": 0.2476000603678238,
+     "brier_delta": 0.0002760528862338907,
+     "dm_t": 0.9947264401655848,
+     "dm_p": 0.32016169884710344,
+     "clusters": 824
+    },
+    "p1_open": {
+     "n": 5244,
+     "mean_p_model": 0.537940886278973,
+     "mean_p_book": 0.5327643947427042,
+     "hit_over": 0.526697177726926,
+     "gap_pp": 1.1243708552046927,
+     "brier_model": 0.24797328211851627,
+     "brier_book": 0.24795902448308027,
+     "brier_delta": 1.4257635435999116e-05,
+     "dm_t": 0.05136121296241414,
+     "dm_p": 0.9590492553583798,
+     "clusters": 888
+    },
+    "p2_close": {
+     "n": 4268,
+     "mean_p_model": 0.5711948941697343,
+     "mean_p_book": 0.5555886460858567,
+     "hit_over": 0.5775538894095595,
+     "gap_pp": -0.6358995239825194,
+     "brier_model": 0.2383981411142658,
+     "brier_book": 0.2388321000362206,
+     "brier_delta": -0.00043395892195480235,
+     "dm_t": -1.845255071947287,
+     "dm_p": 0.06535478118202051,
+     "clusters": 835
+    },
+    "p2_open": {
+     "n": 4664,
+     "mean_p_model": 0.572988736987415,
+     "mean_p_book": 0.552276803911101,
+     "hit_over": 0.5726843910806175,
+     "gap_pp": 0.03043459067975096,
+     "brier_model": 0.23854451388791081,
+     "brier_book": 0.23912730311842237,
+     "brier_delta": -0.0005827892305115545,
+     "dm_t": -1.8073208673537988,
+     "dm_p": 0.07105917626808801,
+     "clusters": 867
+    },
+    "p3_close": {
+     "n": 4105,
+     "mean_p_model": 0.6262770159035945,
+     "mean_p_book": 0.5721493270034121,
+     "hit_over": 0.5727161997563947,
+     "gap_pp": 5.3560816147199874,
+     "brier_model": 0.24186251204685214,
+     "brier_book": 0.2390156310321494,
+     "brier_delta": 0.0028468810147027346,
+     "dm_t": 3.4615217294772163,
+     "dm_p": 0.0005648069485221649,
+     "clusters": 824
+    },
+    "p3_open": {
+     "n": 4485,
+     "mean_p_model": 0.624528321107019,
+     "mean_p_book": 0.5714679390827867,
+     "hit_over": 0.5687848383500558,
+     "gap_pp": 5.574348275696317,
+     "brier_model": 0.24257490271292098,
+     "brier_book": 0.23952132830156114,
+     "brier_delta": 0.0030535744113598384,
+     "dm_t": 3.993708949524461,
+     "dm_p": 7.071135848026634e-05,
+     "clusters": 846
+    }
+   }
+  },
+  "NFL": {
+   "sport": "NFL",
+   "families": {
+    "fg_open": 1139,
+    "h1_open": 1139,
+    "q1_open": 1139,
+    "q2_open": 1139,
+    "q3_open": 1139,
+    "q4_open": 1139,
+    "q3_close": 1138,
+    "q1_close": 1137,
+    "q2_close": 1133,
+    "q4_close": 1124,
+    "h1_close": 1079,
+    "fg_close": 1055
+   },
+   "qualified_by_family": {
+    "q1_open": 302,
+    "q1_close": 135,
+    "q4_close": 10
+   },
+   "qualified_by_side": {
+    "under": 437,
+    "over": 10
+   },
+   "frozen_weights": {},
+   "all_quote_skill": {
+    "fg_close": {
+     "n": 1038,
+     "mean_p_model": 0.4468945465447368,
+     "mean_p_book": 0.5008371147739364,
+     "hit_over": 0.48747591522157996,
+     "gap_pp": -4.058136867684315,
+     "brier_model": 0.25149725249430016,
+     "brier_book": 0.2500304784035341,
+     "brier_delta": 0.0014667740907660654,
+     "dm_t": 0.8203103897011377,
+     "dm_p": 0.41285656024637385,
+     "clusters": 240
+    },
+    "fg_open": {
+     "n": 1116,
+     "mean_p_model": 0.4505050717920922,
+     "mean_p_book": 0.4999902944281379,
+     "hit_over": 0.4731182795698925,
+     "gap_pp": -2.2613207777800293,
+     "brier_model": 0.2498362592975406,
+     "brier_book": 0.25004769011605366,
+     "brier_delta": -0.00021143081851304757,
+     "dm_t": -0.13601934127951446,
+     "dm_p": 0.8919167818340912,
+     "clusters": 248
+    },
+    "h1_close": {
+     "n": 1044,
+     "mean_p_model": 0.4593875388678015,
+     "mean_p_book": 0.50155733318582,
+     "hit_over": 0.5258620689655172,
+     "gap_pp": -6.647453009771576,
+     "brier_model": 0.2521429853419019,
+     "brier_book": 0.24841557703821762,
+     "brier_delta": 0.00372740830368426,
+     "dm_t": 3.2664551131404553,
+     "dm_p": 0.0012495156295634262,
+     "clusters": 239
+    },
+    "h1_open": {
+     "n": 1112,
+     "mean_p_model": 0.45473873100586615,
+     "mean_p_book": 0.5006920313790987,
+     "hit_over": 0.5134892086330936,
+     "gap_pp": -5.87504776272274,
+     "brier_model": 0.25303629583776577,
+     "brier_book": 0.24974940284605912,
+     "brier_delta": 0.003286892991706647,
+     "dm_t": 2.5491241317366446,
+     "dm_p": 0.01140013589807002,
+     "clusters": 250
+    },
+    "q1_close": {
+     "n": 1074,
+     "mean_p_model": 0.43771983534690206,
+     "mean_p_book": 0.49421790601988036,
+     "hit_over": 0.4748603351955307,
+     "gap_pp": -3.714049984862866,
+     "brier_model": 0.25089498700444846,
+     "brier_book": 0.24999526483151274,
+     "brier_delta": 0.000899722172935713,
+     "dm_t": 0.49449697975394075,
+     "dm_p": 0.6213929901889474,
+     "clusters": 249
+    },
+    "q1_open": {
+     "n": 1078,
+     "mean_p_model": 0.4389400000234769,
+     "mean_p_book": 0.49410938162699325,
+     "hit_over": 0.47588126159554733,
+     "gap_pp": -3.694126157207045,
+     "brier_model": 0.2520205130183321,
+     "brier_book": 0.2509823154061249,
+     "brier_delta": 0.0010381976122071923,
+     "dm_t": 0.558467634760346,
+     "dm_p": 0.5770269372237326,
+     "clusters": 250
+    },
+    "q2_close": {
+     "n": 1101,
+     "mean_p_model": 0.4938146625423144,
+     "mean_p_book": 0.5023064803843883,
+     "hit_over": 0.5258855585831063,
+     "gap_pp": -3.2070896040791883,
+     "brier_model": 0.24997134109135855,
+     "brier_book": 0.24945176311509507,
+     "brier_delta": 0.00051957797626348,
+     "dm_t": 1.986658611656099,
+     "dm_p": 0.04806523554284071,
+     "clusters": 248
+    },
+    "q2_open": {
+     "n": 1106,
+     "mean_p_model": 0.48792529151967096,
+     "mean_p_book": 0.49811520730910946,
+     "hit_over": 0.5298372513562387,
+     "gap_pp": -4.191195983656776,
+     "brier_model": 0.25109040318147474,
+     "brier_book": 0.250263258416208,
+     "brier_delta": 0.0008271447652667407,
+     "dm_t": 2.6590963349886754,
+     "dm_p": 0.008343095473451108,
+     "clusters": 250
+    },
+    "q3_close": {
+     "n": 1107,
+     "mean_p_model": 0.5053284712963048,
+     "mean_p_book": 0.5007831382255707,
+     "hit_over": 0.5094850948509485,
+     "gap_pp": -0.4156623554643746,
+     "brier_model": 0.2506638675797923,
+     "brier_book": 0.2485185067506661,
+     "brier_delta": 0.002145360829126197,
+     "dm_t": 1.9611257414471424,
+     "dm_p": 0.05098336148428562,
+     "clusters": 249
+    },
+    "q3_open": {
+     "n": 1108,
+     "mean_p_model": 0.4966879170626925,
+     "mean_p_book": 0.5000161915900032,
+     "hit_over": 0.5090252707581228,
+     "gap_pp": -1.2337353695430264,
+     "brier_model": 0.2489853282082527,
+     "brier_book": 0.24848674207472984,
+     "brier_delta": 0.0004985861335228547,
+     "dm_t": 1.3156091103664775,
+     "dm_p": 0.1895201963790371,
+     "clusters": 249
+    },
+    "q4_close": {
+     "n": 1100,
+     "mean_p_model": 0.5449477263938712,
+     "mean_p_book": 0.495774374238997,
+     "hit_over": 0.4909090909090909,
+     "gap_pp": 5.403863548478033,
+     "brier_model": 0.2535257809608795,
+     "brier_book": 0.2497607410432277,
+     "brier_delta": 0.0037650399176518135,
+     "dm_t": 2.1094933343147213,
+     "dm_p": 0.03590035701902368,
+     "clusters": 250
+    },
+    "q4_open": {
+     "n": 1115,
+     "mean_p_model": 0.541809880683702,
+     "mean_p_book": 0.4988583477167189,
+     "hit_over": 0.4914798206278027,
+     "gap_pp": 5.0330060055899235,
+     "brier_model": 0.25280404951910707,
+     "brier_book": 0.24987623953528273,
+     "brier_delta": 0.002927809983824331,
+     "dm_t": 1.8623110230762396,
+     "dm_p": 0.06373709330169205,
+     "clusters": 250
+    }
+   }
+  },
+  "CBB": {
+   "sport": "CBB",
+   "families": {
+    "fg_open": 23055,
+    "h1_open": 22901,
+    "fg_close": 21912,
+    "h1_close": 21524
+   },
+   "qualified_by_family": {
+    "h1_open": 550
+   },
+   "qualified_by_side": {
+    "under": 550
+   },
+   "frozen_weights": {},
+   "all_quote_skill": {
+    "fg_close": {
+     "n": 21677,
+     "mean_p_model": 0.5047040076215163,
+     "mean_p_book": 0.5011776831820488,
+     "hit_over": 0.5071735018683398,
+     "gap_pp": -0.24694942468234116,
+     "brier_model": 0.24998048900312758,
+     "brier_book": 0.2500230720640087,
+     "brier_delta": -4.2583060881118406e-05,
+     "dm_t": -0.792876843128716,
+     "dm_p": 0.4281704668541919,
+     "clusters": 587
+    },
+    "fg_open": {
+     "n": 22755,
+     "mean_p_model": 0.4943555123553068,
+     "mean_p_book": 0.5001689378335886,
+     "hit_over": 0.5087673038892551,
+     "gap_pp": -1.4411791533948282,
+     "brier_model": 0.24988499530004166,
+     "brier_book": 0.24996752665450572,
+     "brier_delta": -8.253135446406601e-05,
+     "dm_t": -0.701830827699049,
+     "dm_p": 0.4830628396589105,
+     "clusters": 588
+    },
+    "h1_close": {
+     "n": 21114,
+     "mean_p_model": 0.4927297083213075,
+     "mean_p_book": 0.4999807326427377,
+     "hit_over": 0.4951217201856588,
+     "gap_pp": -0.23920118643512844,
+     "brier_model": 0.24966386979930794,
+     "brier_book": 0.24999025328151442,
+     "brier_delta": -0.0003263834822064826,
+     "dm_t": -2.0722971143626103,
+     "dm_p": 0.038674477540848864,
+     "clusters": 587
+    },
+    "h1_open": {
+     "n": 22417,
+     "mean_p_model": 0.47982535676620097,
+     "mean_p_book": 0.5003328236000668,
+     "hit_over": 0.4916358121068832,
+     "gap_pp": -1.1810455340682202,
+     "brier_model": 0.2497541669186755,
+     "brier_book": 0.2499728035919845,
+     "brier_delta": -0.00021863667330901393,
+     "dm_t": -0.8460356557592248,
+     "dm_p": 0.3978775998706503,
+     "clusters": 588
+    }
+   }
+  },
+  "CFB": {
+   "sport": "CFB",
+   "families": {
+    "fg_open": 6299,
+    "fg_close": 5856,
+    "h1_open": 4306,
+    "h1_close": 4117,
+    "q1_open": 3479,
+    "q1_close": 3409,
+    "q2_open": 2466,
+    "q3_open": 2463,
+    "q2_close": 2457,
+    "q4_open": 2436,
+    "q4_close": 2433
+   },
+   "qualified_by_family": {
+    "h1_close": 5
+   },
+   "qualified_by_side": {
+    "under": 5
+   },
+   "frozen_weights": {},
+   "all_quote_skill": {
+    "fg_close": {
+     "n": 5775,
+     "mean_p_model": 0.4809051683899371,
+     "mean_p_book": 0.5004499875319381,
+     "hit_over": 0.49766233766233764,
+     "gap_pp": -1.6757169272400563,
+     "brier_model": 0.25037954473563495,
+     "brier_book": 0.25020950543983095,
+     "brier_delta": 0.00017003929580400312,
+     "dm_t": 0.5773389873759945,
+     "dm_p": 0.5641464006259538,
+     "clusters": 299
+    },
+    "fg_open": {
+     "n": 6240,
+     "mean_p_model": 0.4801404455805437,
+     "mean_p_book": 0.49999442957302553,
+     "hit_over": 0.48653846153846153,
+     "gap_pp": -0.6398015957917835,
+     "brier_model": 0.2496819854062262,
+     "brier_book": 0.2500124773989724,
+     "brier_delta": -0.00033049199274623464,
+     "dm_t": -1.057241518540046,
+     "dm_p": 0.2911914392481336,
+     "clusters": 324
+    },
+    "h1_close": {
+     "n": 4023,
+     "mean_p_model": 0.47944369257592573,
+     "mean_p_book": 0.5009785501433637,
+     "hit_over": 0.5013671389510316,
+     "gap_pp": -2.192344637510585,
+     "brier_model": 0.2504783019645086,
+     "brier_book": 0.24992625035126903,
+     "brier_delta": 0.0005520516132395681,
+     "dm_t": 1.685152412382752,
+     "dm_p": 0.09295904980001618,
+     "clusters": 313
+    },
+    "h1_open": {
+     "n": 4229,
+     "mean_p_model": 0.48435870985861695,
+     "mean_p_book": 0.5007212682780987,
+     "hit_over": 0.5005911563017261,
+     "gap_pp": -1.6232446443109172,
+     "brier_model": 0.2500441480051881,
+     "brier_book": 0.2497385154532186,
+     "brier_delta": 0.000305632551969498,
+     "dm_t": 1.2365755583699256,
+     "dm_p": 0.21714587112305272,
+     "clusters": 323
+    },
+    "q1_close": {
+     "n": 3257,
+     "mean_p_model": 0.46670869364564954,
+     "mean_p_book": 0.4958389402459754,
+     "hit_over": 0.47559103469450414,
+     "gap_pp": -0.8882341048854603,
+     "brier_model": 0.24785153980168337,
+     "brier_book": 0.24819207511305313,
+     "brier_delta": -0.0003405353113697662,
+     "dm_t": -0.707993306156941,
+     "dm_p": 0.4794936667806906,
+     "clusters": 304
+    },
+    "q1_open": {
+     "n": 3324,
+     "mean_p_model": 0.4671005387276067,
+     "mean_p_book": 0.49834813423288865,
+     "hit_over": 0.47382671480144406,
+     "gap_pp": -0.6726176073837353,
+     "brier_model": 0.24814119457582418,
+     "brier_book": 0.24871507873198215,
+     "brier_delta": -0.0005738841561579722,
+     "dm_t": -1.1203935993042506,
+     "dm_p": 0.26340226760462293,
+     "clusters": 315
+    },
+    "q2_close": {
+     "n": 2376,
+     "mean_p_model": 0.5588067345646426,
+     "mean_p_book": 0.5462468697739856,
+     "hit_over": 0.5656565656565656,
+     "gap_pp": -0.6849831091923053,
+     "brier_model": 0.23085340108316477,
+     "brier_book": 0.23106730793997737,
+     "brier_delta": -0.0002139068568126068,
+     "dm_t": -0.7955671916622651,
+     "dm_p": 0.42706651313752464,
+     "clusters": 242
+    },
+    "q2_open": {
+     "n": 2387,
+     "mean_p_model": 0.556965740324615,
+     "mean_p_book": 0.5471388710727769,
+     "hit_over": 0.5710096355257646,
+     "gap_pp": -1.404389520114957,
+     "brier_model": 0.2296030731301923,
+     "brier_book": 0.22990249588313474,
+     "brier_delta": -0.000299422752942452,
+     "dm_t": -1.4387550728179828,
+     "dm_p": 0.15151199723431422,
+     "clusters": 243
+    },
+    "q3_open": {
+     "n": 2345,
+     "mean_p_model": 0.5341301106941927,
+     "mean_p_book": 0.5188192137404909,
+     "hit_over": 0.5125799573560768,
+     "gap_pp": 2.155015333811594,
+     "brier_model": 0.24648802701828013,
+     "brier_book": 0.24609894116176734,
+     "brier_delta": 0.0003890858565127886,
+     "dm_t": 1.0428146455766039,
+     "dm_p": 0.29807907497139524,
+     "clusters": 242
+    },
+    "q4_close": {
+     "n": 2341,
+     "mean_p_model": 0.5688001819713587,
+     "mean_p_book": 0.5422421372746433,
+     "hit_over": 0.5642887654848355,
+     "gap_pp": 0.4511416486523201,
+     "brier_model": 0.23613348762505498,
+     "brier_book": 0.23717444068852883,
+     "brier_delta": -0.0010409530634738484,
+     "dm_t": -1.2296389160230794,
+     "dm_p": 0.22003642208312896,
+     "clusters": 241
+    },
+    "q4_open": {
+     "n": 2350,
+     "mean_p_model": 0.5666822581949408,
+     "mean_p_book": 0.5435417492599922,
+     "hit_over": 0.565531914893617,
+     "gap_pp": 0.11503433013237974,
+     "brier_model": 0.2355528604247465,
+     "brier_book": 0.23635526464571233,
+     "brier_delta": -0.0008024042209658355,
+     "dm_t": -1.1032501112028317,
+     "dm_p": 0.2710144339219927,
+     "clusters": 243
+    }
+   }
+  }
+ },
+ "cohorts": [
+  {
+   "sport": "NHL",
+   "family": "fg_open",
+   "period": "fg",
+   "quote_kind": "open",
+   "n_bets": 1099,
+   "n_nonpush": 1047,
+   "wins": 549,
+   "losses": 498,
+   "pushes": 52,
+   "hit_rate": 0.524355,
+   "roi": -0.000751042,
+   "profit_units": -0.825395,
+   "mean_decimal": 1.90529,
+   "day_ci_lo": -0.0539899,
+   "day_ci_hi": 0.0527839,
+   "day_cluster_se": 0.0272394,
+   "iid_se": 0.0280801,
+   "se_inflation": 0.970061,
+   "t_day_cluster": -0.0275719,
+   "p_one_sided_day_cluster": 0.510993,
+   "mean_p_win_cond": 0.56032,
+   "mean_p_win_incl": 0.522064,
+   "mean_q_book_side": 0.508526,
+   "mean_edge_pp": 5.17945,
+   "hit_minus_book_pp": 1.58297,
+   "mean_point_ev": 0.0612991,
+   "mean_cons_ev": 0.0168802,
+   "roi_minus_point_ev_pp": -6.20501,
+   "roi_minus_cons_ev_pp": -1.76312,
+   "noedge_expected_roi": -0.0327512,
+   "brier_model": 0.251431,
+   "brier_book": 0.250183,
+   "brier_delta_sel": 0.00124806,
+   "dm_t_sel": 0.792182,
+   "dm_p_sel": 0.428635,
+   "clv_n": 805,
+   "clv_mean_pct": -0.83656,
+   "clv_pos_share": 0.402484,
+   "close_q_side": 0.504805,
+   "line_move_toward_side": 0.0813665,
+   "days": 511,
+   "mean_hold_pct": 5.27832,
+   "epochs": "{\"source38171\": {\"bets\": 256, \"roi\": 0.07018293229634814}, \"source38413\": {\"bets\": 124, \"roi\": -0.018963159808831502}, \"source47393+70851\": {\"bets\": 719, \"roi\": -0.02286619495667272}}"
+  },
+  {
+   "sport": "NFL",
+   "family": "q1_close",
+   "period": "q1",
+   "quote_kind": "close",
+   "n_bets": 135,
+   "n_nonpush": 135,
+   "wins": 67,
+   "losses": 68,
+   "pushes": 0,
+   "hit_rate": 0.496296,
+   "roi": 0.0221335,
+   "profit_units": 2.98803,
+   "mean_decimal": 2.06328,
+   "day_ci_lo": -0.156169,
+   "day_ci_hi": 0.203286,
+   "day_cluster_se": 0.0936312,
+   "iid_se": 0.0890599,
+   "se_inflation": 1.05133,
+   "t_day_cluster": 0.23639,
+   "p_one_sided_day_cluster": 0.406836,
+   "mean_p_win_cond": 0.528163,
+   "mean_p_win_incl": 0.525657,
+   "mean_q_book_side": 0.465285,
+   "mean_edge_pp": 6.28778,
+   "hit_minus_book_pp": 3.10114,
+   "mean_point_ev": 0.0881328,
+   "mean_cons_ev": 0.0186176,
+   "roi_minus_point_ev_pp": -6.59993,
+   "roi_minus_cons_ev_pp": 0.351592,
+   "noedge_expected_roi": -0.0411885,
+   "brier_model": 0.250456,
+   "brier_book": 0.250483,
+   "brier_delta_sel": -2.66141e-05,
+   "dm_t_sel": -0.00456614,
+   "dm_p_sel": 0.996367,
+   "clv_n": 135,
+   "clv_mean_pct": 0.0,
+   "clv_pos_share": 0.0,
+   "close_q_side": 0.465285,
+   "line_move_toward_side": 0.0,
+   "days": 90,
+   "mean_hold_pct": 4.56846,
+   "epochs": "{\"source38109\": {\"bets\": 36, \"roi\": 0.0827995642701525}, \"source38292\": {\"bets\": 24, \"roi\": 0.1139484126984127}, \"source42499+59654\": {\"bets\": 75, \"roi\": -0.03636693383624077}}"
+  },
+  {
+   "sport": "NFL",
+   "family": "q1_open",
+   "period": "q1",
+   "quote_kind": "open",
+   "n_bets": 302,
+   "n_nonpush": 292,
+   "wins": 150,
+   "losses": 142,
+   "pushes": 10,
+   "hit_rate": 0.513699,
+   "roi": 0.0022148,
+   "profit_units": 0.668869,
+   "mean_decimal": 1.95562,
+   "day_ci_lo": -0.100966,
+   "day_ci_hi": 0.104056,
+   "day_cluster_se": 0.0519366,
+   "iid_se": 0.0553593,
+   "se_inflation": 0.938173,
+   "t_day_cluster": 0.0426443,
+   "p_one_sided_day_cluster": 0.483025,
+   "mean_p_win_cond": 0.574906,
+   "mean_p_win_incl": 0.568976,
+   "mean_q_book_side": 0.489539,
+   "mean_edge_pp": 8.53672,
+   "hit_minus_book_pp": 2.41599,
+   "mean_point_ev": 0.12227,
+   "mean_cons_ev": 0.0262952,
+   "roi_minus_point_ev_pp": -12.0055,
+   "roi_minus_cons_ev_pp": -2.40804,
+   "noedge_expected_roi": -0.043739,
+   "brier_model": 0.252963,
+   "brier_book": 0.249515,
+   "brier_delta_sel": 0.00344864,
+   "dm_t_sel": 0.732389,
+   "dm_p_sel": 0.46525,
+   "clv_n": 302,
+   "clv_mean_pct": 0.0684293,
+   "clv_pos_share": 0.34106,
+   "close_q_side": 0.490166,
+   "line_move_toward_side": -0.00496689,
+   "days": 134,
+   "mean_hold_pct": 4.56846,
+   "epochs": "{\"source38109\": {\"bets\": 71, \"roi\": -0.061725027371077566}, \"source38292\": {\"bets\": 60, \"roi\": 0.08316071751493746}, \"source42499+59654\": {\"bets\": 171, \"roi\": 0.0003608328461018851}}"
+  },
+  {
+   "sport": "NFL",
+   "family": "q4_close",
+   "period": "q4",
+   "quote_kind": "close",
+   "n_bets": 10,
+   "n_nonpush": 10,
+   "wins": 6,
+   "losses": 4,
+   "pushes": 0,
+   "hit_rate": 0.6,
+   "roi": 0.190238,
+   "profit_units": 1.90238,
+   "mean_decimal": 1.98024,
+   "day_ci_lo": -0.572222,
+   "day_ci_hi": 0.777558,
+   "day_cluster_se": 0.336614,
+   "iid_se": 0.326218,
+   "se_inflation": 1.03187,
+   "t_day_cluster": 0.565152,
+   "p_one_sided_day_cluster": 0.293732,
+   "mean_p_win_cond": 0.611206,
+   "mean_p_win_incl": 0.608108,
+   "mean_q_book_side": 0.487659,
+   "mean_edge_pp": 12.3546,
+   "hit_minus_book_pp": 11.2341,
+   "mean_point_ev": 0.204174,
+   "mean_cons_ev": 0.0133911,
+   "roi_minus_point_ev_pp": -1.39355,
+   "roi_minus_cons_ev_pp": 17.6847,
+   "noedge_expected_roi": -0.0405166,
+   "brier_model": 0.235659,
+   "brier_book": 0.25595,
+   "brier_delta_sel": -0.0202911,
+   "dm_t_sel": -0.462989,
+   "dm_p_sel": 0.655706,
+   "clv_n": 10,
+   "clv_mean_pct": 0.0,
+   "clv_pos_share": 0.0,
+   "close_q_side": 0.487659,
+   "line_move_toward_side": 0.0,
+   "days": 9,
+   "mean_hold_pct": 4.56846,
+   "epochs": "{\"source38109\": {\"bets\": 1, \"roi\": -1.0}, \"source38292\": {\"bets\": 4, \"roi\": 0.5630952380952382}, \"source42499+59654\": {\"bets\": 5, \"roi\": 0.12999999999999998}}"
+  },
+  {
+   "sport": "CBB",
+   "family": "h1_open",
+   "period": "h1",
+   "quote_kind": "open",
+   "n_bets": 550,
+   "n_nonpush": 535,
+   "wins": 298,
+   "losses": 237,
+   "pushes": 15,
+   "hit_rate": 0.557009,
+   "roi": 0.0641795,
+   "profit_units": 35.2987,
+   "mean_decimal": 1.91457,
+   "day_ci_lo": -0.0561637,
+   "day_ci_hi": 0.205025,
+   "day_cluster_se": 0.0686163,
+   "iid_se": 0.0400233,
+   "se_inflation": 1.71441,
+   "t_day_cluster": 0.935338,
+   "p_one_sided_day_cluster": 0.17553,
+   "mean_p_win_cond": 0.568005,
+   "mean_p_win_incl": 0.560553,
+   "mean_q_book_side": 0.498651,
+   "mean_edge_pp": 6.93537,
+   "hit_minus_book_pp": 5.83585,
+   "mean_point_ev": 0.0861617,
+   "mean_cons_ev": 0.0205807,
+   "roi_minus_point_ev_pp": -2.19823,
+   "roi_minus_cons_ev_pp": 4.35988,
+   "noedge_expected_roi": -0.0453135,
+   "brier_model": 0.244302,
+   "brier_book": 0.2499,
+   "brier_delta_sel": -0.00559809,
+   "dm_t_sel": -0.817868,
+   "dm_p_sel": 0.414696,
+   "clv_n": 496,
+   "clv_mean_pct": 0.219796,
+   "clv_pos_share": 0.308468,
+   "close_q_side": 0.499881,
+   "line_move_toward_side": -0.354839,
+   "days": 157,
+   "mean_hold_pct": 4.74195,
+   "epochs": "{\"source38103\": {\"bets\": 17, \"roi\": 0.02088107970460918}, \"source38305\": {\"bets\": 101, \"roi\": -0.17158548152951936}, \"source44306+64621\": {\"bets\": 432, \"roi\": 0.12100429763473244}}"
+  },
+  {
+   "sport": "CFB",
+   "family": "h1_close",
+   "period": "h1",
+   "quote_kind": "close",
+   "n_bets": 5,
+   "n_nonpush": 5,
+   "wins": 3,
+   "losses": 2,
+   "pushes": 0,
+   "hit_rate": 0.6,
+   "roi": 0.24,
+   "profit_units": 1.2,
+   "mean_decimal": 2.06,
+   "day_ci_lo": -0.4875,
+   "day_ci_hi": 1.075,
+   "day_cluster_se": 0.376873,
+   "iid_se": 0.50631,
+   "se_inflation": 0.744351,
+   "t_day_cluster": 0.63682,
+   "p_one_sided_day_cluster": 0.284755,
+   "mean_p_win_cond": 0.522028,
+   "mean_p_win_incl": 0.519486,
+   "mean_q_book_side": 0.465477,
+   "mean_edge_pp": 5.65512,
+   "hit_minus_book_pp": 13.4523,
+   "mean_point_ev": 0.074948,
+   "mean_cons_ev": 0.0136977,
+   "roi_minus_point_ev_pp": 16.5052,
+   "roi_minus_cons_ev_pp": 22.6302,
+   "noedge_expected_roi": -0.041199,
+   "brier_model": 0.248561,
+   "brier_book": 0.259757,
+   "brier_delta_sel": -0.011196,
+   "dm_t_sel": -0.503044,
+   "dm_p_sel": 0.649543,
+   "clv_n": 5,
+   "clv_mean_pct": 0.0,
+   "clv_pos_share": 0.0,
+   "close_q_side": 0.465477,
+   "line_move_toward_side": 0.0,
+   "days": 4,
+   "mean_hold_pct": 6.04769,
+   "epochs": "{\"source38104\": {\"bets\": 1, \"roi\": -1.0}, \"source38261\": {\"bets\": 1, \"roi\": 1.0499999999999998}, \"source41456+58017\": {\"bets\": 3, \"roi\": 0.3833333333333333}}"
+  }
+ ],
+ "power": {
+  "NHL_fg_open": {
+   "observed_roi_pct": -0.07510420000000001,
+   "day_cluster_se_pp": 2.7239400000000002,
+   "se_inflation": 0.970061,
+   "n_bets": 1099,
+   "min_detectable_roi_pp_95": 5.3389224,
+   "n_needed_2pct": 8157,
+   "n_needed_5pct": 1306,
+   "power_to_detect_2pct_at_current_n": 0.11014272579276158
+  },
+  "NFL_q1_close": {
+   "observed_roi_pct": 2.21335,
+   "day_cluster_se_pp": 9.36312,
+   "se_inflation": 1.05133,
+   "n_bets": 135,
+   "min_detectable_roi_pp_95": 18.3517152,
+   "n_needed_2pct": 9581,
+   "n_needed_5pct": 1533,
+   "power_to_detect_2pct_at_current_n": 0.04037108334065392
+  },
+  "NFL_q1_open": {
+   "observed_roi_pct": 0.22147999999999998,
+   "day_cluster_se_pp": 5.1936599999999995,
+   "se_inflation": 0.938173,
+   "n_bets": 302,
+   "min_detectable_roi_pp_95": 10.1795736,
+   "n_needed_2pct": 7629,
+   "n_needed_5pct": 1221,
+   "power_to_detect_2pct_at_current_n": 0.05763802044249479
+  },
+  "NFL_q4_close": {
+   "observed_roi_pct": 19.023799999999998,
+   "day_cluster_se_pp": 33.6614,
+   "se_inflation": 1.03187,
+   "n_bets": 10,
+   "min_detectable_roi_pp_95": 65.97634400000001,
+   "n_needed_2pct": 9229,
+   "n_needed_5pct": 1477,
+   "power_to_detect_2pct_at_current_n": 0.02867821131052484
+  },
+  "CBB_h1_open": {
+   "observed_roi_pct": 6.41795,
+   "day_cluster_se_pp": 6.861630000000001,
+   "se_inflation": 1.71441,
+   "n_bets": 550,
+   "min_detectable_roi_pp_95": 13.448794800000002,
+   "n_needed_2pct": 25476,
+   "n_needed_5pct": 4077,
+   "power_to_detect_2pct_at_current_n": 0.04760586911574504
+  },
+  "CFB_h1_close": {
+   "observed_roi_pct": 24.0,
+   "day_cluster_se_pp": 37.6873,
+   "se_inflation": 0.744351,
+   "n_bets": 5,
+   "min_detectable_roi_pp_95": 73.867108,
+   "n_needed_2pct": 4803,
+   "n_needed_5pct": 769,
+   "power_to_detect_2pct_at_current_n": 0.02826471465629128
+  }
+ },
+ "multiplicity": {
+  "family_cohorts_total": 39,
+  "family_cohorts_nonzero_bets": 6,
+  "dev_candidates_per_family": 3,
+  "parameter_draws": 192,
+  "alpha_map": {
+   "MLB": {
+    "primary": 2,
+    "per_family_alpha": 0.00625,
+    "program_alpha_5sports": 0.00125
+   },
+   "NHL": {
+    "primary": 4,
+    "per_family_alpha": 0.003125,
+    "program_alpha_5sports": 0.000625
+   },
+   "NFL": {
+    "primary": 7,
+    "per_family_alpha": 0.0017857142857142859,
+    "program_alpha_5sports": 0.00035714285714285714
+   },
+   "CBB": {
+    "primary": 3,
+    "per_family_alpha": 0.004166666666666667,
+    "program_alpha_5sports": 0.0008333333333333334
+   },
+   "CFB": {
+    "primary": 7,
+    "per_family_alpha": 0.0017857142857142859,
+    "program_alpha_5sports": 0.00035714285714285714
+   }
+  },
+  "families_per_sport": {
+   "MLB": 4,
+   "NHL": 8,
+   "NFL": 12,
+   "CBB": 4,
+   "CFB": 11
+  }
+ },
+ "best_result_is_chance": {
+  "sport": "CFB",
+  "family": "h1_close",
+  "roi_pct": 24.0,
+  "day_cluster_se_pp": 37.6873,
+  "z": 0.636819299870248,
+  "one_sided_p": 0.2621212766011606,
+  "n_nonzero_cohorts": 6,
+  "fwer_6_cohorts": 0.8385976230115068,
+  "fwer_39_families": 0.9999928974463788
+ },
+ "cfb_5bet_test": {
+  "n": 5,
+  "wins": 3,
+  "breakeven": 0.4854368932038835,
+  "p_one_sided_binom": 0.47270961384252197,
+  "two_sided_p": 0.9454192276850439,
+  "roi_ci_pp": [
+   -48.75,
+   107.5
+  ]
+ },
+ "cbb_claim_test": {
+  "n": 550,
+  "n_nonpush": 535,
+  "hit": 0.557009,
+  "roi": 0.0641795,
+  "roi_ci": [
+   -0.0561637,
+   0.205025
+  ],
+  "t_day_cluster": 0.935338,
+  "p_one_sided_day_cluster": 0.17553,
+  "iid_p": 0.05469381950277439,
+  "iid_ci": [
+   -0.014266167999999996,
+   0.142625168
+  ],
+  "breakeven_hit": 0.5223104926954877,
+  "min_n_for_2pct": 8668,
+  "min_n_for_5pct": 1387,
+  "min_n_for_2pct_day_cluster": 25476
+ },
+ "conservative_ev_gate": {
+  "per_cohort": [
+   {
+    "sport": "NHL",
+    "family": "fg_open",
+    "n": 1099,
+    "cons_ev_pct": 1.68802,
+    "roi_pct": -0.07510420000000001,
+    "below": true
+   },
+   {
+    "sport": "NFL",
+    "family": "q1_close",
+    "n": 135,
+    "cons_ev_pct": 1.86176,
+    "roi_pct": 2.21335,
+    "below": false
+   },
+   {
+    "sport": "NFL",
+    "family": "q1_open",
+    "n": 302,
+    "cons_ev_pct": 2.6295200000000003,
+    "roi_pct": 0.22147999999999998,
+    "below": true
+   },
+   {
+    "sport": "NFL",
+    "family": "q4_close",
+    "n": 10,
+    "cons_ev_pct": 1.33911,
+    "roi_pct": 19.023799999999998,
+    "below": false
+   },
+   {
+    "sport": "CBB",
+    "family": "h1_open",
+    "n": 550,
+    "cons_ev_pct": 2.05807,
+    "roi_pct": 6.41795,
+    "below": false
+   },
+   {
+    "sport": "CFB",
+    "family": "h1_close",
+    "n": 5,
+    "cons_ev_pct": 1.36977,
+    "roi_pct": 24.0,
+    "below": false
+   }
+  ],
+  "below_count": 2,
+  "n_cohorts": 6,
+  "binom_p": 0.03277382812499996
+ },
+ "cohort_extra": {
+  "NHL": {
+   "mae_model_vs_actual": 1.8078022605502326,
+   "mae_line_vs_actual": 1.8039126478616925,
+   "bias_model_vs_actual": -0.012437489876727045,
+   "mae_model_vs_line": 0.3470494179530302,
+   "sel_calib_gap_pp": 3.59647694032611,
+   "calib_bins": [
+    {
+     "n": 210,
+     "p": 0.5262,
+     "hit": 0.5238
+    },
+    {
+     "n": 209,
+     "p": 0.5493,
+     "hit": 0.5359
+    },
+    {
+     "n": 209,
+     "p": 0.5637,
+     "hit": 0.5646
+    },
+    {
+     "n": 209,
+     "p": 0.5751,
+     "hit": 0.4689
+    },
+    {
+     "n": 210,
+     "p": 0.5874,
+     "hit": 0.5286
+    }
+   ],
+   "clv": {
+    "n": 805,
+    "mean_pct": -0.8365598437764306,
+    "sd": 5.223557391376881,
+    "t": -4.543898099527709,
+    "p_two": 6.3699102488646645e-06
+   },
+   "prob_clv_pp": -0.48178576942783613
+  },
+  "NFL": {
+   "mae_model_vs_actual": 4.632211296542021,
+   "mae_line_vs_actual": 4.605145413870246,
+   "bias_model_vs_actual": -0.1332583273425616,
+   "mae_model_vs_line": 0.3793131155530625,
+   "sel_calib_gap_pp": 5.099902666966427,
+   "calib_bins": [
+    {
+     "n": 88,
+     "p": 0.5206,
+     "hit": 0.4773
+    },
+    {
+     "n": 87,
+     "p": 0.5462,
+     "hit": 0.4943
+    },
+    {
+     "n": 87,
+     "p": 0.5657,
+     "hit": 0.4828
+    },
+    {
+     "n": 87,
+     "p": 0.5777,
+     "hit": 0.5402
+    },
+    {
+     "n": 88,
+     "p": 0.5964,
+     "hit": 0.5568
+    }
+   ],
+   "clv": {
+    "n": 317,
+    "mean_pct": 0.06519133425125204,
+    "sd": 4.232488055844231,
+    "t": 0.27423555415590356,
+    "p_two": 0.7840827890241042
+   },
+   "prob_clv_pp": 0.0320208033165544
+  },
+  "CBB": {
+   "mae_model_vs_actual": 10.785783868959399,
+   "mae_line_vs_actual": 13.295454545454545,
+   "bias_model_vs_actual": -8.24809395256765,
+   "mae_model_vs_line": 14.154457588931288,
+   "sel_calib_gap_pp": 1.0995222519674774,
+   "calib_bins": [
+    {
+     "n": 107,
+     "p": 0.5526,
+     "hit": 0.514
+    },
+    {
+     "n": 107,
+     "p": 0.5607,
+     "hit": 0.4673
+    },
+    {
+     "n": 107,
+     "p": 0.5647,
+     "hit": 0.5514
+    },
+    {
+     "n": 107,
+     "p": 0.5721,
+     "hit": 0.5234
+    },
+    {
+     "n": 107,
+     "p": 0.5899,
+     "hit": 0.729
+    }
+   ],
+   "clv": {
+    "n": 496,
+    "mean_pct": 0.21979624597492725,
+    "sd": 2.119816106594323,
+    "t": 2.3092072970218633,
+    "p_two": 0.02134292915774004
+   },
+   "prob_clv_pp": 0.11483847244715675
+  },
+  "CFB": {
+   "mae_model_vs_actual": 12.54352985028847,
+   "mae_line_vs_actual": 10.4,
+   "bias_model_vs_actual": -9.053102866393662,
+   "mae_model_vs_line": 6.653102866393661,
+   "sel_calib_gap_pp": -7.797155390254207,
+   "calib_bins": [
+    {
+     "n": 1,
+     "p": 0.5124,
+     "hit": 1.0
+    },
+    {
+     "n": 1,
+     "p": 0.5212,
+     "hit": 1.0
+    },
+    {
+     "n": 1,
+     "p": 0.5226,
+     "hit": 0.0
+    },
+    {
+     "n": 1,
+     "p": 0.5264,
+     "hit": 1.0
+    },
+    {
+     "n": 1,
+     "p": 0.5276,
+     "hit": 0.0
+    }
+   ],
+   "clv": {
+    "n": 5,
+    "mean_pct": 0.0,
+    "sd": 0.0,
+    "t": NaN,
+    "p_two": NaN
+   },
+   "prob_clv_pp": 0.0
+  },
+  "MLB": {}
+ },
+ "live_models": {
+  "nba_MODEL_STATUS": {
+   "nba_multi": "UNPROVEN",
+   "nhl_totals": "LOSS",
+   "allowed_bet_statuses": [
+    "VALIDATED"
+   ]
+  },
+  "nhl_registry": {
+   "brier_model": 0.251830148365507,
+   "brier_book": 0.24901214689643392,
+   "mae_model": 1.881794976249111,
+   "mae_book": 1.875,
+   "top10": {
+    "n": 802,
+    "hit": 0.5411471321695761,
+    "edge": 0.02359862814268659,
+    "p": 0.08932477530765293,
+    "roi": 0.013208953847006672
+   },
+   "top25": {
+    "n": 1942,
+    "hit": 0.5520082389289392,
+    "edge": 0.03854987369806284,
+    "p": 0.00030938510484423976,
+    "roi": 0.04267619881744382
+   },
+   "all": {
+    "n": 7633,
+    "hit": 0.5206340888248395,
+    "edge": 0.013692319707130461,
+    "p": 0.008242393213613308,
+    "roi": -0.0040450984431552464
+   },
+   "gap_bucket_nonmonotone": {
+    "(-0.001,0.1]": -0.0261,
+    "(0.1,0.2]": -0.0205,
+    "(0.2,0.3]": -0.0235,
+    "(0.3,0.5]": -0.0161,
+    "(0.5,0.75]": 0.0809,
+    "(0.75,1.0]": -0.0081,
+    "(1.0,99]": -0.0113
+   }
+  },
+  "nba_registry": {
+   "brier_model": 0.25896489158889385,
+   "brier_book": 0.24995854618890628,
+   "mae_model": 15.005748116598182,
+   "mae_book": 14.506824644549763,
+   "totals_tiers": {
+    "top10": 0.0884191699611635,
+    "top25": 0.005586929292875365,
+    "top50": -0.03795684607406871,
+    "all": -0.02998304385359005
+   },
+   "totals_per_season_roi": {
+    "2021": -0.04426767836349658,
+    "2022": -0.019016017047712573,
+    "2023": -0.010404897319947782,
+    "2024": -0.046158807228272467
+   },
+   "spreads_all_roi": -0.08351651842439645,
+   "h2h_all_roi": -0.008133395719923452
+  },
+  "picks": {
+   "nba_rows": 158,
+   "nba_files": 16,
+   "nba_bet_status_values": [
+    "TEST ONLY - NOT FOR BETTING"
+   ],
+   "nba_model_status_values": [
+    "UNPROVEN"
+   ],
+   "nhl_rows": 259,
+   "nhl_files": 21,
+   "nhl_bet_status_nulls": 259,
+   "nhl_model_status_values": [
+    "LOSS"
+   ],
+   "nhl_duplicate_slate_file": "2026-10-20_nhl_rederived_vimatch.csv",
+   "latest_nba": {
+    "n_plays": 10,
+    "n_pass": 3,
+    "min_decimal_pass": 1.9091,
+    "min_ev_pass": 0.02614
+   },
+   "latest_nhl": {
+    "n_plays": 17,
+    "n_pass": 1,
+    "min_decimal_pass": 2.14,
+    "min_ev_pass": 0.08455
+   },
+   "csv_apply_send_filter": false,
+   "note": "CSV = candidate list, no odds floor/EV gate (per .md header); filter only in latest_plays.json"
+  }
+ },
+ "nba_pilot": {
+  "markets": {
+   "FG total": {
+    "bets": 5028,
+    "hit": 0.498,
+    "breakeven": 0.523,
+    "roi": -0.048,
+    "ci": [
+     -0.074,
+     -0.021
+    ]
+   },
+   "1H total": {
+    "bets": 5601,
+    "hit": 0.498,
+    "breakeven": 0.522,
+    "roi": -0.047,
+    "ci": [
+     -0.071,
+     -0.022
+    ]
+   },
+   "1Q total": {
+    "bets": 5280,
+    "hit": 0.499,
+    "breakeven": 0.522,
+    "roi": -0.043,
+    "ci": [
+     -0.069,
+     -0.017
+    ]
+   },
+   "FG spread (price assumed 1.909)": {
+    "bets": 1529,
+    "hit": 0.482,
+    "breakeven": 0.524,
+    "roi": -0.078,
+    "ci": [
+     -0.126,
+     -0.031
+    ]
+   }
+  },
+  "fg_calibration": {
+   "n": 6424,
+   "brier": 0.2602,
+   "brier_coinflip": 0.25,
+   "overall_gap_pp": 1.32,
+   "worst_bin_gap_pp": 23.3,
+   "bins_observed": [
+    0.493,
+    0.506,
+    0.506,
+    0.5,
+    0.508,
+    0.498
+   ]
+  },
+  "mae": {
+   "model": 14.715,
+   "closing_line": 14.234
+  }
+ },
+ "chronology": {
+  "NHL": {
+   "dev_last": "2022-06-26",
+   "heldout_first": "2022-10-07",
+   "heldout_games_before_dev_last": 0
+  },
+  "NFL": {
+   "dev_last": "2022-02-13",
+   "heldout_first": "2022-09-08",
+   "heldout_games_before_dev_last": 0
+  },
+  "CBB": {
+   "dev_last": "2022-04-04",
+   "heldout_first": "2022-02-02",
+   "heldout_games_before_dev_last": 5
+  },
+  "CFB": {
+   "dev_last": "2022-01-10",
+   "heldout_first": "2022-08-27",
+   "heldout_games_before_dev_last": 0,
+   "unallocated_season_86270_games": 53
+  }
+ },
+ "rerun_and_holdout": {
+  "NFL": {
+   "note": "failed run 064120Z and completed run 064343Z share byte-identical predictions/bets/games/quotes/features",
+   "pred_sha256_16_064120": "898CC964DAA0B86B",
+   "pred_sha256_16_064343": "898CC964DAA0B86B",
+   "bets_sha256_16": "291BE5F33199C906",
+   "completed_run_prior_evaluations": 1
+  },
+  "NHL": {
+   "note": "failed build run 061455Z (TypeError in build_games) then full run 061607Z"
+  },
+  "MLB": {
+   "note": "MLB_RESULTS.md records one repair (cutoff corrected to 2025-06-15) before the retained run; earlier artifacts not retained"
+  }
+ },
+ "pooled_aggregate": {
+  "bets": 7195,
+  "profit_units": -193.4,
+  "roi": -0.02689,
+  "components": "NHL 1099/-0.08%, NFL 447/+1.24%, CBB 550/+6.42%, CFB 5/+24%, NBA pilot 5028/-4.8%, NBA v2 66/+10.1%"
+ },
+ "data_artifact_cbb_h1": {
+  "finding": "1st-half \"opening\" totals contaminated at source; used unvalidated by the CBB pipeline",
+  "source_file": "Game Results/output/ncaab_totals.csv",
+  "source_evidence": {
+   "event_3933838_2020-01-27": {
+    "full_game_open": 129.5,
+    "first_half_open": 128.0,
+    "first_half_close": 62.5
+   },
+   "event_3933862_2020-01-27": {
+    "full_game_open": 144.0,
+    "first_half_open": 142.0,
+    "first_half_close": 69.5
+   },
+   "event_3756655_2019-03-28": {
+    "full_game_open": 126.5,
+    "first_half_open": 589.0,
+    "first_half_close": 57.5
+   }
+  },
+  "source_first_half_rows": 46392,
+  "source_first_half_open_gt100": 65,
+  "source_first_half_close_gt100": 39,
+  "pipeline_quotes_h1_gt100": 104,
+  "pipeline_quotes_h1_gt100_by_kind": {
+   "open": 65,
+   "close": 39
+  },
+  "all_eligible_and_selected": true,
+  "distinct_events": 65,
+  "date_range": [
+   "2019-03-28",
+   "2025-02-19"
+  ],
+  "max_line": 589.0,
+  "model_window_rows_gt100_by_season": {
+   "4662": 1,
+   "5892": 22,
+   "35279": 1,
+   "44306": 80
+  },
+  "bets_with_line_gt100": 41,
+  "bets_with_line_gt100_wins": 41,
+  "bets_with_line_gt100_roi": 0.9091,
+  "bets_with_line_gt100_mean_line": 142.9,
+  "bets_with_line_gt100_mean_actual": 68.0,
+  "excluded_metrics": {
+   "n": 509,
+   "n_nonpush": 494,
+   "hit": 0.5202,
+   "roi": -0.003878,
+   "day_ci": [
+    -0.0834,
+    0.0766
+   ],
+   "p_roi_le0": 0.534
+  },
+  "excluded_line_le80": {
+   "n": 437,
+   "hit": 0.5059,
+   "roi": -0.030438,
+   "day_ci": [
+    -0.1157,
+    0.0571
+   ],
+   "p_roi_le0": 0.748
+  },
+  "season_44306": {
+   "all_roi": 0.339381,
+   "n_all": 90,
+   "excl_roi": -0.137314,
+   "n_excl": 49,
+   "excl_line_le80_roi": -0.164056,
+   "n_excl_le80": 46
+  },
+  "realized_edge_over_book_pp": {
+   "all_550": 5.84,
+   "excl_41": 2.17
+  },
+  "clv_excl": {
+   "n": 455,
+   "mean_pct": 0.243,
+   "t": 2.35
+  },
+  "generalization": {
+   "nhl_period_lines_58_5": {
+    "p1": 5,
+    "p2": 5,
+    "p3": 5,
+    "qualified": 0
+   },
+   "cbb_fg_min_line": 15.5,
+   "mlb_f5_max_line_in_predictions": 12.0,
+   "note": "no plausibility gate anywhere; only CBB h1 produced bets from an impossible line"
+  }
+ }
+}

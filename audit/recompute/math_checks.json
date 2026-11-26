@@ -1,0 +1,1878 @@
+{
+ "audit": "02-math (Sports RocketGT model math & formula correctness)",
+ "generated_utc": "2026-11-12T01:13:47.474191+00:00",
+ "root": "C:\\Users\\psand\\Desktop\\Sports RocketGT",
+ "deliverable": "audit/02-math.md",
+ "method": "read-only; recomputed with the project venvs (nba_daily/.venv lightgbm+sklearn for joblib; calculator/.venv numpy/scipy/pandas) from shipped pick CSVs, SQLite DBs and joblib artifacts",
+ "summary": {
+  "layers": {
+   "live_daily_nba_nhl": "formulas reproduce exactly; 4 material defects (M-01, M-02 latent, M-04, M-05) + stale model",
+   "research_pipelines_staging": "probability/EV/evaluation math correct; M-03 (5th-pct EV not conservative, proven -0.08% ROI over 1099 bets), M-15, M-16",
+   "calculator_app": "never run (no artifacts); M-06 (features unused), M-07 (OT rules), M-08 (8pp tolerance), M-18"
+  },
+  "counts": {
+   "S1": 1,
+   "S2": 9,
+   "S3": 8,
+   "S4": 3
+  },
+  "top_risks": [
+   "M-03 EV gate ~6pp optimistic",
+   "M-01 NHL shootout target/grading",
+   "M-05 naive significance",
+   "M-04 no gate in daily path",
+   "M-06/M-07/M-08 calculator"
+  ]
+ },
+ "live_layer": {
+  "nba": {
+   "artifact": "nba-multi-20261013160327.joblib",
+   "registry": {
+    "version": "nba-multi-20261013160327",
+    "n_train": 9554,
+    "sd": {
+     "total": 18.62251936084354,
+     "margin": 14.314381012956913
+    },
+    "hca": 1.871276518836208,
+    "blend_w": null,
+    "cuts": {
+     "totals": [
+      8.737166189543798,
+      6.028509735369809,
+      3.44508213767989
+     ],
+     "spreads": [
+      6.510143683483928,
+      4.493815403689556,
+      2.8616210727704017
+     ],
+     "h2h": [
+      0.19751596487115644,
+      0.1450118881707672,
+      0.08836073332762008
+     ]
+    },
+    "test_seasons": [
+     2021,
+     2022,
+     2023,
+     2024
+    ]
+   },
+   "isotonic": {
+    "x_thresholds": [
+     0.0006,
+     0.0091,
+     0.0099,
+     7.1685,
+     7.179,
+     7.6589,
+     7.6686,
+     8.0196,
+     8.0216,
+     9.5776,
+     9.585,
+     10.3333,
+     10.3339,
+     11.9283,
+     11.9459,
+     18.1105,
+     18.1909,
+     22.2886,
+     22.6123,
+     202.4629
+    ],
+    "n_thresholds": 20,
+    "y_at_thresholds": [
+     0.3,
+     0.3,
+     0.49602,
+     0.49602,
+     0.53374,
+     0.53374,
+     0.5375,
+     0.5375,
+     0.55949,
+     0.55949,
+     0.56989,
+     0.56989,
+     0.57031,
+     0.57031,
+     0.6014,
+     0.6014,
+     0.70588,
+     0.70588,
+     0.95,
+     0.95
+    ],
+    "predict_min": 0.3,
+    "predict_max": 0.95,
+    "monotone": true,
+    "x_min": 0.0,
+    "x_max": 60.0,
+    "predictions_at_0": 0.3,
+    "predictions_at_1": 0.49601686972821024,
+    "predictions_at_5": 0.49601686972821024
+   },
+   "picks_rows": 158,
+   "integer_lines": 0.0,
+   "max_abs_gap": 14.248999999999995,
+   "n_gap_gt_18": 0,
+   "verify_latest": {
+    "n": 10,
+    "max_abs_p_model_diff": 3.7542960756975496e-05,
+    "max_abs_cal_diff": 4.233128834363331e-05,
+    "tier_match": 1.0,
+    "max_abs_book_prob_diff": 3.5990296309129644e-05,
+    "max_abs_breakeven_diff": 1.0280373831772494e-05,
+    "p_model_values": [
+     0.6813865502656248,
+     0.6599783050853406,
+     0.6625325039769902,
+     0.3476685324659099,
+     0.44683754296075695
+    ],
+    "cal_values": [
+     0.5594855305466238,
+     0.5375000000000001,
+     0.5375000000000001,
+     0.5337423312883436,
+     0.49601686972821024
+    ]
+   },
+   "ev_audit": {
+    "market": "totals",
+    "sport": "nba",
+    "n": 158,
+    "n_integer": 0.0,
+    "integer_share": 0.0,
+    "mean_push_estimate_int": null,
+    "n_ev_ge_1pct_point": 31.0,
+    "n_ev_ge_1pct_uncond": 31.0,
+    "mean_ev_point_int": null,
+    "mean_ev_uncond_int": null,
+    "max_abs_ev_diff_int": null,
+    "n_sign_flip": 0.0
+   }
+  },
+  "nhl": {
+   "artifact": "nhl-totals-20261013011617.joblib",
+   "model": {
+    "w": 0.45889406318064163,
+    "sd": 2.3424364237365043,
+    "feats": [
+     "exp",
+     "rf_h",
+     "ra_h",
+     "rf_a",
+     "ra_a",
+     "lgm",
+     "n_h",
+     "n_a",
+     "rest_h",
+     "rest_a",
+     "month",
+     "dss"
+    ]
+   },
+   "registry": {
+    "version": "nhl-totals-20261013011617",
+    "n_train": 11208,
+    "sd": 2.3424364237365043,
+    "blend_w": 0.45889406318064163,
+    "cuts": [
+     0.699601119243858,
+     0.4853072701794183,
+     0.28183088542342594
+    ],
+    "test_seasons": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ]
+   },
+   "isotonic": {
+    "x_thresholds": [
+     0.0002,
+     0.0012,
+     0.0012,
+     0.0609,
+     0.0609,
+     0.0625,
+     0.0625,
+     0.2686,
+     0.2686,
+     0.4927,
+     0.4928,
+     0.5138,
+     0.514,
+     0.5444,
+     0.5449,
+     0.6156,
+     0.6156,
+     1.5606,
+     1.581,
+     2.1793
+    ],
+    "n_thresholds": 20,
+    "y_at_thresholds": [
+     0.4375,
+     0.4375,
+     0.48947,
+     0.48947,
+     0.5,
+     0.5,
+     0.50684,
+     0.50684,
+     0.51867,
+     0.51867,
+     0.53846,
+     0.53846,
+     0.54327,
+     0.54327,
+     0.55243,
+     0.55243,
+     0.56392,
+     0.56392,
+     0.66667,
+     0.66667
+    ],
+    "predict_min": 0.4375,
+    "predict_max": 0.6666666666666666,
+    "monotone": true,
+    "x_min": 0.0,
+    "x_max": 60.0,
+    "predictions_at_0": 0.4375,
+    "predictions_at_1": 0.5639165911151401,
+    "predictions_at_5": 0.6666666666666666
+   },
+   "picks_rows": 248,
+   "integer_lines": 0.0,
+   "max_abs_gap": 1.1710000000000003,
+   "verify_latest": {
+    "n": 17,
+    "max_abs_p_model_diff": 0.00012576561164479028,
+    "max_abs_cal_diff": 4.438040345844385e-05,
+    "tier_match": 1.0,
+    "max_abs_book_prob_diff": 4.353876739560114e-05,
+    "max_abs_breakeven_diff": 4.9549549549499083e-05,
+    "p_model_values": [
+     0.6914296635335876,
+     0.6068372731003162,
+     0.596292921907398,
+     0.578677461083861,
+     0.5630903234368849
+    ],
+    "cal_values": [
+     0.5639165911151401,
+     0.5639165911151401,
+     0.5524296675191815,
+     0.5186741363211953,
+     0.5186741363211953
+    ]
+   },
+   "ev_audit": {
+    "market": "totals",
+    "sport": "nhl",
+    "n": 248,
+    "n_integer": 0.0,
+    "integer_share": 0.0,
+    "mean_push_estimate_int": null,
+    "n_ev_ge_1pct_point": 48.0,
+    "n_ev_ge_1pct_uncond": 48.0,
+    "mean_ev_point_int": null,
+    "mean_ev_uncond_int": null,
+    "max_abs_ev_diff_int": null,
+    "n_sign_flip": 0.0
+   }
+  },
+  "latest_plays": {
+   "nba": {
+    "n": 10,
+    "send_filter": {
+     "min_decimal": 1.8,
+     "min_ev": 0.01,
+     "rule": "game starts today (America/Phoenix), decimal >= 1.80, EV = cal_hit_prob*decimal-1 >= 1%"
+    },
+    "n_pass": 3,
+    "max_abs_ev_formula_diff": 1.1600000000014377e-05,
+    "integer_lines": 0,
+    "sample": [
+     {
+      "event_id": "401909968",
+      "line": 216.5,
+      "price": -110.0,
+      "decimal": 1.9091,
+      "cal": 0.5595,
+      "ev": 0.06814,
+      "ev_formula": 0.06814144999999994,
+      "diff": 1.4499999999306734e-06
+     },
+     {
+      "event_id": "401909967",
+      "line": 222.5,
+      "price": -105.0,
+      "decimal": 1.9524,
+      "cal": 0.496,
+      "ev": -0.03162,
+      "ev_formula": -0.031609600000000015,
+      "diff": 1.0399999999986809e-05
+     },
+     {
+      "event_id": "401909966",
+      "line": 227.5,
+      "price": -105.0,
+      "decimal": 1.9524,
+      "cal": 0.496,
+      "ev": -0.03162,
+      "ev_formula": -0.031609600000000015,
+      "diff": 1.0399999999986809e-05
+     },
+     {
+      "event_id": "401909972",
+      "line": 229.5,
+      "price": -110.0,
+      "decimal": 1.9091,
+      "cal": 0.496,
+      "ev": -0.05309,
+      "ev_formula": -0.05308639999999998,
+      "diff": 3.6000000000202537e-06
+     },
+     {
+      "event_id": "401909970",
+      "line": 230.5,
+      "price": -110.0,
+      "decimal": 1.9091,
+      "cal": 0.496,
+      "ev": -0.05309,
+      "ev_formula": -0.05308639999999998,
+      "diff": 3.6000000000202537e-06
+     }
+    ]
+   },
+   "nhl": {
+    "n": 17,
+    "send_filter": {
+     "min_decimal": 1.8,
+     "min_ev": 0.01,
+     "rule": "today's slate (ET), line_source != dk_ingest_fallback, decimal >= 1.80, EV = cal_hit_prob*decimal-1 >= 1%"
+    },
+    "n_pass": 1,
+    "max_abs_ev_formula_diff": 2.7319999999997346e-05,
+    "integer_lines": 0,
+    "sample": [
+     {
+      "event_id": "401892690",
+      "line": 6.5,
+      "price": -108.0,
+      "decimal": 1.9259,
+      "cal": 0.5068,
+      "ev": -0.02394,
+      "ev_formula": -0.023953879999999983,
+      "diff": 1.3879999999983489e-05
+     },
+     {
+      "event_id": "401892691",
+      "line": 5.5,
+      "price": -125.0,
+      "decimal": 1.8,
+      "cal": 0.5187,
+      "ev": -0.06634,
+      "ev_formula": -0.06633999999999984,
+      "diff": 1.5265566588595902e-16
+     },
+     {
+      "event_id": "401892692",
+      "line": 6.5,
+      "price": -122.0,
+      "decimal": 1.8197,
+      "cal": 0.5068,
+      "ev": -0.07779,
+      "ev_formula": -0.07777603999999994,
+      "diff": 1.3960000000062811e-05
+     },
+     {
+      "event_id": "401892693",
+      "line": 6.5,
+      "price": 100.0,
+      "decimal": 2.0,
+      "cal": 0.4895,
+      "ev": -0.021,
+      "ev_formula": -0.02100000000000002,
+      "diff": 1.734723475976807e-17
+     },
+     {
+      "event_id": "401892694",
+      "line": 6.5,
+      "price": -115.0,
+      "decimal": 1.8696,
+      "cal": 0.5187,
+      "ev": -0.03026,
+      "ev_formula": -0.030238479999999957,
+      "diff": 2.15200000000422e-05
+     }
+    ]
+   }
+  },
+  "graded_picks": {
+   "nba": {
+    "n": 121,
+    "n_nonpush": 121,
+    "pushes": 0,
+    "push_rate": 0.0,
+    "integer_line_rows": 0,
+    "integer_line_pushes": 0,
+    "hit_nonpush": 0.5206611570247934,
+    "mean_cal_hit_prob": 0.5079314049586778,
+    "mean_cal_minus_hit_pp": -1.2729752066115596,
+    "brier": 0.2515802326446281,
+    "roi_all": -0.006623601061414585,
+    "profit_units": -0.8014557284311647,
+    "mean_dec": 1.9070199028031785,
+    "n_ev_pass": 21,
+    "ev_pass_roi": -0.09366388921254346,
+    "ev_pass_n": 21.0,
+    "ev_fail_roi": 0.011654859450322469,
+    "by_tier": {
+     "rest": {
+      "n": 61,
+      "hit": 0.5081967213114754,
+      "roi": -0.03161007972865108,
+      "mean_cal": 0.4959999999999999,
+      "mean_ev": -0.054381882032526564
+     },
+     "top10": {
+      "n": 9,
+      "hit": 0.6666666666666666,
+      "roi": 0.2706243479190339,
+      "mean_cal": 0.5781777777777778,
+      "mean_ev": 0.10360977255880642
+     },
+     "top25": {
+      "n": 21,
+      "hit": 0.47619047619047616,
+      "roi": -0.09255474990464638,
+      "mean_cal": 0.5295285714285715,
+      "mean_ev": 0.007888896315093591
+     },
+     "top50": {
+      "n": 30,
+      "hit": 0.5333333333333333,
+      "roi": 0.02115965839142732,
+      "mean_cal": 0.4960000000000001,
+      "mean_ev": -0.05259251762361392
+     }
+    },
+    "clv_mean_pts": 0.33884297520661155,
+    "clv_mean_prob": -0.0168099173553719,
+    "cal_by_tier": {
+     "rest": 0.4959999999999999,
+     "top10": 0.5781777777777778,
+     "top25": 0.5295285714285715,
+     "top50": 0.4960000000000001
+    },
+    "calibration_bins": [
+     {
+      "bin": "(0.495, 0.601]",
+      "n": 121,
+      "cal": 0.5079314049586778,
+      "hit": 0.5206611570247934,
+      "book": 0.5007140495867769
+     }
+    ],
+    "mean_ev_point": -0.03137946741360591
+   },
+   "nhl": {
+    "n": 184,
+    "n_nonpush": 184,
+    "pushes": 0,
+    "push_rate": 0.0,
+    "integer_line_rows": 0,
+    "integer_line_pushes": 0,
+    "hit_nonpush": 0.5815217391304348,
+    "mean_cal_hit_prob": 0.521116847826087,
+    "mean_cal_minus_hit_pp": -6.0404891304347785,
+    "brier": 0.24939402907608696,
+    "roi_all": 0.06781326928714775,
+    "profit_units": 12.477641548835186,
+    "mean_dec": 1.8428024458285575,
+    "n_ev_pass": 30,
+    "ev_pass_roi": 0.025997505974222554,
+    "ev_pass_n": 30.0,
+    "ev_fail_roi": 0.07595919720525007,
+    "by_tier": {
+     "rest": {
+      "n": 102,
+      "hit": 0.6274509803921569,
+      "roi": 0.16510261971377982,
+      "mean_cal": 0.5040441176470588,
+      "mean_ev": -0.05668384563356163
+     },
+     "top10": {
+      "n": 17,
+      "hit": 0.6470588235294118,
+      "roi": 0.1656096626684862,
+      "mean_cal": 0.5639,
+      "mean_ev": 0.012885198441323702
+     },
+     "top25": {
+      "n": 35,
+      "hit": 0.42857142857142855,
+      "roi": -0.22988807468086564,
+      "mean_cal": 0.552162857142857,
+      "mean_ev": -0.011673716703224637
+     },
+     "top50": {
+      "n": 30,
+      "hit": 0.5666666666666667,
+      "roi": 0.028929756216522672,
+      "mean_cal": 0.5187000000000003,
+      "mean_ev": -0.04939150435694544
+     }
+    },
+    "clv_mean_pts": 0.10054347826086957,
+    "clv_mean_prob": -0.011672282608695652,
+    "cal_by_tier": {
+     "rest": 0.5040441176470588,
+     "top10": 0.5639,
+     "top25": 0.552162857142857,
+     "top50": 0.5187000000000003
+    },
+    "calibration_bins": [
+     {
+      "bin": "(0.489, 0.507]",
+      "n": 98,
+      "cal": 0.5034459183673469,
+      "hit": 0.6326530612244898,
+      "book": 0.5116561224489796
+     },
+     {
+      "bin": "(0.507, 0.519]",
+      "n": 35,
+      "cal": 0.5186999999999999,
+      "hit": 0.5428571428571428,
+      "book": 0.5254
+     },
+     {
+      "bin": "(0.519, 0.552]",
+      "n": 21,
+      "cal": 0.5464904761904764,
+      "hit": 0.38095238095238093,
+      "book": 0.5344285714285715
+     },
+     {
+      "bin": "(0.552, 0.564]",
+      "n": 30,
+      "cal": 0.5639000000000001,
+      "hit": 0.6,
+      "book": 0.5361766666666665
+     }
+    ],
+    "mean_ev_point": -0.0405055929154457
+   }
+  },
+  "nhl_odds_history": {
+   "n": 11249,
+   "markets": {
+    "total": 11249
+   },
+   "open_close": {
+    "open": 11249
+   },
+   "dups": 0,
+   "dup_groups": 0,
+   "tz": {
+    "ET": 11249
+   },
+   "timestamp_sample": [
+    "2018-03-02 12:43",
+    "2018-03-02 12:46",
+    "2018-03-03 08:48"
+   ],
+   "line_integer": 4800,
+   "overround": 1.0291295035090013
+  },
+  "nhl_shootout": {
+   "games_with_shootout_tally": 760,
+   "share_of_games": 0.0676,
+   "mean_shootout_tally": 1.783,
+   "overall_target_inflation_goals_vs_reg_plus_ot": 0.1237,
+   "flip_share_at_line_6_5": 0.325,
+   "source": "nhl_so_check.py over nhl_daily/data/srgt_nhl.db games.periods_json"
+  }
+ },
+ "formula_checks": {
+  "nb_normalisation": [
+   {
+    "mu": 6.0,
+    "alpha": 0.2,
+    "minimum": 0,
+    "line": 5.5,
+    "over": 0.4925916575197451,
+    "under": 0.5074083424802549,
+    "push": 0.0,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 6.0,
+    "alpha": 0.2,
+    "minimum": 0,
+    "line": 6.0,
+    "over": 0.38527743537653203,
+    "under": 0.5074083424802549,
+    "push": 0.10731422214321265,
+    "total": 0.9999999999999996,
+    "abs_err": 4.440892098500626e-16
+   },
+   {
+    "mu": 6.0,
+    "alpha": 0.2,
+    "minimum": 0,
+    "line": 6.5,
+    "over": 0.38527743537653203,
+    "under": 0.614722564623468,
+    "push": 0.0,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 6.0,
+    "alpha": 0.2,
+    "minimum": 0,
+    "line": 220.0,
+    "over": 3.021825304016459e-52,
+    "under": 1.0,
+    "push": 2.4202366502737502e-52,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 6.0,
+    "alpha": 0.2,
+    "minimum": 0,
+    "line": 220.5,
+    "over": 3.021825304016459e-52,
+    "under": 1.0,
+    "push": 0.0,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 6.0,
+    "alpha": 0.2,
+    "minimum": 1,
+    "line": 5.5,
+    "over": 0.5023389374467312,
+    "under": 0.4976610625532688,
+    "push": 0.0,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 6.0,
+    "alpha": 0.2,
+    "minimum": 1,
+    "line": 6.0,
+    "over": 0.39290120844462506,
+    "under": 0.4976610625532688,
+    "push": 0.10943772900210567,
+    "total": 0.9999999999999996,
+    "abs_err": 4.440892098500626e-16
+   },
+   {
+    "mu": 6.0,
+    "alpha": 0.2,
+    "minimum": 1,
+    "line": 6.5,
+    "over": 0.39290120844462506,
+    "under": 0.6070987915553749,
+    "push": 0.0,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 6.0,
+    "alpha": 0.2,
+    "minimum": 1,
+    "line": 220.0,
+    "over": 3.081620423724749e-52,
+    "under": 1.0,
+    "push": 2.468127684885565e-52,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 6.0,
+    "alpha": 0.2,
+    "minimum": 1,
+    "line": 220.5,
+    "over": 3.081620423724749e-52,
+    "under": 1.0,
+    "push": 0.0,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 220.0,
+    "alpha": 0.02,
+    "minimum": 0,
+    "line": 5.5,
+    "over": 1.0,
+    "under": 3.0673924740933752e-31,
+    "push": 0.0,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 220.0,
+    "alpha": 0.02,
+    "minimum": 0,
+    "line": 6.0,
+    "over": 1.0,
+    "under": 3.0673924740933752e-31,
+    "push": 2.0366146121504948e-30,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 220.0,
+    "alpha": 0.02,
+    "minimum": 0,
+    "line": 6.5,
+    "over": 1.0,
+    "under": 2.343353859559829e-30,
+    "push": 0.0,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 220.0,
+    "alpha": 0.02,
+    "minimum": 0,
+    "line": 220.0,
+    "over": 0.4753199391355752,
+    "under": 0.5131256563722978,
+    "push": 0.011554404492127829,
+    "total": 1.0000000000000009,
+    "abs_err": 8.881784197001252e-16
+   },
+   {
+    "mu": 220.0,
+    "alpha": 0.02,
+    "minimum": 0,
+    "line": 220.5,
+    "over": 0.4753199391355752,
+    "under": 0.5246800608644249,
+    "push": 0.0,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 224.0,
+    "alpha": 0.02,
+    "minimum": 0,
+    "line": 5.5,
+    "over": 1.0,
+    "under": 1.4943321383450873e-31,
+    "push": 0.0,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 224.0,
+    "alpha": 0.02,
+    "minimum": 0,
+    "line": 6.0,
+    "over": 1.0,
+    "under": 1.4943321383450873e-31,
+    "push": 9.95864280440526e-31,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 224.0,
+    "alpha": 0.02,
+    "minimum": 0,
+    "line": 6.5,
+    "over": 1.0,
+    "under": 1.145297494275031e-30,
+    "push": 0.0,
+    "total": 1.0,
+    "abs_err": 0.0
+   },
+   {
+    "mu": 224.0,
+    "alpha": 0.02,
+    "minimum": 0,
+    "line": 220.0,
+    "over": 0.5210978105083748,
+    "under": 0.46742366193603707,
+    "push": 0.011478527555588976,
+    "total": 1.0000000000000007,
+    "abs_err": 6.661338147750939e-16
+   },
+   {
+    "mu": 224.0,
+    "alpha": 0.02,
+    "minimum": 0,
+    "line": 220.5,
+    "over": 0.5210978105083748,
+    "under": 0.4789021894916252,
+    "push": 0.0,
+    "total": 1.0,
+    "abs_err": 0.0
+   }
+  ],
+  "unconditioning": {
+   "line": 6.0,
+   "p_over_unconditional": 0.38527743537653203,
+   "p_over_conditional": 0.4315935628564947,
+   "push": 0.10731422214321265,
+   "recovered": 0.3852774353765322,
+   "abs_err": 1.6653345369377348e-16
+  },
+  "ev_push_example": {
+   "line": 6.0,
+   "decimal": 1.8,
+   "p_push": 0.10731422214321265,
+   "true_ev": -0.19918639417902928,
+   "conditional_ev_formula": -0.22313158685830958,
+   "overstatement": -0.023945192679280303,
+   "ratio": 1.1202150015214307
+  },
+  "continuity": {
+   "mu": 224.0,
+   "sd": 18.6,
+   "line": 220.0,
+   "p_win_over": 0.5746291062827648,
+   "p_win_under": 0.404415077282744,
+   "p_push": 0.020955816434491237,
+   "conditional_from_code": 0.5869286758745303,
+   "conditional_check": 0.5869286758745303,
+   "abs_err": 0.0
+  },
+  "half_line": {
+   "p_cond": 0.5746291062827648,
+   "p_over": 0.5746291062827648,
+   "p_push": 0.0
+  },
+  "devig": [
+   {
+    "a": -110,
+    "b": -110,
+    "dec_a": 1.9090909090909092,
+    "dec_b": 1.9090909090909092,
+    "overround": 1.0476190476190477,
+    "fair_a": 0.5,
+    "breakeven_a_minus": 0.5238095238095238,
+    "breakeven_from_dec": 0.5238095238095238,
+    "diff": 0.023809523809523836
+   },
+   {
+    "a": -135,
+    "b": 114,
+    "dec_a": 1.7407407407407407,
+    "dec_b": 2.1399999999999997,
+    "overround": 1.0417578047325513,
+    "fair_a": 0.551441114716549,
+    "breakeven_a_minus": 0.574468085106383,
+    "breakeven_from_dec": 0.574468085106383,
+    "diff": null
+   },
+   {
+    "a": -122,
+    "b": 102,
+    "dec_a": 1.819672131147541,
+    "dec_b": 2.02,
+    "overround": 1.0445990545000445,
+    "fair_a": 0.5260865852617197,
+    "breakeven_a_minus": 0.5495495495495496,
+    "breakeven_from_dec": 0.5495495495495495,
+    "diff": null
+   },
+   {
+    "a": 100,
+    "b": -120,
+    "dec_a": 2.0,
+    "dec_b": 1.8333333333333335,
+    "overround": 1.0454545454545454,
+    "fair_a": 0.4782608695652174,
+    "breakeven_a_minus": 0.5,
+    "breakeven_from_dec": 0.5,
+    "diff": null
+   }
+  ],
+  "live_ev_bias": [
+   {
+    "line": 6.0,
+    "mu": 6.3,
+    "sd": 2.3424,
+    "decimal": 1.8,
+    "p_push": 0.16766906118117275,
+    "p_over": 0.46597864723474436,
+    "p_cond": 0.5598478027213807,
+    "ev_used": 0.007726044898485274,
+    "ev_true": 0.006430626203712597,
+    "overstatement": 0.0012954186947726765,
+    "passes_1pct_used": false,
+    "passes_1pct_true": false
+   },
+   {
+    "line": 6.0,
+    "mu": 6.3,
+    "sd": 2.3424,
+    "decimal": 1.9091,
+    "p_push": 0.16766906118117275,
+    "p_over": 0.46597864723474436,
+    "p_cond": 0.5598478027213807,
+    "ev_used": 0.06880544017538792,
+    "ev_true": 0.057268896617023224,
+    "overstatement": 0.011536543558364698,
+    "passes_1pct_used": true,
+    "passes_1pct_true": true
+   },
+   {
+    "line": 5.0,
+    "mu": 5.3,
+    "sd": 2.3424,
+    "decimal": 1.8,
+    "p_push": 0.16766906118117275,
+    "p_over": 0.46597864723474436,
+    "p_cond": 0.5598478027213807,
+    "ev_used": 0.007726044898485274,
+    "ev_true": 0.006430626203712597,
+    "overstatement": 0.0012954186947726765,
+    "passes_1pct_used": false,
+    "passes_1pct_true": false
+   },
+   {
+    "line": 5.0,
+    "mu": 5.3,
+    "sd": 2.3424,
+    "decimal": 1.9091,
+    "p_push": 0.16766906118117275,
+    "p_over": 0.46597864723474436,
+    "p_cond": 0.5598478027213807,
+    "ev_used": 0.06880544017538792,
+    "ev_true": 0.057268896617023224,
+    "overstatement": 0.011536543558364698,
+    "passes_1pct_used": true,
+    "passes_1pct_true": true
+   },
+   {
+    "line": 220.0,
+    "mu": 222.0,
+    "sd": 18.6225,
+    "decimal": 1.8,
+    "p_push": 0.021296876292344336,
+    "p_over": 0.5320991795869379,
+    "p_cond": 0.5436778188376141,
+    "ev_used": -0.021379926092294554,
+    "ev_true": -0.020924600451167508,
+    "overstatement": -0.00045532564112704677,
+    "passes_1pct_used": false,
+    "passes_1pct_true": false
+   },
+   {
+    "line": 220.0,
+    "mu": 222.0,
+    "sd": 18.6225,
+    "decimal": 1.9091,
+    "p_push": 0.021296876292344336,
+    "p_over": 0.5320991795869379,
+    "p_cond": 0.5436778188376141,
+    "ev_used": 0.03793532394288923,
+    "ev_true": 0.037127420041767445,
+    "overstatement": 0.000807903901121787,
+    "passes_1pct_used": true,
+    "passes_1pct_true": true
+   }
+  ],
+  "isotonic": {
+   "nhl": {
+    "n_thresholds": 20,
+    "min": 0.4375,
+    "max": 0.6666666666666666,
+    "monotone": true,
+    "tail_thresholds": [
+     0.5448697686371782,
+     0.6155534666022495,
+     0.6156328928379393,
+     1.5606463975252325,
+     1.5809695674816426,
+     2.179284933348457
+    ],
+    "tail_values": [
+     0.5524296675191815,
+     0.5524296675191815,
+     0.5639165911151401,
+     0.5639165911151401,
+     0.6666666666666666,
+     0.6666666666666666
+    ],
+    "y_at": [
+     0.4375,
+     0.4375,
+     0.48946716232961585,
+     0.48946716232961585,
+     0.5,
+     0.5,
+     0.5068443804034585,
+     0.5068443804034585,
+     0.5186741363211953,
+     0.5186741363211953,
+     0.5384615384615384,
+     0.5384615384615384
+    ],
+    "x_at": [
+     0.00015812288758443316,
+     0.0012306103012420522,
+     0.0012377090523258971,
+     0.06087859768630288,
+     0.06088071604072809,
+     0.06247162702614428,
+     0.062476166219480156,
+     0.2685551396919257,
+     0.26860344372929656,
+     0.4927197990713834,
+     0.49275521749755846,
+     0.5138217401313643
+    ]
+   },
+   "nba": {
+    "n_thresholds": 20,
+    "min": 0.3,
+    "max": 0.95,
+    "monotone": true,
+    "tail_thresholds": [
+     11.945868301365493,
+     18.11051712572393,
+     18.1908736894201,
+     22.28858020719838,
+     22.612312119488962,
+     202.4629360803681
+    ],
+    "tail_values": [
+     0.6013986013986014,
+     0.6013986013986014,
+     0.7058823529411765,
+     0.7058823529411765,
+     0.95,
+     0.95
+    ],
+    "y_at": [
+     0.3,
+     0.3,
+     0.49601686972821024,
+     0.49601686972821024,
+     0.5337423312883436,
+     0.5337423312883436,
+     0.5375000000000001,
+     0.5375000000000001,
+     0.5594855305466238,
+     0.5594855305466238,
+     0.5698924731182796,
+     0.5698924731182796
+    ],
+    "x_at": [
+     0.0006081813068874453,
+     0.009113595972991106,
+     0.009873628316483973,
+     7.168508226289049,
+     7.179019074494306,
+     7.658860749072971,
+     7.66862339716738,
+     8.019611920958312,
+     8.021629946043618,
+     9.577561838943893,
+     9.584987508568702,
+     10.333335768372052
+    ]
+   }
+  }
+ },
+ "row_checks": {
+  "nba": [
+   {
+    "event_id": "401909968",
+    "game": "Boston @ Toronto",
+    "line": 216.5,
+    "price": -110.0,
+    "decimal_stored": -110.0,
+    "decimal_recomputed": 1.909091,
+    "book_prob_stored": 0.5,
+    "book_prob_recomputed": 0.5,
+    "p_model_stored": 0.6814,
+    "p_model_recomputed": 0.6814,
+    "cal_stored": 0.5595,
+    "cal_recomputed": 0.5595,
+    "ev_from_stored": 0.0681,
+    "ev_recomputed": 0.0681,
+    "breakeven_stored": 0.5238,
+    "breakeven_recomputed": 0.5238,
+    "tier_stored": "top10",
+    "tier_recomputed": "top10",
+    "p_push_normal_approx": -0.3628
+   },
+   {
+    "event_id": "401909973",
+    "game": "Orlando @ Utah",
+    "line": 214.5,
+    "price": -110.0,
+    "decimal_stored": -110.0,
+    "decimal_recomputed": 1.909091,
+    "book_prob_stored": 0.5,
+    "book_prob_recomputed": 0.5,
+    "p_model_stored": 0.66,
+    "p_model_recomputed": 0.66,
+    "cal_stored": 0.5375,
+    "cal_recomputed": 0.5375,
+    "ev_from_stored": 0.0261,
+    "ev_recomputed": 0.0261,
+    "breakeven_stored": 0.5238,
+    "breakeven_recomputed": 0.5238,
+    "tier_stored": "top25",
+    "tier_recomputed": "top25",
+    "p_push_normal_approx": -0.32
+   },
+   {
+    "event_id": "401909974",
+    "game": "Golden State @ Houston",
+    "line": 220.5,
+    "price": -110.0,
+    "decimal_stored": -110.0,
+    "decimal_recomputed": 1.909091,
+    "book_prob_stored": 0.5,
+    "book_prob_recomputed": 0.5,
+    "p_model_stored": 0.6625,
+    "p_model_recomputed": 0.6625,
+    "cal_stored": 0.5375,
+    "cal_recomputed": 0.5375,
+    "ev_from_stored": 0.0261,
+    "ev_recomputed": 0.0261,
+    "breakeven_stored": 0.5238,
+    "breakeven_recomputed": 0.5238,
+    "tier_stored": "top25",
+    "tier_recomputed": "top25",
+    "p_push_normal_approx": -0.3251
+   },
+   {
+    "event_id": "401909969",
+    "game": "San Antonio @ Chicago",
+    "line": 238.5,
+    "price": -114.0,
+    "decimal_stored": -114.0,
+    "decimal_recomputed": 1.877193,
+    "book_prob_stored": 0.4913,
+    "book_prob_recomputed": 0.4913,
+    "p_model_stored": 0.3477,
+    "p_model_recomputed": 0.3477,
+    "cal_stored": 0.5337,
+    "cal_recomputed": 0.5337,
+    "ev_from_stored": 0.0019,
+    "ev_recomputed": 0.0019,
+    "breakeven_stored": 0.5327,
+    "breakeven_recomputed": 0.5327,
+    "tier_stored": "top25",
+    "tier_recomputed": "top25",
+    "p_push_normal_approx": 0.3047
+   },
+   {
+    "event_id": "401909966",
+    "game": "Washington @ Indiana",
+    "line": 227.5,
+    "price": -105.0,
+    "decimal_stored": -105.0,
+    "decimal_recomputed": 1.952381,
+    "book_prob_stored": 0.5108,
+    "book_prob_recomputed": 0.5108,
+    "p_model_stored": 0.4468,
+    "p_model_recomputed": 0.4468,
+    "cal_stored": 0.496,
+    "cal_recomputed": 0.496,
+    "ev_from_stored": -0.0316,
+    "ev_recomputed": -0.0316,
+    "breakeven_stored": 0.5122,
+    "breakeven_recomputed": 0.5122,
+    "tier_stored": "rest",
+    "tier_recomputed": "rest",
+    "p_push_normal_approx": 0.1063
+   },
+   {
+    "event_id": "401909967",
+    "game": "Cleveland @ New York",
+    "line": 222.5,
+    "price": -105.0,
+    "decimal_stored": -105.0,
+    "decimal_recomputed": 1.952381,
+    "book_prob_stored": 0.5108,
+    "book_prob_recomputed": 0.5108,
+    "p_model_stored": 0.4692,
+    "p_model_recomputed": 0.4692,
+    "cal_stored": 0.496,
+    "cal_recomputed": 0.496,
+    "ev_from_stored": -0.0316,
+    "ev_recomputed": -0.0316,
+    "breakeven_stored": 0.5122,
+    "breakeven_recomputed": 0.5122,
+    "tier_stored": "rest",
+    "tier_recomputed": "rest",
+    "p_push_normal_approx": 0.0616
+   },
+   {
+    "event_id": "401909970",
+    "game": "Denver @ Memphis",
+    "line": 230.5,
+    "price": -110.0,
+    "decimal_stored": -110.0,
+    "decimal_recomputed": 1.909091,
+    "book_prob_stored": 0.5,
+    "book_prob_recomputed": 0.5,
+    "p_model_stored": 0.4418,
+    "p_model_recomputed": 0.4418,
+    "cal_stored": 0.496,
+    "cal_recomputed": 0.496,
+    "ev_from_stored": -0.0531,
+    "ev_recomputed": -0.0531,
+    "breakeven_stored": 0.5238,
+    "breakeven_recomputed": 0.5238,
+    "tier_stored": "rest",
+    "tier_recomputed": "rest",
+    "p_push_normal_approx": 0.1165
+   },
+   {
+    "event_id": "401909971",
+    "game": "L.A. Lakers @ Milwaukee",
+    "line": 229.5,
+    "price": -105.0,
+    "decimal_stored": -105.0,
+    "decimal_recomputed": 1.952381,
+    "book_prob_stored": 0.4892,
+    "book_prob_recomputed": 0.4892,
+    "p_model_stored": 0.5432,
+    "p_model_recomputed": 0.5432,
+    "cal_stored": 0.496,
+    "cal_recomputed": 0.496,
+    "ev_from_stored": -0.0316,
+    "ev_recomputed": -0.0316,
+    "breakeven_stored": 0.5122,
+    "breakeven_recomputed": 0.5122,
+    "tier_stored": "rest",
+    "tier_recomputed": "rest",
+    "p_push_normal_approx": -0.0863
+   }
+  ],
+  "nhl": [
+   {
+    "event_id": "401892700",
+    "game": "Washington @ New Jersey",
+    "line": 5.5,
+    "price": -122.0,
+    "decimal_stored": -122.0,
+    "decimal_recomputed": 1.819672,
+    "book_prob_stored": 0.5261,
+    "book_prob_recomputed": 0.5261,
+    "p_model_stored": 0.6914,
+    "p_model_recomputed": 0.6914,
+    "cal_stored": 0.5639,
+    "cal_recomputed": 0.5639,
+    "ev_from_stored": 0.0261,
+    "ev_recomputed": 0.0261,
+    "breakeven_stored": 0.5495,
+    "breakeven_recomputed": 0.5495,
+    "tier_stored": "top10",
+    "tier_recomputed": "top10",
+    "p_push_normal_approx": -0.3829
+   },
+   {
+    "event_id": "401892705",
+    "game": "N.Y. Islanders @ Los Angeles",
+    "line": 5.5,
+    "price": -112.0,
+    "decimal_stored": -112.0,
+    "decimal_recomputed": 1.892857,
+    "book_prob_stored": 0.5043,
+    "book_prob_recomputed": 0.5043,
+    "p_model_stored": 0.6069,
+    "p_model_recomputed": 0.6068,
+    "cal_stored": 0.5639,
+    "cal_recomputed": 0.5639,
+    "ev_from_stored": 0.0674,
+    "ev_recomputed": 0.0674,
+    "breakeven_stored": 0.5283,
+    "breakeven_recomputed": 0.5283,
+    "tier_stored": "top25",
+    "tier_recomputed": "top25",
+    "p_push_normal_approx": -0.2137
+   },
+   {
+    "event_id": "401892699",
+    "game": "Detroit @ Florida",
+    "line": 5.5,
+    "price": -135.0,
+    "decimal_stored": -135.0,
+    "decimal_recomputed": 1.740741,
+    "book_prob_stored": 0.5514,
+    "book_prob_recomputed": 0.5514,
+    "p_model_stored": 0.5962,
+    "p_model_recomputed": 0.5963,
+    "cal_stored": 0.5524,
+    "cal_recomputed": 0.5524,
+    "ev_from_stored": -0.0384,
+    "ev_recomputed": -0.0384,
+    "breakeven_stored": 0.5745,
+    "breakeven_recomputed": 0.5745,
+    "tier_stored": "top25",
+    "tier_recomputed": "top25",
+    "p_push_normal_approx": -0.1926
+   },
+   {
+    "event_id": "401892691",
+    "game": "N.Y. Rangers @ Calgary",
+    "line": 5.5,
+    "price": -125.0,
+    "decimal_stored": -125.0,
+    "decimal_recomputed": 1.8,
+    "book_prob_stored": 0.5325,
+    "book_prob_recomputed": 0.5325,
+    "p_model_stored": 0.5788,
+    "p_model_recomputed": 0.5787,
+    "cal_stored": 0.5187,
+    "cal_recomputed": 0.5187,
+    "ev_from_stored": -0.0663,
+    "ev_recomputed": -0.0664,
+    "breakeven_stored": 0.5556,
+    "breakeven_recomputed": 0.5556,
+    "tier_stored": "top50",
+    "tier_recomputed": "top50",
+    "p_push_normal_approx": -0.1574
+   },
+   {
+    "event_id": "401892703",
+    "game": "Winnipeg @ Dallas",
+    "line": 5.5,
+    "price": -125.0,
+    "decimal_stored": -125.0,
+    "decimal_recomputed": 1.8,
+    "book_prob_stored": 0.5325,
+    "book_prob_recomputed": 0.5325,
+    "p_model_stored": 0.563,
+    "p_model_recomputed": 0.5631,
+    "cal_stored": 0.5187,
+    "cal_recomputed": 0.5187,
+    "ev_from_stored": -0.0663,
+    "ev_recomputed": -0.0664,
+    "breakeven_stored": 0.5556,
+    "breakeven_recomputed": 0.5556,
+    "tier_stored": "top50",
+    "tier_recomputed": "top50",
+    "p_push_normal_approx": -0.1262
+   },
+   {
+    "event_id": "401892701",
+    "game": "Tampa Bay @ Columbus",
+    "line": 6.5,
+    "price": -125.0,
+    "decimal_stored": -125.0,
+    "decimal_recomputed": 1.8,
+    "book_prob_stored": 0.4675,
+    "book_prob_recomputed": 0.4675,
+    "p_model_stored": 0.4389,
+    "p_model_recomputed": 0.4389,
+    "cal_stored": 0.5187,
+    "cal_recomputed": 0.5187,
+    "ev_from_stored": -0.0663,
+    "ev_recomputed": -0.0664,
+    "breakeven_stored": 0.5556,
+    "breakeven_recomputed": 0.5556,
+    "tier_stored": "top50",
+    "tier_recomputed": "top50",
+    "p_push_normal_approx": 0.1221
+   },
+   {
+    "event_id": "401892702",
+    "game": "Buffalo @ Chicago",
+    "line": 6.5,
+    "price": -125.0,
+    "decimal_stored": -125.0,
+    "decimal_recomputed": 1.8,
+    "book_prob_stored": 0.4675,
+    "book_prob_recomputed": 0.4675,
+    "p_model_stored": 0.4421,
+    "p_model_recomputed": 0.4421,
+    "cal_stored": 0.5187,
+    "cal_recomputed": 0.5187,
+    "ev_from_stored": -0.0663,
+    "ev_recomputed": -0.0664,
+    "breakeven_stored": 0.5556,
+    "breakeven_recomputed": 0.5556,
+    "tier_stored": "top50",
+    "tier_recomputed": "top50",
+    "p_push_normal_approx": 0.1157
+   },
+   {
+    "event_id": "401892694",
+    "game": "Nashville @ Anaheim",
+    "line": 6.5,
+    "price": -115.0,
+    "decimal_stored": -115.0,
+    "decimal_recomputed": 1.869565,
+    "book_prob_stored": 0.5108,
+    "book_prob_recomputed": 0.5108,
+    "p_model_stored": 0.5476,
+    "p_model_recomputed": 0.5476,
+    "cal_stored": 0.5187,
+    "cal_recomputed": 0.5187,
+    "ev_from_stored": -0.0303,
+    "ev_recomputed": -0.0303,
+    "breakeven_stored": 0.5349,
+    "breakeven_recomputed": 0.5349,
+    "tier_stored": "rest",
+    "tier_recomputed": "rest",
+    "p_push_normal_approx": -0.0951
+   }
+  ]
+ },
+ "staging_reports": {
+  "nhl": {
+   "fg_open": {
+    "bets": 1099,
+    "wins": 549,
+    "losses": 498,
+    "pushes": 52,
+    "roi": -0.00075,
+    "point_ev": 0.0613,
+    "cons_ev": 0.01688,
+    "day_ci": [
+     -0.0527,
+     0.0538
+    ],
+    "fam_ci": [
+     -0.0837,
+     0.0782
+    ],
+    "signoff": false,
+    "calib": {
+     "n_nonpush": 1047,
+     "overall_gap_pp": 3.5964769403261037,
+     "worst_supported_bin_gap_pp": 3.286790740876285,
+     "point_bar_pass": false,
+     "simultaneous_bar_pass": false
+    },
+    "dev_choice": "development_logistic_blend"
+   }
+  },
+  "nfl": {
+   "q1_open": {
+    "bets": 302,
+    "wins": 150,
+    "losses": 142,
+    "pushes": 10,
+    "roi": 0.00221,
+    "point_ev": 0.12227,
+    "cons_ev": 0.0263,
+    "day_ci": [
+     -0.1025,
+     0.1058
+    ],
+    "fam_ci": [
+     -0.1536,
+     0.1605
+    ],
+    "signoff": false,
+    "calib": {
+     "n_nonpush": 292,
+     "overall_gap_pp": 6.1207383996414375,
+     "worst_supported_bin_gap_pp": 6.415278583370353,
+     "point_bar_pass": false,
+     "simultaneous_bar_pass": false
+    },
+    "dev_choice": "development_logistic_blend"
+   },
+   "q1_close": {
+    "bets": 135,
+    "wins": 67,
+    "losses": 68,
+    "pushes": 0,
+    "roi": 0.02213,
+    "point_ev": 0.08813,
+    "cons_ev": 0.01862,
+    "day_ci": [
+     -0.1612,
+     0.2017
+    ],
+    "fam_ci": [
+     -0.2556,
+     0.3176
+    ],
+    "signoff": false,
+    "calib": {
+     "n_nonpush": 135,
+     "overall_gap_pp": 3.186637941368765,
+     "worst_supported_bin_gap_pp": 2.595255985879143,
+     "point_bar_pass": false,
+     "simultaneous_bar_pass": false
+    },
+    "dev_choice": "development_logistic_blend"
+   },
+   "q4_close": {
+    "bets": 10,
+    "wins": 6,
+    "losses": 4,
+    "pushes": 0,
+    "roi": 0.19024,
+    "point_ev": 0.20417,
+    "cons_ev": 0.01339,
+    "day_ci": [
+     -0.5722,
+     0.7857
+    ],
+    "fam_ci": [
+     -1.0,
+     1.0167
+    ],
+    "signoff": false,
+    "calib": {
+     "n_nonpush": 10,
+     "overall_gap_pp": 1.1205730684248205,
+     "worst_supported_bin_gap_pp": null,
+     "point_bar_pass": false,
+     "simultaneous_bar_pass": false
+    },
+    "dev_choice": "development_logistic_blend"
+   }
+  },
+  "cbb": {
+   "h1_open": {
+    "bets": 550,
+    "wins": 298,
+    "losses": 237,
+    "pushes": 15,
+    "roi": 0.06418,
+    "point_ev": 0.08616,
+    "cons_ev": 0.02058,
+    "day_ci": [
+     -0.0629,
+     0.2065
+    ],
+    "fam_ci": [
+     -0.1133,
+     0.2676
+    ],
+    "signoff": false,
+    "calib": {
+     "n_nonpush": 535,
+     "overall_gap_pp": 1.099522251967481,
+     "worst_supported_bin_gap_pp": 4.498445200498898,
+     "point_bar_pass": true,
+     "simultaneous_bar_pass": false
+    },
+    "dev_choice": "development_logistic_blend"
+   }
+  },
+  "cfb": {
+   "h1_close": {
+    "bets": 5,
+    "wins": 3,
+    "losses": 2,
+    "pushes": 0,
+    "roi": 0.24,
+    "point_ev": 0.07495,
+    "cons_ev": 0.0137,
+    "day_ci": [
+     -0.4875,
+     1.075
+    ],
+    "fam_ci": [
+     -1.0,
+     1.1
+    ],
+    "signoff": false,
+    "calib": {
+     "n_nonpush": 5,
+     "overall_gap_pp": 7.7971553902542095,
+     "worst_supported_bin_gap_pp": null,
+     "point_bar_pass": false,
+     "simultaneous_bar_pass": false
+    },
+    "dev_choice": "development_logistic_blend"
+   }
+  },
+  "mlb": {}
+ },
+ "defects": [
+  {
+   "id": "M-01",
+   "severity": "S1",
+   "status": "proven",
+   "title": "NHL full-game target and live settlement include shootout goals",
+   "files": [
+    "nhl_daily/srgtprod/model.py:16-18",
+    "nhl_daily/srgtprod/grade.py:10-24",
+    "staging/nhl_pipeline/build_games.py:63,78-83",
+    "calculator/sportsrocket/settlement.py:242-247,337-347"
+   ],
+   "evidence": "760/11250 SO games (6.76%), mean +1.783 goals, overall target +0.1237; live grades use official final (+1 SO goal); at line 6.5 32.5% of SO games flip; 68% of live picks are 6.5",
+   "fix": "target/grade = regulation+overtime only; per-market settlement matrix"
+  },
+  {
+   "id": "M-02",
+   "severity": "S2",
+   "status": "proven-latent",
+   "title": "Live EV treats P(win|no push) as unconditional",
+   "files": [
+    "nhl_daily/tools/plays.py:41",
+    "nba_daily/tools/plays.py:60",
+    "nhl_daily/tools/latest_plays.py:35",
+    "nhl_daily/srgtprod/model.py:73-75",
+    "nba_daily/srgtprod/multi.py:135-141"
+   ],
+   "evidence": "EV_used = EV_true/(1-p_push); line 6.0 p_push=16.8%: +6.88% vs +5.73%; 0/406 live pick rows are integer lines (latent)",
+   "fix": "un-condition with p_push before EV"
+  },
+  {
+   "id": "M-03",
+   "severity": "S2",
+   "status": "proven",
+   "title": "5th-percentile draw EV is not a conservative bound",
+   "files": [
+    "staging/nhl_pipeline/train_backtest.py:189-206,388"
+   ],
+   "evidence": "NHL fg_open 1099 bets: point EV +6.13%, 5th-pct +1.69%, realised ROI -0.08%; NFL +12.23/+2.63/+0.22; CBB +8.62/+2.06/+6.42",
+   "fix": "holdout-calibrate EV; add misspecification term; require realised ROI/CLV"
+  },
+  {
+   "id": "M-04",
+   "severity": "S2",
+   "status": "proven",
+   "title": "No EV/price gate in the daily run; send filter is print-only",
+   "files": [
+    "nhl_daily/srgtprod/__main__.py:10,21",
+    "nba_daily/README.md:24-25",
+    "nba_daily/tools/plays.py:57-67"
+   ],
+   "evidence": "picks CSV contains all candidates; LINE_NOTE says nothing is filtered; only picklock marks TEST ONLY",
+   "fix": "gate before writing picks or rename to display filter"
+  },
+  {
+   "id": "M-05",
+   "severity": "S2",
+   "status": "proven",
+   "title": "Registry significance is naive game-level z-test; contradicted by MODEL_STATUS",
+   "files": [
+    "nhl_daily/srgtprod/model.py:91-94",
+    "nba_daily/srgtprod/multi.py:153-155"
+   ],
+   "evidence": "NHL top25 +3.85pp p=3.09e-4; NBA top10 +7.01pp p=9.9e-5; no day clustering/multiplicity; MODEL_STATUS says NOT real/UNPROVEN",
+   "fix": "use the staging evaluator (day bootstrap + family alpha)"
+  },
+  {
+   "id": "M-06",
+   "severity": "S2",
+   "status": "proven",
+   "title": "Calculator model ignores all engineered features",
+   "files": [
+    "calculator/sportsrocket/models/common.py:116-191",
+    "mathematical_protocol.txt:36"
+   ],
+   "evidence": "rate_fit uses only team/season/period/home; FeatureRow.values never read",
+   "fix": "fit on the design matrix or remove feature layer"
+  },
+  {
+   "id": "M-07",
+   "severity": "S2",
+   "status": "proven-unrun",
+   "title": "Calculator settlement/protocol OT rules wrong for NFL/NCAAF H2/Q4 and NHL totals",
+   "files": [
+    "calculator/sportsrocket/settlement.py:175,349-364",
+    "calibration.py:59-68",
+    "config/evaluation_protocol.v1.json:126-215"
+   ],
+   "evidence": "second_half defaults include OT for every sport; NFL/NCAAF H2/Q4 settle regulation-only; NHL full game returns final incl SO",
+   "fix": "per-sport OT matrix"
+  },
+  {
+   "id": "M-08",
+   "severity": "S2",
+   "status": "proven-unrun",
+   "title": "Calculator calibration tolerance 8pp vs stated 3pp/5pp",
+   "files": [
+    "calculator/config/evaluation_protocol.v1.json:33",
+    "evaluation.py:110-118",
+    "Trial-Build-Proposal.txt:11"
+   ],
+   "evidence": "reliability_tolerance=0.08 and Wilson-interval containment; proposal says 3pp overall/5pp bins",
+   "fix": "0.03/0.05 simultaneous coverage"
+  },
+  {
+   "id": "M-09",
+   "severity": "S3",
+   "status": "proven-latent",
+   "title": "Isotonic tail overfit (NBA 0.7059/0.95 beyond |gap| 18.2/22.6)",
+   "files": [
+    "nba_daily/registry/nba-multi-20261013160327.joblib",
+    "nba_daily/srgtprod/multi.py:135-141"
+   ],
+   "evidence": "tail thresholds from few OOS games; live max |gap| 14.25 so not reachable today",
+   "fix": "cap at supported bin / n floor"
+  },
+  {
+   "id": "M-10",
+   "severity": "S3",
+   "status": "proven",
+   "title": "Production calibrator/cuts fit on all OOS, README claims walk-forward; NBA model stale",
+   "files": [
+    "nhl_daily/srgtprod/model.py:108-116",
+    "README_srgtprod_original.md:8",
+    "nba_daily/srgtprod/config.py:54-55"
+   ],
+   "evidence": "production iso/cuts from all OOS; NBA data_to 2025-06-22, live 2026-11",
+   "fix": "evaluate production calibrator OOS; retrain NBA"
+  },
+  {
+   "id": "M-11",
+   "severity": "S3",
+   "status": "proven-minor",
+   "title": "Single-season residual sd reused, no uncertainty",
+   "files": [
+    "nhl_daily/srgtprod/model.py:53-59",
+    "nba_daily/srgtprod/multi.py:101-108"
+   ],
+   "evidence": "sd from last season, w in-sample (O(1/n) optimism); ~2-3% sampling error",
+   "fix": "pool OOS residual sd"
+  },
+  {
+   "id": "M-12",
+   "severity": "S3",
+   "status": "proven-no-impact",
+   "title": "Arbitrary duplicate odds row selection",
+   "files": [
+    "nhl_daily/srgtprod/model.py:19-20",
+    "nba_daily/srgtprod/multi.py:67,83"
+   ],
+   "evidence": "NHL DB has 0 duplicate groups; NBA DB has no odds_history (training not reproducible locally)",
+   "fix": "order + assert uniqueness"
+  },
+  {
+   "id": "M-13",
+   "severity": "S3",
+   "status": "proven",
+   "title": "Live vs staging feature drift (rest uncapped, carry 0.6 vs 0.7, cold-start seed)",
+   "files": [
+    "nhl_daily/srgtprod/features.py:26-38",
+    "staging/nhl_pipeline/features.py:58-59"
+   ],
+   "evidence": "rest ~150d offseason vs capped 0-7; season carry differs",
+   "fix": "single shared feature module"
+  },
+  {
+   "id": "M-14",
+   "severity": "S3",
+   "status": "proven",
+   "title": "Live grading has no void/correction path",
+   "files": [
+    "nhl_daily/srgtprod/db.py:13-16",
+    "grade.py:15-23"
+   ],
+   "evidence": "result is sign(actual-thr); voids impossible",
+   "fix": "status->void gate"
+  },
+  {
+   "id": "M-15",
+   "severity": "S3",
+   "status": "proven",
+   "title": "Lifetime error budget hardcoded v=1",
+   "files": [
+    "staging/nhl_pipeline/train_backtest.py:22-23",
+    "staging/nfl_pipeline/train_backtest.py:23-24"
+   ],
+   "evidence": "V1_ALPHA = .05/(1*2) constant; no version counter",
+   "fix": "derive v"
+  },
+  {
+   "id": "M-16",
+   "severity": "S3",
+   "status": "proven-documented",
+   "title": "Development blend fitted and selected on same season",
+   "files": [
+    "staging/nhl_pipeline/train_backtest.py:323-344"
+   ],
+   "evidence": "disclosed in development_reuse; holdout untouched",
+   "fix": "nested dev fold"
+  },
+  {
+   "id": "M-17",
+   "severity": "S3",
+   "status": "proven-minor",
+   "title": "CLV normal shift ignores integer push/discretisation",
+   "files": [
+    "nhl_daily/srgtprod/openers.py:25,256-266"
+   ],
+   "evidence": "p_at = Phi(Phi^-1(pnv)+pts/sd); fixed CLV_SD",
+   "fix": "discrete model for shifted probability"
+  },
+  {
+   "id": "M-18",
+   "severity": "S3",
+   "status": "proven-no-evidence",
+   "title": "Calculator campaign never run; no artifacts",
+   "files": [
+    "calculator/sportsrocket/training.py:42-167",
+    "calculator/artifacts (absent)"
+   ],
+   "evidence": "phase=per_sport_pipeline; no calculator/artifacts",
+   "fix": "run and seal one sport"
+  },
+  {
+   "id": "M-19",
+   "severity": "S4",
+   "status": "proven",
+   "title": "Dead variable / one-sided p labelled p",
+   "files": [
+    "nhl_daily/srgtprod/model.py:99",
+    "nba_daily/srgtprod/multi.py:153-155"
+   ],
+   "evidence": "y unused",
+   "fix": "clean up"
+  },
+  {
+   "id": "M-20",
+   "severity": "S4",
+   "status": "proven",
+   "title": "Modal-line tie-break min() and median American prices",
+   "files": [
+    "nhl_daily/srgtprod/openers.py:159-167,229-251"
+   ],
+   "evidence": "arbitrary tie-break",
+   "fix": "priority-based tie-break"
+  },
+  {
+   "id": "M-21",
+   "severity": "S4",
+   "status": "proven",
+   "title": "Spread/ML models trained but excluded from live",
+   "files": [
+    "nba_daily/srgtprod/multi.py:25"
+   ],
+   "evidence": "LIVE_MARKETS totals only",
+   "fix": "wire or drop"
+  }
+ ],
+ "correct": [
+  "American<->decimal, implied prob, multiplicative de-vig, breakeven=1/decimal",
+  "NB discrete probabilities + zero truncation + exact push mass",
+  "continuity correction and conditional normalisation in p_over",
+  "push-aware EV in staging and calculator; un-conditioning order",
+  "FORBIDDEN market columns + leakage asserts + future-perturbation leakage check",
+  "walk-forward calibrator/cuts in backtests; production calibrator uses past seasons only",
+  "staging day-cluster bootstrap, family alpha, epochs, 3pp/5pp simultaneous bars",
+  "calculator Frechet parlay bounds (no unqualified independence product)",
+  "calculator qualification 4-state EV and conservative quantile construction",
+  "sealed split reservation / spent-holdout overlap refusal"
+ ]
+}

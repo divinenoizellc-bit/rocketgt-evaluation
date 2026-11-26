@@ -1,0 +1,30 @@
+{
+ "lines_nhl": {
+  "games": 328,
+  "line_snapshots": 14267,
+  "openers": 8340,
+  "bet_prices": 0,
+  "splits": 638,
+  "features": 0,
+  "game_map": 0,
+  "progress": 0
+ },
+ "srgt_nba": {
+  "games": 10920,
+  "picks": 131,
+  "prod_quotes": 2280,
+  "prod_scores": 175,
+  "pick_grades": 121,
+  "model_registry": 1,
+  "prod_runs": 115
+ },
+ "srgt_nhl": {
+  "games": 11250,
+  "picks": 201,
+  "prod_quotes": 5136,
+  "prod_scores": 310,
+  "pick_grades": 184,
+  "model_registry": 1,
+  "prod_runs": 160
+ }
+}

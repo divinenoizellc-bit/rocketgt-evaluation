@@ -1,0 +1,112 @@
+{
+ "NHL": {
+  "bets": 1099,
+  "open_bets_used": 1099,
+  "close_family_bets_excluded": 0,
+  "mean_clv_prob": -0.008743875463259651,
+  "ci_prob": [
+   -0.011077270826839023,
+   -0.006263138371654653
+  ],
+  "p_le_0_prob": 1.0,
+  "share_prob_positive": 0.3421292083712466,
+  "mean_clv_pts": 0.0791628753412193,
+  "mean_clv_price_pct": -0.008413300321559873,
+  "families": {
+   "fg_open": {
+    "n": 1099,
+    "mean_clv_prob": -0.008743875463259651,
+    "ci_prob": [
+     -0.011077270826839023,
+     -0.006263138371654653
+    ],
+    "p_le_0_prob": 1.0,
+    "mean_clv_pts": 0.0791628753412193,
+    "ci_pts": [
+     0.06465280409245927,
+     0.09532639028446975
+    ],
+    "share_prob_positive": 0.3421292083712466,
+    "mean_clv_price_pct": -0.008413300321559873,
+    "mean_line_move": 0.0791628753412193
+   }
+  }
+ },
+ "NFL": {
+  "bets": 447,
+  "open_bets_used": 302,
+  "close_family_bets_excluded": 145,
+  "mean_clv_prob": -0.02183077147554903,
+  "ci_prob": [
+   -0.024384786377461283,
+   -0.01940740567334717
+  ],
+  "p_le_0_prob": 1.0,
+  "share_prob_positive": 0.09933774834437085,
+  "mean_clv_pts": 0.004966887417218543,
+  "mean_clv_price_pct": 0.0006842931442929436,
+  "families": {
+   "q1_open": {
+    "n": 302,
+    "mean_clv_prob": -0.02183077147554903,
+    "ci_prob": [
+     -0.024384786377461283,
+     -0.01940740567334717
+    ],
+    "p_le_0_prob": 1.0,
+    "mean_clv_pts": 0.004966887417218543,
+    "ci_pts": [
+     -0.016074173601479426,
+     0.03334134615384611
+    ],
+    "share_prob_positive": 0.09933774834437085,
+    "mean_clv_price_pct": 0.0006842931442929436,
+    "mean_line_move": 0.004966887417218543
+   }
+  }
+ },
+ "CBB": {
+  "bets": 509,
+  "open_bets_used": 509,
+  "close_family_bets_excluded": 0,
+  "mean_clv_prob": -0.019060402438667464,
+  "ci_prob": [
+   -0.023728657441131742,
+   -0.013516468724047022
+  ],
+  "p_le_0_prob": 1.0,
+  "share_prob_positive": 0.30648330058939094,
+  "mean_clv_pts": 0.09724950884086445,
+  "mean_clv_price_pct": 0.002358252363476821,
+  "families": {
+   "h1_open": {
+    "n": 509,
+    "mean_clv_prob": -0.019060402438667464,
+    "ci_prob": [
+     -0.023728657441131742,
+     -0.013516468724047022
+    ],
+    "p_le_0_prob": 1.0,
+    "mean_clv_pts": 0.09724950884086445,
+    "ci_pts": [
+     -0.027709043837594285,
+     0.2422709848762363
+    ],
+    "share_prob_positive": 0.30648330058939094,
+    "mean_clv_price_pct": 0.002358252363476821,
+    "mean_line_move": 0.09724950884086445
+   }
+  }
+ },
+ "CFB": {
+  "bets": 5,
+  "open_bets_used": 0,
+  "close_family_bets_excluded": 5,
+  "note": "no open bets; close-family only, CLV not meaningful"
+ },
+ "MLB": {
+  "bets": 0,
+  "bets_raw": 0,
+  "note": "no close quotes or no bets"
+ }
+}
